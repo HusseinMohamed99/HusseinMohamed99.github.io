@@ -93,7 +93,7 @@
     { id: 'skills',         side: 'right', y: 0.42, pose: 'idea' },
     { id: 'experience',     side: 'left',  y: 0.58, pose: 'coding' },
     { id: 'projects',       side: 'right', y: 0.40, pose: 'pointing' },
-    { id: 'certifications', side: 'left',  y: 0.46, pose: 'thinking' },
+    { id: 'certifications', side: 'right', y: 0.46, pose: 'thinking' },
     { id: 'contact',        side: 'dock',  y: 0.55, pose: null },
     { id: 'all-projects',   side: 'right', y: 0.30, pose: 'coding' },
     { id: 'project-root',   side: 'right', y: 0.30, pose: 'pointing' }
@@ -163,6 +163,7 @@
   var vw = window.innerWidth, vh = window.innerHeight, maxScroll = 0;
   var waypoints = [];                 // [{id, key, x, y, pose}] sorted by key
   var dock = null;                    // {top, cx} of the Send Message button, document coords
+  var avoidRects = [];                // project card boxes (doc coords) to keep clear in free travel
 
   var phase = 'free';                 // free | approaching | landing | docked | takeoff
   var pose = null;
@@ -182,7 +183,7 @@
   var focusedField = false;
   var played = {};                    // contextual poses already shown per section
   var lastTf = '', lastGlowTf = '', lastGlowA = -1, lastTrailTf = '', lastTrailA = -1;
-  var lastHotTf = '', cursorMode = false;
+  var lastHotTf = '', cursorMode = false, avoiding = false;
 
   function clamp(v, lo, hi) { return v < lo ? lo : v > hi ? hi : v; }
   function decay(ease, kf) { return 1 - Math.pow(1 - ease, kf); }
@@ -200,10 +201,15 @@
     // Prefer the empty margin beside the centred content. On narrow screens
     // keep the whole character on screen, hugging the edge, so it overlaps as
     // little of the (full-width) content as it can while staying visible.
-    var w = charW('idle');
+    var k = kOf('idle');
+    var p = POSES.idle;
+    var w = p.w * k;
     var margin = Math.max(0, (vw - CONTENT_W) / 2) + (vw > 960 ? 48 : 16);
-    var inset = margin >= w * 1.1 ? margin / 2 : w * 0.5 + 4;
-    return side === 'left' ? inset : vw - inset;
+    if (margin >= w * 1.1) {
+      return side === 'left' ? margin / 2 : vw - margin / 2;
+    }
+    if (side === 'left') return p.ax * k + 4;
+    return vw - (p.w - p.ax) * k - 4;
   }
 
   function measure() {
@@ -219,6 +225,14 @@
       var b = dockEl.getBoundingClientRect();
       if (b.width && b.height) dock = { top: b.top + sy, cx: b.left + b.width / 2 };
     }
+
+    avoidRects = [];
+    document.querySelectorAll('#proj-grid .proj-card, #proj-grid .proj-x-card').forEach(function (card) {
+      var r = card.getBoundingClientRect();
+      if (r.width && r.height) {
+        avoidRects.push({ left: r.left, right: r.right, top: r.top + sy, bottom: r.bottom + sy });
+      }
+    });
 
     var yLo = NAV_H + size * 0.5, yHi = vh - 110 - size * 0.45;
     var list = [], prevKey = -1;
@@ -481,6 +495,29 @@
     }
     var st = stateName();
     if (st !== root.getAttribute('data-state')) root.setAttribute('data-state', st);
+
+    // --- keep Refqa and other project cards completely unobstructed --------
+    var shouldAvoid = false;
+    if (vw > 960 && phase === 'free' && avoidRects.length) {
+      var ap = POSES[pose || 'idle'] || POSES.idle;
+      var ak = size / ap.unit;
+      var mL = x - ap.ax * ak - 6;
+      var mR = mL + ap.w * ak + 12;
+      var mT = y + bob - ap.ay * ak - 6;
+      var mB = mT + ap.h * ak + 12;
+      for (var ai = 0; ai < avoidRects.length; ai++) {
+        var ar = avoidRects[ai];
+        var vT = ar.top - sy, vB = ar.bottom - sy;
+        if (mL < ar.right && mR > ar.left && mT < vB && mB > vT) {
+          shouldAvoid = true;
+          break;
+        }
+      }
+    }
+    if (shouldAvoid !== avoiding) {
+      avoiding = shouldAvoid;
+      root.classList.toggle('is-avoiding', avoiding);
+    }
 
     // --- cursor mode: hide the native cursor only while the mascot is the
     // cursor (free phase, fine pointer, inside the window, motion allowed) ---

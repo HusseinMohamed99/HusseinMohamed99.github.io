@@ -155,12 +155,17 @@
 
     if (showLimited) {
       const remaining = allProjects.length - limit;
+      const soonCount = allProjects.filter(p => UNRELEASED.includes(p.badge)).length;
+      const shippedCount = allProjects.length - soonCount;
+      const countText = soonCount > 0
+        ? `${shippedCount} shipped + ${soonCount} coming soon`
+        : `${shippedCount} shipped and counting`;
       html += `
         <a href="${CASE_BASE}all-projects.html" class="proj-x-card" style="align-items:center;justify-content:center;text-decoration:none;min-height:280px;border:2px dashed var(--border,rgba(0,0,0,.12));background:transparent;box-shadow:none">
           <div style="text-align:center;padding:2rem">
             <div style="font-size:1.9rem;margin-bottom:.6rem">＋${remaining}</div>
             <div style="font-family:'Fraunces',serif;font-size:1.15rem;font-weight:700;color:var(--text,#111);margin-bottom:.3rem">See all projects</div>
-            <div style="font-size:.8rem;color:var(--muted)">${allProjects.length} shipped and counting</div>
+            <div style="font-size:.8rem;color:var(--muted)">${countText}</div>
           </div>
         </a>`;
     }

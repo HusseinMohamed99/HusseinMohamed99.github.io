@@ -40,12 +40,10 @@ if(document.getElementById('hero-section')){
 // Back to top
 (function(){
   var btn = document.getElementById('btt');
-  var wa = document.getElementById('wa-fab');
   if(!btn) return;
   window.addEventListener('scroll', function(){
     var show = window.scrollY > 400;
     btn.classList.toggle('show', show);
-    if(wa) wa.classList.toggle('show', show);
   }, {passive:true});
   btn.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
 })();

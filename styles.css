@@ -445,6 +445,22 @@ nav.stuck {
   opacity: 1
 }
 
+/* Step out of the way whenever free travel would overlap project cards */
+.hsm-mascot.is-avoiding {
+  opacity: 0 !important
+}
+
+/* Hide the floating mascot on small screens (<=960px) so cards like Refqa are never covered */
+@media (max-width: 960px) {
+  .hsm-mascot {
+    display: none !important;
+  }
+
+  .ct-form-submit {
+    margin-top: 0;
+  }
+}
+
 /* A text field is focused or hovered: step back so it never hides typing */
 .hsm-mascot.is-quiet {
   opacity: .3
@@ -1398,12 +1414,14 @@ h1 em {
 /* FOOTER */
 footer {
   background: var(--footer-bg);
-  /* left inset clears the fixed WhatsApp FAB (1.5rem + 46px) so it never
-     sits on the brand lockup when the page is scrolled to the end */
-  padding: 1.4rem 3rem 1.4rem 6rem;
+  /* horizontal insets clear both fixed FABs (WhatsApp 1.5rem + 46px on left,
+     back-to-top 1.5rem + 42px on right) when scrolled to the end */
+  padding: 1.4rem 6rem;
   display: flex;
   justify-content: space-between;
-  align-items: center
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap
 }
 
 footer span {
@@ -1927,7 +1945,7 @@ select:focus-visible,
   position: fixed;
   bottom: 1.5rem;
   left: 1.5rem;
-  z-index: 190;
+  z-index: 300;
   width: 46px;
   height: 46px;
   border-radius: 50%;
@@ -1938,18 +1956,20 @@ select:focus-visible,
   justify-content: center;
   box-shadow: 0 4px 16px rgba(37, 211, 102, .4);
   transition: transform .25s, box-shadow .25s, opacity .3s;
-  opacity: 0;
-  pointer-events: none
-}
-
-.wa-fab.show {
   opacity: 1;
-  pointer-events: all
+  pointer-events: auto
 }
 
 .wa-fab:hover {
   transform: scale(1.1);
   box-shadow: 0 6px 24px rgba(37, 211, 102, .55)
+}
+
+/* Hide on small screens so it never covers text or card action buttons */
+@media (max-width: 960px) {
+  .wa-fab {
+    display: none;
+  }
 }
 
 /* AVAILABLE STATUS BADGE */

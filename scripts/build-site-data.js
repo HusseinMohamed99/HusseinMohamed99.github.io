@@ -635,8 +635,14 @@ function main() {
       ` <span style="color:var(--muted)">— ${htmlEscape([p.badge, p.category, p.period].filter(Boolean).join(" · "))}</span><br>` +
       `${htmlEscape(p.short_description)}</li>`
     ).join("\n");
+    const UNRELEASED = ["Coming Soon", "In Google Play Review"];
+    const soonCount = projects.filter((p) => UNRELEASED.includes(p.badge)).length;
+    const shippedCount = projects.length - soonCount;
+    const totalLabel = soonCount > 0
+      ? `${shippedCount} shipped + ${soonCount} coming soon`
+      : `${shippedCount} shipped`;
     const more = pg.limit && projects.length > pg.limit
-      ? `\n      <p style="margin:0"><a href="${pg.allHref}">See all ${projects.length} projects →</a></p>` : "";
+      ? `\n      <p style="margin:0"><a href="${pg.allHref}">See all projects (${totalLabel}) →</a></p>` : "";
     const block = `\n      <div class="proj-static" style="grid-column:1/-1;line-height:1.55">\n      <ul style="list-style:none;padding:0;margin:0 0 1rem">\n${items}\n      </ul>${more}\n      </div>`;
     fs.writeFileSync(full, html.replace(re, (_, start, end) => start + block + end));
   }
