@@ -1,15 +1,7 @@
 {
-  "generated": "2026-12-02T07:04:01.761Z",
-  "count": 12,
+  "generated": "2026-12-02T13:38:47.751Z",
+  "count": 11,
   "projects": [
-    {
-      "slug": "hayahbook",
-      "name": "HayahBook",
-      "badge": "Currently building",
-      "short_description": "Arabic-first bilingual reading platform — mobile development lead at Hayah Documentary",
-      "order": 0,
-      "lastmod": "2026-12-02"
-    },
     {
       "slug": "tuwaiq-pay",
       "name": "Tuwaiq Pay",
