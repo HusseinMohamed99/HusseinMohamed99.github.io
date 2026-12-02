@@ -610,7 +610,12 @@ function main() {
   fs.writeFileSync(path.join(DATA_DIR, "index.json"), JSON.stringify(manifest, null, 2) + "\n");
 
   // ---- static project pages (projects/<slug>/index.html) ----
+  const caseStudySlugs = new Set();
   for (const item of rawProjects) {
+    const d = item.data;
+    const hasCaseStudy = !!(d.overview || (d.capabilities && d.capabilities.length) || d.architecture_text || (d.challenges && d.challenges.length) || (d.mockups && d.mockups.length));
+    if (!hasCaseStudy || d.badge === "Currently building") continue;
+    caseStudySlugs.add(item.slug);
     const dir = path.join(PROJECTS_DIR, item.slug);
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
     const pageHtml = renderStaticProjectPage(item.slug, item.data);
@@ -624,20 +629,25 @@ function main() {
     { file: "index.html", caseBase: "projects/", limit: 4, allHref: "projects/all-projects.html" },
     { file: path.join("projects", "all-projects.html"), caseBase: "", limit: 0 },
   ];
+  const UNRELEASED = ["Coming Soon", "In Google Play Review"];
+  const EXCLUDED_FROM_COUNT = ["Currently building"];
   for (const pg of staticPages) {
     const full = path.join(ROOT, pg.file);
     const html = fs.readFileSync(full, "utf8");
     const re = /(<!-- static-projects:start[^>]*-->)[\s\S]*?(\n[ \t]*<!-- static-projects:end -->)/;
     if (!re.test(html)) { console.error(`${pg.file}: static-projects markers missing`); process.exit(1); }
     const shown = pg.limit ? projects.slice(0, pg.limit) : projects;
-    const items = shown.map((p) =>
-      `        <li style="margin-bottom:.9rem"><a href="${pg.caseBase}${encodeURIComponent(p.slug)}/"><strong>${withRtl(p.name)}</strong></a>` +
-      ` <span style="color:var(--muted)">— ${htmlEscape([p.badge, p.category, p.period].filter(Boolean).join(" · "))}</span><br>` +
-      `${htmlEscape(p.short_description)}</li>`
-    ).join("\n");
-    const UNRELEASED = ["Coming Soon", "In Google Play Review"];
-    const soonCount = projects.filter((p) => UNRELEASED.includes(p.badge)).length;
-    const shippedCount = projects.length - soonCount;
+    const items = shown.map((p) => {
+      const titleHtml = caseStudySlugs.has(p.slug)
+        ? `<a href="${pg.caseBase}${encodeURIComponent(p.slug)}/"><strong>${withRtl(p.name)}</strong></a>`
+        : `<strong>${withRtl(p.name)}</strong>`;
+      return `        <li style="margin-bottom:.9rem">${titleHtml}` +
+        ` <span style="color:var(--muted)">— ${htmlEscape([p.badge, p.category, p.period].filter(Boolean).join(" · "))}</span><br>` +
+        `${htmlEscape(p.short_description)}</li>`;
+    }).join("\n");
+    const countedProjects = projects.filter((p) => !EXCLUDED_FROM_COUNT.includes(p.badge));
+    const soonCount = countedProjects.filter((p) => UNRELEASED.includes(p.badge)).length;
+    const shippedCount = countedProjects.length - soonCount;
     const totalLabel = soonCount > 0
       ? `${shippedCount} shipped + ${soonCount} coming soon`
       : `${shippedCount} shipped`;
@@ -664,7 +674,7 @@ function main() {
   const urls = [
     { loc: `${ORIGIN}/`, lastmod: newest, changefreq: "monthly", priority: "1.0" },
     { loc: `${ORIGIN}/projects/all-projects.html`, lastmod: newest, changefreq: "monthly", priority: "0.8" },
-    ...projects.map((p) => ({
+    ...projects.filter((p) => caseStudySlugs.has(p.slug)).map((p) => ({
       loc: `${ORIGIN}/projects/${encodeURIComponent(p.slug)}/`,
       lastmod: p.lastmod,
       changefreq: "yearly",

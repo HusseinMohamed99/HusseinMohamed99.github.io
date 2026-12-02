@@ -12,6 +12,7 @@
 
   const badgeIcons = {
     "Featured Project": "⭐",
+    "Currently building": "🛠️",
     "Personal Project": "🎮",
     "Graduation": "🎓",
     "Company Project": "🏢",
@@ -21,6 +22,7 @@
 
   // Unreleased badges: no "Live" chip, dashed neutral pill instead.
   const UNRELEASED = ["Coming Soon", "In Google Play Review"];
+  const EXCLUDED_FROM_COUNT = ["Currently building"];
 
   // Cards without their own `accent_color` (the app's own brand colour, set
   // per project in /admin) fall back to HSM Blue — same value as --hsm-blue.
@@ -32,8 +34,10 @@
   function renderCompactCard(p, i, color) {
     const badgeLabel = p.badge || "Personal Project";
     const badgeIcon = badgeIcons[badgeLabel] || "📱";
+    const isBuilding = badgeLabel === "Currently building";
     const isComingSoon = UNRELEASED.includes(p.badge);
-    const isLive = !isComingSoon && !!(p.links && (p.links.app_store || p.links.google_play));
+    const isNeutralPill = isBuilding || isComingSoon;
+    const isLive = !isBuilding && !isComingSoon && !!(p.links && (p.links.app_store || p.links.google_play));
 
     const iconBox = p.icon
       ? `<img src="${ICON_BASE}${escapeHtml(p.icon)}" alt="${escapeHtml(p.name || '')} icon" loading="lazy" style="width:100%;height:100%;object-fit:contain;border-radius:12px"/>`
@@ -49,24 +53,29 @@
     ].join("");
 
     const href = `${CASE_BASE}${encodeURIComponent(p.slug)}/`;
+    const metaLine = [p.category, p.period].filter(Boolean).map(escapeHtml).join(" · ");
+    const liveLabel = isBuilding
+      ? `🛠️ ${escapeHtml(p.badge)}`
+      : (isComingSoon ? `🕐 ${escapeHtml(p.badge)}` : (isLive ? "🟢 Live" : "✓ Delivered"));
+    const actionLinks = [
+      !isBuilding ? `<a href="${href}" class="pl pl-case">📄 Read Case Study</a>` : "",
+      storeLinks,
+    ].join("");
 
     return `
     <div class="proj-x-card" style="--dot:${color};animation-delay:${i * 0.05}s">
       <div class="proj-x-visual" style="background:${color};background-image:radial-gradient(circle,rgba(255,255,255,.18) 1px,transparent 1px)">
         <span class="proj-x-idx">${String(i + 1).padStart(2, "0")}</span>
         <div class="proj-x-icon">${iconBox}</div>
-        <span class="proj-x-live">${isComingSoon ? `🕐 ${escapeHtml(p.badge)}` : (isLive ? "🟢 Live" : "✓ Delivered")}</span>
+        <span class="proj-x-live">${liveLabel}</span>
       </div>
       <div class="proj-x-body">
-        <div class="proj-x-badge${isComingSoon ? " is-soon" : ""}">${badgeIcon} ${escapeHtml(badgeLabel)}</div>
+        <div class="proj-x-badge${isNeutralPill ? " is-soon" : ""}">${badgeIcon} ${escapeHtml(badgeLabel)}</div>
         <div class="proj-x-nm">${escapeHtml(p.name || "")}</div>
-        <div class="proj-x-cat">${escapeHtml(p.category || "")}${p.period ? ` · ${escapeHtml(p.period)}` : ""}</div>
+        ${metaLine ? `<div class="proj-x-cat">${metaLine}</div>` : ""}
         <p class="proj-x-desc">${escapeHtml(p.short_description || "")}</p>
         ${techTags ? `<div class="proj-x-tech">${techTags}</div>` : ""}
-        <div class="proj-x-links">
-          <a href="${href}" class="pl pl-case">📄 Read Case Study</a>
-          ${storeLinks}
-        </div>
+        ${actionLinks ? `<div class="proj-x-links">${actionLinks}</div>` : ""}
       </div>
     </div>`;
   }
@@ -155,8 +164,9 @@
 
     if (showLimited) {
       const remaining = allProjects.length - limit;
-      const soonCount = allProjects.filter(p => UNRELEASED.includes(p.badge)).length;
-      const shippedCount = allProjects.length - soonCount;
+      const countedProjects = allProjects.filter(p => !EXCLUDED_FROM_COUNT.includes(p.badge));
+      const soonCount = countedProjects.filter(p => UNRELEASED.includes(p.badge)).length;
+      const shippedCount = countedProjects.length - soonCount;
       const countText = soonCount > 0
         ? `${shippedCount} shipped + ${soonCount} coming soon`
         : `${shippedCount} shipped and counting`;

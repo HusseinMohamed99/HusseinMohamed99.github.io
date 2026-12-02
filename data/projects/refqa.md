@@ -2,7 +2,7 @@
 name: Refqa (رِفقة)
 category: Islamic Lifestyle · Offline-First · Arabic/English
 badge: Personal Project
-period: Jul 2026
+period: Jul 2026 – Present
 short_description: "A comprehensive Islamic companion app: dual-mode Quran
   reading (browsable index + a full 604-page Madani Mushaf renderer), live
   Qur'an radio and per-reciter profiles, on-device speech-recognition recitation
