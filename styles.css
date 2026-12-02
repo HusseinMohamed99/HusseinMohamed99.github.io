@@ -637,10 +637,9 @@ html.hsm-cursor .hsm-hotspot.is-link {
 
 /* HERO */
 #hero {
-  min-height: 100vh;
   max-width: 1280px;
   margin: 0 auto;
-  padding: 7rem 3rem 4rem;
+  padding: 6.75rem 3rem 4rem;
   display: grid;
   grid-template-columns: 1fr 420px;
   align-items: center;
