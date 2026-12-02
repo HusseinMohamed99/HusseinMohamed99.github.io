@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:43:57.741Z",
+  "generated": "2026-12-02T07:04:01.761Z",
   "count": 12,
   "projects": [
     {
@@ -8,7 +8,7 @@
       "badge": "Currently building",
       "short_description": "Arabic-first bilingual reading platform — mobile development lead at Hayah Documentary",
       "order": 0,
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-02"
     },
     {
       "slug": "tuwaiq-pay",
@@ -117,7 +117,7 @@
       "links": {
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.refqa&hl=ar"
       },
-      "lastmod": "2026-10-07"
+      "lastmod": "2026-12-02"
     },
     {
       "slug": "x_5_fitness",
