@@ -32,6 +32,8 @@ stats:
     label: Of recitation audio or location ever leave the device
   - number: Native
     label: Kotlin adhan pipeline, independent of the Flutter engine
+  - number: "1,571"
+    label: Passing unit & widget tests across 192 test files
 capabilities:
   - icon: 📖
     title: Dual-mode Quran reading
