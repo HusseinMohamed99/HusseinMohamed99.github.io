@@ -130,7 +130,7 @@
         </div>
         <div style="padding:0 1.65rem 1.65rem;flex:1;display:flex;flex-direction:column">
           <div class="proj-nm" style="font-size:1.5rem">${escapeHtml(p.name || "")}</div>
-          <div class="proj-cat">${escapeHtml(p.category || "")}</div>
+          <div class="proj-cat">${escapeHtml([p.category, p.period].filter(Boolean).join(" · "))}</div>
           <p class="proj-desc">${escapeHtml(p.short_description || "")}</p>
           ${techTags ? `<div class="proj-tech">${techTags}</div>` : ""}
           <div class="proj-links">

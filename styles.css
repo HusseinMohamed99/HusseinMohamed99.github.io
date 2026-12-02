@@ -668,12 +668,21 @@ h1 em {
   color: var(--muted);
   line-height: 1.78;
   max-width: 500px;
-  margin-bottom: 2.5rem
+  margin-bottom: 1rem
 }
 
 .hero-lead strong {
   color: var(--ink2);
   font-weight: 600
+}
+
+.hero-roles {
+  font-size: .96rem;
+  font-weight: 500;
+  color: var(--ink2);
+  line-height: 1.6;
+  max-width: 500px;
+  margin-bottom: 2rem
 }
 
 .hero-btns {
@@ -1683,7 +1692,8 @@ select:focus-visible,
     padding: 4rem 1.5rem
   }
 
-  #contact {
+  #contact,
+  .cs-cta {
     padding: 4.5rem 1.5rem
   }
 
@@ -2319,6 +2329,62 @@ select:focus-visible,
   gap: .5rem;
   justify-content: center;
   margin-top: 1.5rem
+}
+
+.cs-cta {
+  background: var(--contact-bg);
+  color: var(--contact-strong);
+  padding: 5.5rem 3rem;
+  text-align: center
+}
+
+.cs-cta-h {
+  font-size: clamp(2.1rem, 4.5vw, 3.6rem)
+}
+
+.cs-cta-sub {
+  margin-bottom: 2.25rem
+}
+
+.cs-cta-btns {
+  margin-bottom: 0
+}
+
+.cs-cta-primary,
+.cs-cta-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  padding: .9rem 1.7rem;
+  border-radius: 100px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: .9rem;
+  text-decoration: none;
+  transition: background .2s, transform .2s, border-color .2s
+}
+
+.cs-cta-primary {
+  background: var(--hsm-blue);
+  color: #fff
+}
+
+.cs-cta-primary:hover {
+  background: var(--hsm-blue-hover);
+  transform: translateY(-1px)
+}
+
+.cs-cta-wa {
+  background: rgba(255, 255, 255, .06);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, .18)
+}
+
+.cs-cta-wa:hover {
+  background: rgba(37, 211, 102, .16);
+  border-color: rgba(37, 211, 102, .55);
+  transform: translateY(-1px)
 }
 
 .cs-walk {
