@@ -75,7 +75,7 @@ architecture_flow:
   - step: One audio session coordinates recitation, radio and tafsir
   - step: Background playback with lock-screen controls via audio_service
   - step: Bookmarks, favourites and position saved locally
-banner: images/quran-kareem/quran-cover.png
+banner: images/quran-kareem/quran-cover-v2.png
 mockups:
   - caption: Onboarding
     image: images/quran-kareem/10-onboarding.png
