@@ -10,23 +10,6 @@ short_description: "Arabic news app that starts with Egypt, then the Arab world
 icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
 order: 14
 accent_color: "#0B6B4F"
-mockups:
-  - caption: Onboarding
-    image: images/breaking-news-أخبار-دلوقتي/08-onboarding.png
-  - caption: Home
-    image: images/breaking-news-أخبار-دلوقتي/breaking-news-home.png
-  - caption: Home dark
-    image: images/breaking-news-أخبار-دلوقتي/02-home-dark.png
-  - caption: Arab world
-    image: images/breaking-news-أخبار-دلوقتي/03-arab-world.png
-  - caption: World
-    image: images/breaking-news-أخبار-دلوقتي/04-world.png
-  - caption: Article
-    image: images/breaking-news-أخبار-دلوقتي/05-article-arabic.png
-  - caption: Search
-    image: images/breaking-news-أخبار-دلوقتي/06-search.png
-  - caption: Saved
-    image: images/breaking-news-أخبار-دلوقتي/07-saved.png
 overview: >
   Breaking News (أخبار دلوقتي) is an Arabic news app that starts where its
   readers live: Egypt first, then the Arab world, then the world. Story-circle
@@ -35,10 +18,7 @@ overview: >
   happened before you commit to reading it.
 
 
-  Version 2.1.0 rebuilt the original 2022 app with the Dlwaqti identity —
-  Arabic-first, light and dark, search, saved articles and sharing, with no
-  ads and no account. Where the news source has no direct Egypt feed, Egypt
-  coverage is aggregated by keyword and presented honestly as such.
+  Version 2.1.0 rebuilt the original 2022 app with the Dlwaqti identity — Arabic-first, light and dark, search, saved articles and sharing, with no ads and no account. Where the news source has no direct Egypt feed, Egypt coverage is aggregated by keyword and presented honestly as such.
 stats:
   - number: 2.1.0
     label: Current version with the Dlwaqti identity
@@ -51,8 +31,8 @@ stats:
 capabilities:
   - icon: 🇪🇬
     title: Egypt-first feed
-    description: Egyptian headlines lead the home screen, followed by the Arab
-      world and world sections — the order an Egyptian reader actually wants.
+    description: Egyptian headlines lead the home screen, followed by the Arab world
+      and world sections — the order an Egyptian reader actually wants.
   - icon: ⚡
     title: Live breaking ticker
     description: A scrolling ticker carries the latest breaking headlines across the
@@ -85,15 +65,32 @@ architecture_text: >
   injected at build time, never committed. Egypt coverage is aggregated by
   keyword because the source has no direct Egypt feed; results are ranked and
   de-duplicated before they reach the feed. Saved articles live in local
-  storage, images are cached, Firebase Remote Config drives the version gate
-  and Sentry watches for crashes. Releases ship through Fastlane and GitHub
-  Actions.
+  storage, images are cached, Firebase Remote Config drives the version gate and
+  Sentry watches for crashes. Releases ship through Fastlane and GitHub Actions.
 architecture_flow:
   - step: News API
   - step: Dio client
   - step: Repository
   - step: BLoC
   - step: Feed & article
+banner: images/breaking-news-أخبار-دلوقتي/breaking-cover.png
+mockups:
+  - caption: Onboarding
+    image: images/breaking-news-أخبار-دلوقتي/08-onboarding.png
+  - caption: Home
+    image: images/breaking-news-أخبار-دلوقتي/breaking-news-home.png
+  - caption: Home dark
+    image: images/breaking-news-أخبار-دلوقتي/02-home-dark.png
+  - caption: Arab world
+    image: images/breaking-news-أخبار-دلوقتي/03-arab-world.png
+  - caption: World
+    image: images/breaking-news-أخبار-دلوقتي/04-world.png
+  - caption: Article
+    image: images/breaking-news-أخبار-دلوقتي/05-article-arabic.png
+  - caption: Search
+    image: images/breaking-news-أخبار-دلوقتي/06-search.png
+  - caption: Saved
+    image: images/breaking-news-أخبار-دلوقتي/07-saved.png
 challenges:
   - label: Data Source
     title: No Egypt feed exists — so build one honestly
