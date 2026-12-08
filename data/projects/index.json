@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:19:52.697Z",
+  "generated": "2026-12-08T18:23:26.468Z",
   "count": 13,
   "projects": [
     {
@@ -445,6 +445,7 @@
       "short_description": "All-in-one Islamic app with Quran, Hadith, Azkar, Zakat calculator, and prayer tools. Built with bilingual AR/EN support, light & dark themes, and the full Quran and Hadith bundled for offline use.",
       "icon": "images/muslim-app/muslim_icon.png",
       "order": 9,
+      "accent_color": "#B7935F",
       "tech_tags": [
         {
           "tag": "Flutter"
