@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:36:11.564Z",
+  "generated": "2026-12-08T17:37:29.421Z",
   "count": 13,
   "projects": [
     {
@@ -490,7 +490,7 @@
     {
       "slug": "tripso",
       "name": "Tripso",
-      "category": "Travel Planning · Atlas Journal Redesign",
+      "category": "Travel Planning · Full Redesign",
       "badge": "Personal Project",
       "period": "Nov 2024 – Present",
       "short_description": "Travel companion rebuilt with the Atlas Journal design: explore 20 countries, 59 cities and 236 real places with real ratings, plan trips day by day, and keep a wishlist — built on Flutter and Firebase with real data throughout, no invented ratings or plans.",
