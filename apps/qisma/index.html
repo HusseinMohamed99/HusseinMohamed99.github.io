@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قِسمة Qisma — قسّم المصروفات وسوّي الحساب من غير لخبطة</title>
+<meta name="description" content="قِسمة تطبيق تقسيم مصروفات يعمل دون اتصال أولًا وبدون حساب إجباري: سجّل مين دفع، قسّم بالتساوي أو بمبالغ مخصصة، واحصل على أقل عدد من الدفعات لتسوية المجموعة كلها.">
+<link rel="icon" type="image/svg+xml" href="../../images/splitly-قسمة/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"IBM Plex Sans Arabic","Cairo",system-ui,sans-serif;background:#04120d;color:#ecfdf5;line-height:1.8;overflow-wrap:break-word}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1080px;margin-inline:auto;padding-inline:18px}
+  h1,h2,h3{font-family:"Cairo","IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+  .hero{position:relative;padding:56px 0 64px;background:
+    radial-gradient(560px 340px at 85% -60px,rgba(16,185,129,.38),transparent 65%),
+    radial-gradient(460px 300px at 8% 110%,rgba(245,158,11,.20),transparent 65%),
+    linear-gradient(160deg,#061a14 0%,#04231a 55%,#03130d 100%)}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+  @media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+  .badge{display:inline-block;background:rgba(16,185,129,.16);border:1px solid rgba(16,185,129,.55);color:#6ee7b7;font-weight:700;font-size:.85rem;padding:4px 14px;border-radius:999px;margin-bottom:18px}
+  .app-id{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+  .app-icon{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid #10b981;box-shadow:0 14px 34px rgba(16,185,129,.35);background:#061a14;flex:none}
+  .app-name{font-size:clamp(2.4rem,9vw,3.6rem);font-weight:900}
+  .app-name .en{color:#34d399;font-size:.55em;letter-spacing:.5px}
+  .tagline{font-size:clamp(1.15rem,4.5vw,1.5rem);font-weight:700;color:#d1fae5;max-width:34em}
+  .tagline b{color:#fbbf24}
+  .sub{color:#a7c9bb;margin-top:10px;max-width:36em}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#10b981,#059669);color:#fff;font-family:"Cairo",sans-serif;font-weight:800;font-size:1.05rem;text-decoration:none;padding:14px 28px;border-radius:16px;box-shadow:0 12px 28px rgba(16,185,129,.4);transition:transform .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn svg{flex:none}
+  .rating{display:flex;align-items:center;gap:8px;color:#a7c9bb;font-size:.95rem}
+  .stars{color:#3f5f52;font-size:1.15rem;letter-spacing:2px;direction:ltr}
+  .hero-phone{justify-self:center;width:min(76vw,300px);transform:rotate(-3deg)}
+  .phone{background:#0a0f0d;border:3px solid #1f3a30;border-radius:38px;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+  .phone img{border-radius:29px;width:100%;height:auto}
+  .split-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .chip{background:rgba(255,255,255,.06);border:1px dashed rgba(110,231,183,.5);border-radius:12px;padding:6px 14px;font-size:.9rem;color:#d1fae5}
+  .chip b{color:#fbbf24}
+  section{padding:56px 0}
+  .light{background:#f4fbf7;color:#0b2e21}
+  .light .muted{color:#43685a}
+  .kicker{color:#059669;font-weight:800;font-family:"Cairo",sans-serif;font-size:.95rem;letter-spacing:.4px}
+  h2{font-size:clamp(1.6rem,6vw,2.2rem);font-weight:900;margin-bottom:14px}
+  .muted{color:#a7c9bb}
+  .cards{display:grid;grid-template-columns:1fr;gap:16px;margin-top:26px}
+  @media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:960px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{background:#fff;border:1px solid #d7efe2;border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(4,35,26,.06)}
+  .card .ic{font-size:1.7rem;line-height:1;margin-bottom:10px}
+  .card h3{font-size:1.12rem;font-weight:800;margin-bottom:6px}
+  .card p{color:#43685a;font-size:.97rem}
+  .banner{border-radius:24px;overflow:hidden;border:1px solid rgba(110,231,183,.35);box-shadow:0 24px 50px rgba(0,0,0,.45);margin:26px 0}
+  .banner img{width:100%;height:auto}
+  .honesty{background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.5);border-radius:16px;padding:16px 20px;color:#fde68a;font-weight:600;margin:20px 0}
+  .features{list-style:none;display:grid;grid-template-columns:1fr;gap:14px;margin-top:22px}
+  @media(min-width:760px){.features{grid-template-columns:repeat(2,1fr)}}
+  .features li{background:rgba(255,255,255,.05);border:1px solid rgba(110,231,183,.28);border-radius:16px;padding:16px 18px}
+  .features b{color:#6ee7b7}
+  .stats{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px}
+  @media(min-width:640px){.stats{grid-template-columns:repeat(3,1fr)}}
+  .stat{text-align:center;background:linear-gradient(160deg,rgba(16,185,129,.18),rgba(16,185,129,.05));border:1px solid rgba(16,185,129,.45);border-radius:20px;padding:22px 14px}
+  .stat .n{font-family:"Cairo",sans-serif;font-size:1.9rem;font-weight:900;color:#34d399}
+  .stat .l{color:#c9e8da;font-size:.92rem}
+  .gallery{display:flex;gap:20px;overflow-x:auto;padding:14px 4px 22px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;max-width:100%}
+  .shot{flex:0 0 auto;width:min(72vw,248px);scroll-snap-align:start;text-align:center}
+  .shot .phone{border-radius:34px;padding:8px}
+  .shot .phone img{border-radius:26px}
+  .shot figcaption{margin-top:12px;font-weight:700;color:#d1fae5;font-family:"Cairo",sans-serif}
+  .shot .step{display:inline-block;background:#10b981;color:#fff;font-size:.78rem;font-weight:800;border-radius:999px;padding:1px 10px;margin-inline-end:6px;vertical-align:middle}
+  .scroll-hint{color:#7fae9c;font-size:.9rem}
+  .info{width:100%;border-collapse:collapse;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(4,35,26,.07);margin-top:24px}
+  .info th,.info td{padding:14px 18px;text-align:right;vertical-align:top;border-bottom:1px solid #e2f2e9;font-size:.98rem}
+  .info th{width:34%;color:#047857;font-family:"Cairo",sans-serif;font-weight:800;background:#ecfdf5}
+  .info tr:last-child th,.info tr:last-child td{border-bottom:none}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tag{background:#d1fae5;color:#065f46;border-radius:999px;padding:2px 12px;font-size:.85rem;font-weight:700;direction:ltr}
+  .clarity{display:grid;grid-template-columns:1fr;gap:16px;margin-top:24px}
+  @media(min-width:760px){.clarity{grid-template-columns:repeat(2,1fr)}}
+  .clarity .card{background:rgba(255,255,255,.05);border-color:rgba(110,231,183,.3);box-shadow:none}
+  .clarity .card p{color:#c9e8da}
+  .final{text-align:center;padding:64px 0;background:radial-gradient(520px 300px at 50% -40px,rgba(16,185,129,.35),transparent 65%),#03130d}
+  .final .btn{margin-top:20px}
+  footer{border-top:1px solid rgba(110,231,183,.25);padding:30px 0 40px;text-align:center;color:#8fb8a6;font-size:.95rem;background:#03130d}
+  footer a{color:#6ee7b7;font-weight:700;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  .foot-icon{width:54px;height:54px;border-radius:50%;object-fit:cover;margin:0 auto 12px;border:2px solid #10b981}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">مصروفات مشتركة · يعمل دون اتصال أولًا · عربي / English</span>
+      <div class="app-id">
+        <img class="app-icon" src="../../images/splitly-قسمة/logo.svg" alt="أيقونة تطبيق قِسمة">
+        <h1 class="app-name">قِسمة <span class="en">Qisma</span></h1>
+      </div>
+      <p class="tagline">كل واحد يعرف دفع كام، وعليه كام، ويدفع لمين — <b>من غير جداول، ومن غير ما تعمل حساب.</b></p>
+      <p class="sub">تطبيق تقسيم مصروفات لأصحاب السفر وزملاء السكن وفرق الشغل: سجّل مين دفع، قسّم بالتساوي أو بمبالغ مخصصة، وقِسمة تحسب لك أقل عدد من الدفعات اللازمة لتسوية المجموعة كلها.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.5v16.4c0 .7.2 1.2.5 1.5l.1.1 9.2-9.2v-.2L3.7 2.2l-.1.1zm12 9.1L5.9 1.9l11 6.3-1.3 3.2zm0 1.2l1.3 3.2-11 6.3 9.7-9.5zm3.4-3l-2.9-1.7-1.4 3.5v1.2l1.4 3.5 2.9-1.7c.9-.5.9-1.9 0-2.4v-2.4z" transform="scale(.95)"/></svg>
+          حمّل من Google Play
+        </a>
+        <div class="rating"><span class="stars" aria-hidden="true">☆☆☆☆☆</span><span>لا توجد تقييمات بعد</span></div>
+      </div>
+      <div class="split-chips">
+        <span class="chip">👥 مجموعات للسفر والسكن والشغل</span>
+        <span class="chip">⚖️ تقسيم <b>بالتساوي أو مخصص</b></span>
+        <span class="chip">🤝 تسوية بـ<b>أقل عدد دفعات</b></span>
+        <span class="chip">🔑 يشتغل <b>كضيف</b> من أول مرة</span>
+      </div>
+    </div>
+    <div class="hero-phone phone">
+      <img src="../../images/splitly-قسمة/splitly_06_balances.png" alt="شاشة الأرصدة في تطبيق قِسمة">
+    </div>
+  </div>
+</header>
+
+<section class="light">
+  <div class="wrap">
+    <p class="kicker">ما الجديد</p>
+    <h2>النسخة الحالية على Google Play</h2>
+    <p class="muted">قِسمة متاح الآن للتحميل، ودي أبرز ما تقدّمه النسخة الحالية:</p>
+    <div class="cards">
+      <div class="card"><div class="ic">🔑</div><h3>ابدأ كضيف فورًا</h3><p>إنشاء المجموعات والمصروفات والأرصدة والتسويات كلها تشتغل من غير تسجيل — الحساب اختياري تمامًا.</p></div>
+      <div class="card"><div class="ic">🤝</div><h3>محرك تسوية ذكي</h3><p>خوارزمية مطابقة بين المدينين والدائنين تحسب مين يدفع لمين بأقل عدد ممكن من التحويلات.</p></div>
+      <div class="card"><div class="ic">🌍</div><h3>عربي وإنجليزي</h3><p>تجربة ثنائية اللغة كاملة مع تخطيط RTL/LTR مقصود في كل شاشة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">لمحة عن التطبيق</p>
+    <h2>الحساب بين الصحاب… من غير ما يبوّظ الصحوبية</h2>
+    <div class="banner"><img src="../../images/splitly-قسمة/splitly_00_cover.png" alt="غلاف تطبيق قِسمة"></div>
+    <p>قِسمة يبدأ من وعد بسيط: كل شخص لازم يعرف بالضبط دفع كام، وعليه كام، ويدفع لمين — من غير جداول حسابية ومن غير جدار تسجيل. أنشئ مجموعة، ضيف الأعضاء والمصروفات، وشوف الأرصدة واقتراحات التسوية كضيف، قبل ما تفكر أصلًا في تسجيل الدخول.</p>
+    <p style="margin-top:12px">الفلوس في قِسمة بتتحسب بأصغر وحدة نقدية (قروش/سنتات) من أولها لآخرها — أبدًا مش أرقام عشرية — فالتسوية تطلع قابلة للتكرار بالضبط، مش «قريبة كفاية». ومحرك التسوية يطابق المدينين بالدائنين عشان يقلّل عدد التحويلات اللازمة لتصفير حساب المجموعة، بينما سجلّ مراجعات المصروفات يحتفظ بالتاريخ كامل حتى مع التعديل أو الحذف.</p>
+    <div class="honesty">بصراحة: الصور والوصف في الصفحة دي من التطبيق نفسه، ومش هنعرض أي أرقام تقييم أو تحميلات مش موثّقة — عشان كده التقييم فوق مكتوب «لا توجد تقييمات بعد».</div>
+    <ul class="features">
+      <li>👥 <b>مجموعات وأعضاء:</b> أنشئ مجموعات لرحلة أو شقة أو فريق، وضيف الأعضاء بالاسم — من غير ما حد يحتاج حساب عشان تبدأوا.</li>
+      <li>🧾 <b>تقسيم بالتساوي أو مخصص:</b> قسّم المصروف بالتساوي على أعضاء مختارين، أو حدّد مبالغ دقيقة لكل واحد — والحالتين بيتم التحقق إن مجموعهم يساوي إجمالي المصروف بالضبط.</li>
+      <li>⚖️ <b>محرك أرصدة حتمي:</b> المدفوع والمستحق والصافي بيتحسبوا لكل عضو من سجلّ مراجعات لا يُحذف منه شيء، فالتعديلات والحذف عمرهم ما يضيّعوا التاريخ.</li>
+      <li>🤝 <b>اقتراحات تسوية:</b> خوارزمية مطابقة مدين/دائن تحسب مين يدفع لمين، وتقلّل عدد التحويلات اللازمة لتسوية المجموعة.</li>
+      <li>🔑 <b>ضيف أولًا، والحساب اختياري:</b> التجربة الكاملة — مجموعات ومصروفات وأرصدة وتسوية — تشتغل من غير أي تسجيل؛ الحساب مطلوب بس للنسخ الاحتياطي السحابي والمزامنة بين الأجهزة.</li>
+      <li>🌍 <b>عربي / English:</b> ثنائي اللغة بالكامل مع تخطيط RTL مقصود، مبني على نظام ترجمة Flutter الرسمي بدل أي نصوص ثابتة في الواجهة.</li>
+    </ul>
+    <div class="stats">
+      <div class="stat"><div class="n">0</div><div class="l">قيم مالية عشرية — كل حاجة بأصغر وحدة نقدية</div></div>
+      <div class="stat"><div class="n">ضيف أولًا</div><div class="l">المجموعات والتسوية تشتغل قبل أي تسجيل دخول</div></div>
+      <div class="stat"><div class="n">AR / EN</div><div class="l">ثنائي اللغة مع تخطيط RTL/LTR في كل مكان</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">جولة في التطبيق</p>
+    <h2>شوف قِسمة وهو شغّال</h2>
+    <p class="scroll-hint">لقطات حقيقية من التطبيق — اسحب يمين وشمال عشان تكمّل الجولة ←</p>
+    <div class="gallery">
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_13_splash.png" alt="شاشة البداية في قِسمة" loading="lazy"></div><figcaption><span class="step">١</span>شاشة البداية</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_02_create_group.png" alt="إنشاء مجموعة في قِسمة" loading="lazy"></div><figcaption><span class="step">٢</span>إنشاء مجموعة</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_01_groups_list.png" alt="قائمة المجموعات في قِسمة" loading="lazy"></div><figcaption><span class="step">٣</span>مجموعاتك</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_03_members.png" alt="أعضاء المجموعة في قِسمة" loading="lazy"></div><figcaption><span class="step">٤</span>الأعضاء</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_04_expense_form.png" alt="مصروف مفصّل في قِسمة" loading="lazy"></div><figcaption><span class="step">٥</span>مصروف مفصّل</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_05_expense_detail.png" alt="نصيب كل شخص في قِسمة" loading="lazy"></div><figcaption><span class="step">٦</span>نصيب كل شخص</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_06_balances.png" alt="الأرصدة في قِسمة" loading="lazy"></div><figcaption><span class="step">٧</span>الأرصدة</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_07_settlements.png" alt="التسويات في قِسمة" loading="lazy"></div><figcaption><span class="step">٨</span>التسويات</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_08_bill_split.png" alt="تقسيم الفاتورة في قِسمة" loading="lazy"></div><figcaption><span class="step">٩</span>تقسيم الفاتورة</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_09_no_account.png" alt="اختيار الحساب في قِسمة" loading="lazy"></div><figcaption><span class="step">١٠</span>اختيار الحساب</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="../../images/splitly-قسمة/splitly_12_archived.png" alt="المجموعات المؤرشفة في قِسمة" loading="lazy"></div><figcaption><span class="step">١١</span>المؤرشفة</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <p class="kicker">بيانات التطبيق</p>
+    <h2>كل اللي محتاج تعرفه</h2>
+    <table class="info">
+      <tr><th>الاسم</th><td>قِسمة — Qisma</td></tr>
+      <tr><th>التصنيف</th><td>مصروفات مشتركة · يعمل دون اتصال أولًا · عربي/إنجليزي</td></tr>
+      <tr><th>المنصة</th><td>Android — متاح على Google Play</td></tr>
+      <tr><th>اللغات</th><td>العربية والإنجليزية (RTL/LTR)</td></tr>
+      <tr><th>الحساب</th><td>اختياري — التجربة الكاملة تعمل كضيف؛ الحساب للنسخ الاحتياطي السحابي والمزامنة بين الأجهزة</td></tr>
+      <tr><th>التقييم</th><td>لا توجد تقييمات بعد</td></tr>
+      <tr><th>تقنيات البناء</th><td><span class="tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">GoRouter</span><span class="tag">Drift / SQLite</span><span class="tag">Firebase Auth</span><span class="tag">Cloud Firestore</span><span class="tag">Cloud Functions</span><span class="tag">gen-l10n</span></span></td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">بكل وضوح</p>
+    <h2>من غير لفّ ودوران</h2>
+    <div class="clarity">
+      <div class="card"><h3>🔑 الحساب مش إجباري</h3><p>تقدر تستخدم قِسمة بالكامل كضيف: مجموعات ومصروفات وأرصدة وتسوية، من غير ما تعمل حساب. الحساب موجود بس لو عايز نسخ احتياطي سحابي ومزامنة بين أجهزتك.</p></div>
+      <div class="card"><h3>📴 يشتغل دون اتصال</h3><p>قِسمة مبني «دون اتصال أولًا»: بياناتك بتتخزن محليًا على جهازك (Drift/SQLite)، فتسجيل المصروفات وحساب التسوية مش محتاجين إنترنت.</p></div>
+      <div class="card"><h3>🧮 حسابات دقيقة بالقرش</h3><p>كل المبالغ بتتحسب بأصغر وحدة نقدية وبأعداد صحيحة، مش أرقام عشرية — فمفيش فروق تقريب صغيرة تتراكم وتعمل لخبطة في آخر الرحلة.</p></div>
+      <div class="card"><h3>⭐ مفيش أرقام مخترعة</h3><p>الصفحة دي مش بتعرض تقييمات أو أعداد تحميلات غير موثّقة. تفاصيل المتجر الرسمية — زي الإعلانات أو المشتريات داخل التطبيق إن وُجدت — هتلاقيها محدّثة دايمًا في صفحة التطبيق على Google Play.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>الرحلة الجاية، الحساب عليّنا 😉</h2>
+    <p class="muted">حمّل قِسمة وابدأ أول مجموعة في دقيقة — من غير حساب ومن غير جداول.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly" target="_blank" rel="noopener">حمّل قِسمة من Google Play</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="foot-icon" src="../../images/splitly-قسمة/logo.svg" alt="أيقونة قِسمة">
+    <p>قِسمة Qisma — تطبيق من تطوير Hussein Mohamed</p>
+    <p style="margin-top:8px">عندك سؤال أو اقتراح أو مشكلة؟ <a href="https://husseinmohamed99.github.io/#contact">تواصل معايا من هنا</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
