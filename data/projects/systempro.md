@@ -110,7 +110,7 @@ architecture_flow:
       state; the marketplace cubit also writes its listings to hydrated storage
   - step: BlocBuilder/BlocConsumer widgets rebuild against the state union,
       rendering loading, error, empty, and success cases explicitly
-banner: images/systempro/systempro-cover.png
+banner: images/systempro/systempro-cover-v2.png
 mockups:
   - image: images/uploads/real-estate-home.png
     caption: RealEstate Home
