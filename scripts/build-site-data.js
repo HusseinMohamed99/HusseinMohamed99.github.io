@@ -494,7 +494,7 @@ ${JSON.stringify(jsonLd, null, 2)}
       </div>
       ${(hasAr || hasDark) ? `<p class="cs-sr" id="cs-shot-status" aria-live="polite"></p>` : ""}
       ${walkNote}
-      ${hasMockups ? `<div class="cs-mockup-grid${p.mockup_frame === "none" ? " is-bare" : ""}" data-walk-panel="mockups">${banner}${mockups}</div>` : ""}
+      ${hasMockups ? `<div class="cs-mockup-grid${p.mockup_frame === "none" ? " is-bare" : ""}" data-walk-panel="mockups">${banner}${mockups}</div>` : (banner ? `<div class="cs-mockup-grid" data-walk-panel="mockups">${banner}</div>` : "")}
       ${hasVideo ? `
       <div class="cs-phone-wrap" data-walk-panel="video" style="${hasMockups ? "display:none" : ""}">
         <span class="cs-phone-lbl">Emulator</span>
