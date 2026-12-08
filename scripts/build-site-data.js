@@ -205,6 +205,7 @@ function renderStaticProjectPage(slug, p) {
 <title id="page-title">${htmlEscape(pageTitle)}</title>
 <meta name="description" content="${htmlEscape(pageDesc)}"/>
 <link rel="canonical" href="${canonicalUrl}"/>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg"/>
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon.png"/>
 <link rel="icon" type="image/png" sizes="512x512" href="../../images/brand/hsm-icon-512.png"/>
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png"/>
