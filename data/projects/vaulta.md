@@ -10,15 +10,16 @@ short_description: A money and receipt manager that works on the phone without
 icon: images/vaulta/logo.png
 order: 12
 accent_color: "#334F88"
-overview: >
-  Vaulta is built around one idea: your financial memory, not just your expense
-  list. A receipt can be scanned, itemized, linked to the expense it paid for
-  and to the warranty it proves, while bills, subscriptions, budgets, savings
-  goals and debts sit on the same local ledger. Every screen works in Arabic and
-  English, right-to-left and left-to-right, in light and dark.
+overview: >-
+  Vaulta (فولتا) is a bilingual personal-finance app that keeps money and
+  receipts together on the phone. Accounts and transactions, budgets, savings
+  goals, debts and subscriptions sit beside a receipt vault with on-device
+  Arabic and English scanning, itemized splits, and warranty and bill tracking
+  with reminders. Reports cover spending, net worth and cash flow, and the whole
+  app mirrors between Arabic RTL and English LTR.
 
 
-  Core use needs no account and no connection: money, receipts and their files live in the app's private storage on the phone, receipt text is read on the device, and data leaves it only as a backup or CSV file the user saves. Sign-in, cloud sync and shared household spaces are already built against a provider-independent contract, but no server is connected yet — those screens say so rather than pretending. The app is in active development and not yet released.
+  The app works without an account: there is no server behind it, cloud sync is switched off, and backups and exports are files you save and restore yourself. Vaulta is built offline-first, so your money data never leaves your phone.
 stats:
   - number: "0"
     label: Floating-point numbers in money math — every amount is checked integer
