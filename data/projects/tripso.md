@@ -1,6 +1,6 @@
 ---
 name: Tripso
-category: Travel Planning · Atlas Journal Redesign
+category: Travel Planning · Full Redesign
 badge: Personal Project
 period: Nov 2024 – Present
 short_description: "Travel companion rebuilt with the Atlas Journal design:
@@ -9,23 +9,18 @@ short_description: "Travel companion rebuilt with the Atlas Journal design:
   real data throughout, no invented ratings or plans."
 icon: images/tripso/tripso_icon.png
 order: 10
-overview: >
-  Tripso is a Flutter travel-planning app for people who want to build their own
-  day-by-day itinerary instead of booking a fixed package tour. Users browse
-  curated cities across Egypt, Italy, France and the UAE, read and listen to the
-  history of each landmark, save places to a wishlist, then pick a date range
-  and assign sights to each day of the trip. Everything — accounts, cities,
-  places, wishlists and itineraries — is backed by Firebase, with live weather
-  pulled from WeatherAPI, so plans stay in sync across sessions and devices. It
-  was Hussein's graduation project, and the first full app where Cubit state
-  management and Firebase auth were put into practice end to end.
+overview: "TRIPSO is a travel companion rebuilt from the ground up: explore 20
+  countries, 59 cities and 236 real places with real ratings, open a city to see
+  its sights, plan trips day by day, search across everything, and keep a
+  wishlist for later. The data is real throughout — no invented ratings, prices
+  or plans."
 stats:
-  - number: "4"
-    label: "Countries covered: Egypt, UAE, France, Italy"
-  - number: Graduation
-    label: Final year project, built solo
-  - number: Cubit
-    label: First full app built with Cubit + Dio
+  - number: "20"
+    label: Countries
+  - number: "59"
+    label: Cities
+  - number: "236"
+    label: Real places
 capabilities:
   - icon: 🗺️
     title: Day-by-Day Itinerary Builder
