@@ -1,148 +1,167 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>5X Fitness | احضر، سجّل، وتقدّم</title>
-<meta name="description" content="5X Fitness: حضور الجيم وسلاسل الأيام، بلانك يومي يتصاعد وحده، تسجيل تمارين من مكتبة 42 تمرينًا، وتقدّم جسمك مرسومًا مقابل قياسات InBody. عربي وإنجليزي.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Ccircle cx='50' cy='50' r='50'/%3E%3C/clipPath%3E%3C/defs%3E%3Cimage href='https://husseinmohamed99.github.io/images/5x-fitness/logo.png' width='100' height='100' clip-path='url(%23c)'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="5X Fitness: حضور الجيم، بلانك يومي، تسجيل تمارين، وتقدّم جسمك — بالعربية والإنجليزية."/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Ccircle cx='50' cy='50' r='50'/%3E%3C/clipPath%3E%3C/defs%3E%3Cimage href='https://husseinmohamed99.github.io/images/5x-fitness/logo.png' width='100' height='100' clip-path='url(%23c)'/%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet"/>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.8;overflow-x:hidden}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-img{max-width:100%}
-section{padding:3.2rem 0}
-h2{font-size:clamp(1.5rem,4.5vw,2.1rem);margin-bottom:1.1rem}
-.gallery{display:flex;gap:1.1rem;overflow-x:auto;padding:1rem .2rem 1.4rem;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
-.gallery figure{flex:0 0 min(225px,66vw);scroll-snap-align:start;text-align:center}
-.phone{border-radius:30px;padding:9px;background:#101418;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.phone img{border-radius:22px;display:block;width:100%}
-figcaption{margin-top:.6rem;font-weight:600;font-size:.92rem}
-.feats{list-style:none;display:grid;gap:.9rem}
-.feats li{padding:1rem 1.2rem;border-radius:16px}
-table{width:100%;border-collapse:collapse}
-td{padding:.75rem 1rem;border-bottom:1px solid rgba(128,128,128,.25)}
-td:first-child{font-weight:700;width:38%}
-.btn{display:inline-block;padding:.95rem 2.2rem;border-radius:999px;font-weight:800;font-size:1.05rem;text-decoration:none;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}
-.stars{letter-spacing:.3rem;font-size:1.2rem;opacity:.55}
-footer{padding:2.4rem 0;text-align:center}
-footer a{font-weight:700}
-.banner{width:100%;border-radius:22px;display:block;box-shadow:0 22px 50px rgba(0,0,0,.35)}
-
-body{background:#05090f;color:#e6f6ff}
-.hero{padding:4.5rem 0 3.5rem;text-align:center;position:relative;background:radial-gradient(900px 500px at 85% -10%,rgba(0,212,255,.35) 0%,transparent 60%),radial-gradient(700px 420px at 8% 110%,rgba(0,212,255,.18) 0%,transparent 60%),linear-gradient(160deg,#07131f,#05090f)}
-.hero .icon{width:128px;height:128px;border-radius:50%;border:4px solid #00d4ff;box-shadow:0 0 42px rgba(0,212,255,.45)}
-.hero h1{font-size:clamp(2.6rem,9vw,4.4rem);font-weight:800;margin-top:1.1rem;color:#fff;letter-spacing:.01em}
-.hero h1 .x{color:#00d4ff}
-.hero .tag{font-size:clamp(1.05rem,3vw,1.3rem);color:#a8d8ee;max-width:640px;margin:.6rem auto 1.6rem}
-.btn-play{background:linear-gradient(135deg,#00d4ff,#0090c8);color:#02141d;box-shadow:0 14px 36px rgba(0,212,255,.4)}
-.rate{margin-top:1.1rem;color:#7fb8d4}
-.chips{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-top:1.6rem}
-.chips span{border:1px solid rgba(0,212,255,.45);border-radius:999px;padding:.3rem 1rem;font-size:.9rem;color:#c9ecff}
-h2{color:#fff} h2 .dot{color:#00d4ff}
-.card{background:#0a1622;border:1px solid rgba(0,212,255,.18);border-radius:22px;padding:1.6rem}
-.feats li{background:#0a1622;border:1px solid rgba(0,212,255,.15);border-inline-start:5px solid #00d4ff}
-.feats b{color:#00d4ff}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;text-align:center}
-.stats div{background:#0a1622;border-radius:18px;padding:1.3rem .8rem;border:1px solid rgba(0,212,255,.15)}
-.stats .n{font-size:1.9rem;font-weight:800;color:#00d4ff;line-height:1.2}
-.stats .l{color:#a8d8ee;font-size:.92rem}
-figcaption{color:#c9ecff}
-footer{color:#7fb8d4;border-top:1px solid rgba(0,212,255,.15)}
-footer a{color:#00d4ff}
-.cta{text-align:center;background:radial-gradient(700px 340px at 50% 120%,rgba(0,212,255,.3) 0%,transparent 65%)}
+:root{--bg:#05080b;--panel:#0b1116;--cy:#00d4ff;--cy2:#7ceaff;--w:#f2f7fa;--mut:#93a7b3}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--w);line-height:1.8;overflow-x:hidden}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+a{color:var(--cy2)}
+.latin{font-family:'Anton',sans-serif;letter-spacing:.02em}
+/* HERO split */
+.hero{position:relative;padding:3.2rem 0 5.5rem;overflow:hidden;background:linear-gradient(160deg,#07131c 0%,var(--bg) 62%)}
+.giant{position:absolute;top:-4rem;inset-inline-end:-1rem;font-family:'Anton';font-size:clamp(15rem,52vw,34rem);line-height:.85;color:transparent;-webkit-text-stroke:2px rgba(0,212,255,.22);direction:ltr;pointer-events:none;user-select:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.kicker{display:inline-block;background:var(--cy);color:#02141c;font-weight:900;padding:.15rem .9rem;transform:skewX(-12deg);font-size:.95rem}
+h1{font-size:clamp(2.6rem,10vw,5.2rem);font-weight:900;line-height:1.15;margin-top:1rem}
+h1 .x{font-family:'Anton';color:var(--cy);direction:ltr;display:inline-block;text-shadow:6px 6px 0 rgba(0,212,255,.25)}
+.tag{font-size:clamp(1.08rem,4vw,1.35rem);color:#d7e6ee;max-width:540px;margin-top:1rem;font-weight:700}
+.btn{display:inline-block;margin-top:1.7rem;background:var(--cy);color:#02141c;font-weight:900;font-size:1.15rem;text-decoration:none;padding:.9rem 2.4rem;transform:skewX(-12deg);box-shadow:8px 8px 0 rgba(0,212,255,.28)}
+.btn span{display:inline-block;transform:skewX(12deg)}
+.rate{margin-top:1.1rem;color:var(--mut);font-weight:700}.rate .stars{color:var(--cy);letter-spacing:.3em}
+.hero-phone{justify-self:center;transform:rotate(-6deg)}
+.hero-phone img{width:min(270px,66vw);aspect-ratio:9/19;object-fit:cover;display:block;border:3px solid var(--cy);border-radius:26px;box-shadow:16px 16px 0 rgba(0,212,255,.35);background:var(--panel)}
+.hero-icon{width:74px;height:74px;border-radius:50%;border:3px solid var(--cy);display:block;margin-bottom:1rem;object-fit:cover}
+/* marquee */
+.marquee{background:var(--cy);color:#02141c;overflow:hidden;transform:rotate(-1.2deg) scale(1.02);padding:.55rem 0;font-weight:900;font-size:1.05rem;white-space:nowrap}
+.marquee .track{display:inline-block;animation:mq 26s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
+@media(prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+/* slashed sections */
+section{padding:4.2rem 0 1rem;position:relative}
+.slash{clip-path:polygon(0 0,100% 2.2rem,100% 100%,0 100%);background:var(--panel);margin-top:3rem;padding-top:5.2rem}
+h2{font-size:clamp(2rem,8vw,3.4rem);font-weight:900;line-height:1.25}
+h2 .no{font-family:'Anton';color:transparent;-webkit-text-stroke:1.5px var(--cy);direction:ltr;display:inline-block;margin-inline-end:.6rem}
+.lead{max-width:760px;margin-top:1rem;color:#d7e6ee;font-size:1.1rem;font-weight:700}
+.cover{margin-top:2rem;border:3px solid var(--cy);box-shadow:14px 14px 0 rgba(0,212,255,.3);transform:rotate(-1deg)}
+.cover img{width:100%;display:block}
+.feats{list-style:none;margin-top:2.4rem;display:grid;grid-template-columns:1fr 1fr;gap:0}
+.feats li{border-top:2px solid rgba(0,212,255,.3);padding:1.2rem .4rem;color:#d7e6ee}
+.feats li:nth-child(odd){padding-inline-end:2rem}
+.feats b{display:block;font-size:1.25rem;font-weight:900;color:var(--w)}
+.feats b::before{content:"// ";color:var(--cy);font-family:'Anton'}
+/* scoreboard */
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.6rem}
+.score{background:#02070a;border:2px solid rgba(0,212,255,.5);padding:1.6rem 1rem;text-align:center;transform:skewX(-6deg)}
+.score .n{font-family:'Anton';font-size:clamp(2.6rem,10vw,4.6rem);color:var(--cy);line-height:1;direction:ltr;text-shadow:4px 4px 0 rgba(0,212,255,.25)}
+.score .l{color:var(--mut);font-weight:700;margin-top:.5rem;line-height:1.6}
+/* gallery */
+.strip{display:flex;gap:1.6rem;overflow-x:auto;padding:2.6rem .6rem 2rem;-webkit-overflow-scrolling:touch}
+.shot{flex:0 0 auto;width:min(220px,64vw);text-align:center}
+.shot:nth-child(odd){transform:rotate(-2.5deg)}.shot:nth-child(even){transform:rotate(2deg) translateY(14px)}
+.shot img{width:100%;aspect-ratio:9/19;object-fit:cover;display:block;border:3px solid #16303e;border-radius:24px;box-shadow:10px 10px 0 rgba(0,212,255,.4);background:var(--panel)}
+.shot figcaption{margin-top:1rem;font-weight:900;color:var(--cy2)}
+/* data + honest */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:start}
+.data div{display:flex;justify-content:space-between;gap:1.4rem;padding:.8rem .2rem;border-bottom:2px solid rgba(0,212,255,.22)}
+.data dt{color:var(--cy);font-weight:900;flex:0 0 auto}
+.data dd{text-align:left;color:#d7e6ee;font-weight:700}
+.honest{border:3px solid var(--cy);padding:1.8rem;box-shadow:12px 12px 0 rgba(0,212,255,.3);background:#02070a;color:#d7e6ee;font-weight:700}
+.honest h2{font-size:clamp(1.7rem,6vw,2.4rem);margin-bottom:.8rem}
+.cta{text-align:center;padding:4.5rem 0 1rem;position:relative;overflow:hidden}
+.cta .big{font-size:clamp(2.2rem,9vw,4rem);font-weight:900;line-height:1.3}
+.cta .big em{font-style:normal;color:var(--cy)}
+footer{text-align:center;color:var(--mut);padding:2.6rem 1rem 3.2rem;font-weight:700}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-phone{margin-top:1rem}.feats{grid-template-columns:1fr}.board{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap">
-<img class="icon" src="../../images/5x-fitness/logo.png" alt="أيقونة 5X Fitness" fetchpriority="high">
-<h1>5<span class="x">X</span> Fitness</h1>
-<p class="tag">مش تطبيق فيديوهات تمرين. ده تطبيق العادات اللي بتتراكم: حضرت النهاردة؟ سجّلت المجموعة؟ وهدف البلانك لسه بيطلع؟</p>
-<a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness" target="_blank" rel="noopener">حمّله من Google Play</a>
-<p class="rate"><span class="stars">☆☆☆☆☆</span><br>لا توجد تقييمات بعد</p>
-<div class="chips"><span>🏋️ حضور وسلاسل أيام</span><span>⏱️ بلانك يومي</span><span>📚 42 تمرينًا</span><span>📈 تقدّم الجسم وInBody</span><span>🔐 خصوصية واضحة</span></div>
-</div></header>
+<header class="hero">
+  <div class="giant">5X</div>
+  <div class="wrap hero-grid">
+    <div>
+      <img class="hero-icon" src="../../images/5x-fitness/logo.png" alt="أيقونة 5X Fitness"/>
+      <span class="kicker">مش فيديوهات تمرين. عادات بتتراكم.</span>
+      <h1><span class="x">5X</span> Fitness<br/>احضر. سجّل. تقدّم.</h1>
+      <p class="tag">ده تطبيق العادات اللي بتتراكم: حضرت النهاردة؟ سجّلت المجموعة؟ وهدف البلانك لسه بيطلع؟</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness" target="_blank" rel="noopener"><span>حمّله من Google Play</span></a>
+      <p class="rate"><span class="stars">☆☆☆☆☆</span> لا توجد تقييمات بعد</p>
+    </div>
+    <figure class="hero-phone"><img src="../../images/5x-fitness/fitness_03_home.png" alt="الشاشة الرئيسية في 5X Fitness"/></figure>
+  </div>
+</header>
+<div class="marquee" aria-hidden="true"><span class="track">🏋️ حضور وسلاسل أيام ✦ ⏱️ بلانك يومي ✦ 📚 42 تمرينًا ✦ 📈 تقدّم الجسم وInBody ✦ 🔐 خصوصية واضحة ✦ 🏋️ حضور وسلاسل أيام ✦ ⏱️ بلانك يومي ✦ 📚 42 تمرينًا ✦ 📈 تقدّم الجسم وInBody ✦ 🔐 خصوصية واضحة ✦&nbsp;</span></div>
 
-<section><div class="wrap">
-<h2>ما الجديد<span class="dot">.</span></h2>
-<div class="card"><p>التطبيق مبني بالعربية والإنجليزية من أول يوم، وكل شاشة مراجعة باتجاه RTL. شاشة خصوصية بلغة بسيطة تصدّر لك كل ما يحتفظ به التطبيق عنك في ملف تشاركه بنفسك، وتسجيل تمرينك يكمل دون إنترنت في بدروم الجيم ثم يتزامن وحده عند عودة الاتصال.</p></div>
-</div></section>
+<section class="wrap">
+  <h2><span class="no">01</span>ما الجديد</h2>
+  <p class="lead">التطبيق مبني بالعربية والإنجليزية من أول يوم، وكل شاشة مراجعة باتجاه RTL. شاشة خصوصية بلغة بسيطة تصدّر لك كل ما يحتفظ به التطبيق عنك في ملف تشاركه بنفسك، وتسجيل تمرينك يكمل دون إنترنت في بدروم الجيم ثم يتزامن وحده عند عودة الاتصال.</p>
+</section>
 
-<section><div class="wrap">
-<h2>لمحة عن التطبيق<span class="dot">.</span></h2>
-<img class="banner" src="../../images/5x-fitness/fitness_00_cover.png" alt="5X Fitness" loading="lazy" decoding="async">
-<p style="margin:1.4rem 0">5X Fitness رفيق لياقة ومتابعة عادات: حضور الجيم، بلانك يومي، تسجيل تمارين، وتقدّم جسمك — بالعربية والإنجليزية من الأساس. وبصراحة: بياناتك في حسابك، وشاشة الخصوصية داخل التطبيق تريك وتصدّر لك كل ما يحتفظ به عنك، لا مجرد رابط سياسة.</p>
-<ul class="feats">
-<li><b>حضور الجيم:</b> تسجيل حضور مقابل هدف أسبوعي، مع سلاسل أيام وسجل كامل — العادة التي يُبنى عليها باقي التطبيق.</li>
-<li><b>بلانك كل يوم:</b> بلانك مؤقّت يومي هدفه يتصاعد وحده كلما واصلت الحضور، حتى تضع هدفك بنفسك.</li>
-<li><b>تسجيل التمارين:</b> تمارين ومجموعات وأوزان بالكيلو أو الرطل، تختارها من المكتبة أو تكتبها بحرية.</li>
-<li><b>مكتبة تمارين:</b> 42 حركة عبر الدفع والسحب والأرجل والجزء العلوي والسفلي، بتعليمات باللغتين ومجموعات وتكرارات وراحة مقترحة، و32 منها برسوم توضيحية تتحرك بين بداية الرفعة ونهايتها.</li>
-<li><b>تقدّم جسمك:</b> قياساتك وأرقام InBody مرسومة عبر الزمن، وتوصيات تُقرأ مباشرة من سجلّك أنت.</li>
-<li><b>خصوصية بالتصميم:</b> شاشة خصوصية بلغة بسيطة تصدّر كل بياناتك ملفًا تشاركه بنفسك، مع حذف كامل للحساب.</li>
-</ul>
-</div></section>
+<section class="slash">
+  <div class="wrap">
+    <h2><span class="no">02</span>لمحة عن التطبيق</h2>
+    <div class="cover"><img src="../../images/5x-fitness/fitness_00_cover.png" alt="5X Fitness"/></div>
+    <p class="lead">5X Fitness رفيق لياقة ومتابعة عادات: حضور الجيم، بلانك يومي، تسجيل تمارين، وتقدّم جسمك — بالعربية والإنجليزية من الأساس.</p>
+    <p class="lead">وبصراحة: بياناتك في حسابك، وشاشة الخصوصية داخل التطبيق تريك وتصدّر لك كل ما يحتفظ به عنك، لا مجرد رابط سياسة.</p>
+    <ul class="feats">
+      <li><b>حضور الجيم</b>تسجيل حضور مقابل هدف أسبوعي، مع سلاسل أيام وسجل كامل — العادة التي يُبنى عليها باقي التطبيق.</li>
+      <li><b>بلانك كل يوم</b>بلانك مؤقّت يومي هدفه يتصاعد وحده كلما واصلت الحضور، حتى تضع هدفك بنفسك.</li>
+      <li><b>تسجيل التمارين</b>تمارين ومجموعات وأوزان بالكيلو أو الرطل، تختارها من المكتبة أو تكتبها بحرية.</li>
+      <li><b>مكتبة تمارين</b>42 حركة عبر الدفع والسحب والأرجل والجزء العلوي والسفلي، بتعليمات باللغتين ومجموعات وتكرارات وراحة مقترحة، و32 منها برسوم توضيحية تتحرك بين بداية الرفعة ونهايتها.</li>
+      <li><b>تقدّم جسمك</b>قياساتك وأرقام InBody مرسومة عبر الزمن، وتوصيات تُقرأ مباشرة من سجلّك أنت.</li>
+      <li><b>خصوصية بالتصميم</b>شاشة خصوصية بلغة بسيطة تصدّر كل بياناتك ملفًا تشاركه بنفسك، مع حذف كامل للحساب.</li>
+    </ul>
+    <div class="board">
+      <div class="score"><div class="n">42</div><div class="l">تمرينًا في المكتبة، 32 منها برسوم توضيحية</div></div>
+      <div class="score"><div class="n">AR/EN</div><div class="l">ثنائي اللغة من الأساس، وكل شاشة مراجعة RTL</div></div>
+      <div class="score"><div class="n">3</div><div class="l">بيئات Firebase معزولة: تطوير وتجريب وإنتاج</div></div>
+    </div>
+  </div>
+</section>
 
-<section><div class="wrap">
-<h2>أرقام تهمّك<span class="dot">.</span></h2>
-<div class="stats">
-<div><div class="n">42</div><div class="l">تمرينًا في المكتبة، 32 منها برسوم توضيحية</div></div>
-<div><div class="n">عربي / EN</div><div class="l">ثنائي اللغة من الأساس، وكل شاشة مراجعة RTL</div></div>
-<div><div class="n">3</div><div class="l">بيئات Firebase معزولة: تطوير وتجريب وإنتاج</div></div>
+<section class="wrap">
+  <h2><span class="no">03</span>من داخل التطبيق</h2>
+  <div class="strip">
+<figure class="shot"><img src="../../images/5x-fitness/fitness_01_signin.png" alt="تسجيل الدخول" loading="lazy" decoding="async"/><figcaption>تسجيل الدخول</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_02_signup.png" alt="إنشاء حساب" loading="lazy" decoding="async"/><figcaption>إنشاء حساب</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_03_home.png" alt="الرئيسية" loading="lazy" decoding="async"/><figcaption>الرئيسية</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_04_workout_active.png" alt="تمرين جارٍ" loading="lazy" decoding="async"/><figcaption>تمرين جارٍ</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_05_library.png" alt="مكتبة التمارين" loading="lazy" decoding="async"/><figcaption>مكتبة التمارين</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_06_exercise.png" alt="تفاصيل التمرين" loading="lazy" decoding="async"/><figcaption>تفاصيل التمرين</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_07_workout_stats.png" alt="إحصائيات التمرين" loading="lazy" decoding="async"/><figcaption>إحصائيات التمرين</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_08_progress_week.png" alt="تقدّم الأسبوع" loading="lazy" decoding="async"/><figcaption>تقدّم الأسبوع</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_09_progress_month.png" alt="تقدّم الشهر" loading="lazy" decoding="async"/><figcaption>تقدّم الشهر</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_10_body.png" alt="قياسات InBody" loading="lazy" decoding="async"/><figcaption>قياسات InBody</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_11_measurement.png" alt="القياسات" loading="lazy" decoding="async"/><figcaption>القياسات</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_12_profile.png" alt="الملف الشخصي" loading="lazy" decoding="async"/><figcaption>الملف الشخصي</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_13_notifications.png" alt="الإشعارات" loading="lazy" decoding="async"/><figcaption>الإشعارات</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_14_plank.png" alt="بلانك اليوم" loading="lazy" decoding="async"/><figcaption>بلانك اليوم</figcaption></figure>
+<figure class="shot"><img src="../../images/5x-fitness/fitness_15_report.png" alt="التقرير" loading="lazy" decoding="async"/><figcaption>التقرير</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="cols">
+    <div>
+      <h2><span class="no">04</span>بيانات التطبيق</h2>
+      <dl class="data" style="margin-top:1.6rem">
+        <div><dt>الاسم</dt><dd>5X Fitness</dd></div>
+        <div><dt>الفئة</dt><dd>لياقة ومتابعة عادات</dd></div>
+        <div><dt>المنصة</dt><dd>Android — متاح على Google Play</dd></div>
+        <div><dt>اللغات</dt><dd>العربية والإنجليزية</dd></div>
+        <div><dt>الإنترنت</dt><dd>تسجيل التمرين يعمل دون اتصال ويتزامن عند عودته</dd></div>
+        <div><dt>الحساب</dt><dd>يحتاج حسابًا لحفظ بياناتك ومزامنتها</dd></div>
+        <div><dt>التقييمات</dt><dd>لا توجد تقييمات بعد</dd></div>
+      </dl>
+    </div>
+    <div class="honest">
+      <h2>بكل وضوح</h2>
+      <p>5X Fitness متاح على Google Play ويحتاج حسابًا لأن بيانات تمرينك وقياساتك تُحفظ وتتزامن عبر Firebase. داخل التطبيق شاشة خصوصية بلغة بسيطة: ترى ما يحتفظ به عنك، وتصدّره كله ملفًا، أو تحذف حسابك بالكامل. التسجيل في الجيم لا يتوقف على الشبكة؛ يعمل دون إنترنت ويتزامن لاحقًا.</p>
+    </div>
+  </div>
+</section>
+
+<div class="cta wrap">
+  <p class="big">احضر النهاردة.<br/><em>والباقي بيتراكم.</em></p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness" target="_blank" rel="noopener"><span>حمّله من Google Play</span></a>
 </div>
-</div></section>
-
-<section><div class="wrap">
-<h2>من داخل التطبيق<span class="dot">.</span></h2>
-<div class="gallery">
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_01_signin.png" alt="تسجيل الدخول" loading="lazy" decoding="async"></div><figcaption>تسجيل الدخول</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_02_signup.png" alt="إنشاء حساب" loading="lazy" decoding="async"></div><figcaption>إنشاء حساب</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_03_home.png" alt="الرئيسية" loading="lazy" decoding="async"></div><figcaption>الرئيسية</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_04_workout_active.png" alt="تمرين جارٍ" loading="lazy" decoding="async"></div><figcaption>تمرين جارٍ</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_05_library.png" alt="مكتبة التمارين" loading="lazy" decoding="async"></div><figcaption>مكتبة التمارين</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_06_exercise.png" alt="تفاصيل التمرين" loading="lazy" decoding="async"></div><figcaption>تفاصيل التمرين</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_07_workout_stats.png" alt="إحصائيات التمرين" loading="lazy" decoding="async"></div><figcaption>إحصائيات التمرين</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_08_progress_week.png" alt="تقدّم الأسبوع" loading="lazy" decoding="async"></div><figcaption>تقدّم الأسبوع</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_09_progress_month.png" alt="تقدّم الشهر" loading="lazy" decoding="async"></div><figcaption>تقدّم الشهر</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_10_body.png" alt="قياسات InBody" loading="lazy" decoding="async"></div><figcaption>قياسات InBody</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_11_measurement.png" alt="القياسات" loading="lazy" decoding="async"></div><figcaption>القياسات</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_12_profile.png" alt="الملف الشخصي" loading="lazy" decoding="async"></div><figcaption>الملف الشخصي</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_13_notifications.png" alt="الإشعارات" loading="lazy" decoding="async"></div><figcaption>الإشعارات</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_14_plank.png" alt="بلانك اليوم" loading="lazy" decoding="async"></div><figcaption>بلانك اليوم</figcaption></figure>
-<figure><div class="phone"><img src="../../images/5x-fitness/fitness_15_report.png" alt="التقرير" loading="lazy" decoding="async"></div><figcaption>التقرير</figcaption></figure>
-</div>
-</div></section>
-
-<section><div class="wrap">
-<h2>بيانات التطبيق<span class="dot">.</span></h2>
-<table>
-<tr><td>الاسم</td><td>5X Fitness</td></tr>
-<tr><td>الفئة</td><td>لياقة ومتابعة عادات</td></tr>
-<tr><td>المنصة</td><td>Android — متاح على Google Play</td></tr>
-<tr><td>اللغات</td><td>العربية والإنجليزية</td></tr>
-<tr><td>الإنترنت</td><td>تسجيل التمرين يعمل دون اتصال ويتزامن عند عودته</td></tr>
-<tr><td>الحساب</td><td>يحتاج حسابًا لحفظ بياناتك ومزامنتها</td></tr>
-<tr><td>التقييمات</td><td>لا توجد تقييمات بعد</td></tr>
-</table>
-</div></section>
-
-<section><div class="wrap">
-<h2>بكل وضوح<span class="dot">.</span></h2>
-<div class="card">
-<p>5X Fitness متاح على Google Play ويحتاج حسابًا لأن بيانات تمرينك وقياساتك تُحفظ وتتزامن عبر Firebase. داخل التطبيق شاشة خصوصية بلغة بسيطة: ترى ما يحتفظ به عنك، وتصدّره كله ملفًا، أو تحذف حسابك بالكامل. التسجيل في الجيم لا يتوقف على الشبكة؛ يعمل دون إنترنت ويتزامن لاحقًا.</p>
-</div>
-</div></section>
-
-<section class="cta"><div class="wrap">
-<h2>احضر النهاردة. والباقي بيتراكم.</h2>
-<a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness" target="_blank" rel="noopener">حمّله من Google Play</a>
-</div></section>
-
-<footer><div class="wrap">
-<p>5X Fitness من تطوير حسين محمد · للدعم والتواصل: <a href="https://husseinmohamed99.github.io/#contact">صفحة التواصل</a> · <a href="https://husseinmohamed99.github.io/projects/x_5_fitness/">دراسة حالة المشروع</a></p>
-</div></footer>
+<footer>5X Fitness من تطوير حسين محمد · للدعم والتواصل: <a href="https://husseinmohamed99.github.io/#contact">صفحة التواصل</a> · <a href="https://husseinmohamed99.github.io/projects/x_5_fitness/">دراسة حالة المشروع</a></footer>
 </body>
 </html>
