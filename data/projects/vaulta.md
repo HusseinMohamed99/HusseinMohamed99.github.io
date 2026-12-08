@@ -75,6 +75,7 @@ architecture_flow:
   - step: Application Services
   - step: Repositories
   - step: Drift / SQLite + Private File Store
+banner: images/vaulta-فولتا/vaulta-cover.png
 challenges:
   - label: Exact Money
     title: An amount is never a double
