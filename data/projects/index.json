@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:23:26.468Z",
+  "generated": "2026-12-08T18:27:00.843Z",
   "count": 13,
   "projects": [
     {
@@ -383,7 +383,7 @@
       "badge": "Personal Project",
       "period": "Oct 2023 – Present",
       "short_description": "Arabic-first Quran app, fully redesigned in version 2.1.0: mushaf reading with bookmarks and continue-reading, background recitation with lock-screen controls, reciters with saved favourites, Quran radio, audio tafsir, riwayat and videos, plus font-size and theme settings. No account and no ads.",
-      "icon": "images/quran-kareem/logo.svg",
+      "icon": "images/quran-kareem/quran-icon.png",
       "order": 8,
       "accent_color": "#1E7A5A",
       "tech_tags": [
