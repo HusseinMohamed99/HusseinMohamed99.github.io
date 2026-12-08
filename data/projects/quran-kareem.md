@@ -1,11 +1,13 @@
 ---
 name: Quran Kareem
-category: Islamic Education · Personal Project
+category: Quran Reading & Listening · Arabic-First
 badge: Personal Project
-period: Oct 2023 – Aug 2025
-short_description: Arabic-first Quran app with full mushaf reading, verse and
-  surah recitation, live radio, audio tafsir, reciters directory, and riwayat
-  browser.
+period: Oct 2023 – Present
+short_description: "Arabic-first Quran app, fully redesigned in version 2.1.0:
+  mushaf reading with bookmarks and continue-reading, background recitation with
+  lock-screen controls, reciters with saved favourites, Quran radio, audio
+  tafsir, riwayat and videos, plus font-size and theme settings. No account and
+  no ads."
 icon: images/quran-kareem/logo.svg
 order: 8
 overview: >
@@ -94,7 +96,7 @@ banner: images/quran-kareem/cover.png
 mockups:
   - image: images/quran-kareem/274103048-769c7f72-b776-4d5d-8ac7-e1b39f386d92.jpg
     caption: OnBoarding
-  - image: images/quran-kareem/274699446-bf5894ce-9fd3-4f2a-a850-2189faf9f4aa.jpg
+  - image: images/quran-kareem/quran-home.png
     caption: Home
   - image: images/quran-kareem/274699697-85b1d244-f4b9-41fb-8090-e93ad787af10.jpg
     caption: Quran List
@@ -122,8 +124,8 @@ challenges:
     body: "The project originally depended on a third-party upgrader package, later
       removed as unused. The replacement is a hand-rolled check built on
       Firebase Remote Config that compares the installed version against a
-      remotely published one and notifies the user. Getting it stable
-      took several follow-up fixes: the version comparison originally threw on
+      remotely published one and notifies the user. Getting it stable took
+      several follow-up fixes: the version comparison originally threw on
       non-numeric segments and was made to fail gracefully instead, the config
       fetch was wrapped so a failed check can't block app start, and the update
       check was moved to run after the first frame instead of before it."
