@@ -3,25 +3,25 @@ name: Tripso
 category: Travel Planning · Full Redesign
 badge: Personal Project
 period: Nov 2024 – Present
-short_description: "Travel companion rebuilt from the ground up: explore 20
-  countries, 59 cities and 236 real places with real ratings, plan trips day by
-  day, and keep a wishlist — built on Flutter and Firebase with real data
-  throughout, no invented ratings or plans."
+short_description: "Travel companion rebuilt from the ground up: explore 72
+  cities and 549 real places with real ratings, plan trips day by day or follow
+  one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase
+  with real data throughout, no invented ratings."
 icon: images/tripso/tripso_icon.png
 order: 10
 accent_color: "#2F5D8A"
-overview: "TRIPSO is a travel companion rebuilt from the ground up: explore 20
-  countries, 59 cities and 236 real places with real ratings, open a city to see
-  its sights, plan trips day by day, search across everything, and keep a
-  wishlist for later. The data is real throughout — no invented ratings, prices
-  or plans."
+overview: "TRIPSO is a travel companion rebuilt from the ground up: explore 72
+  cities and 549 real places with real ratings, open a city to see its sights,
+  plan trips day by day or follow one of 59 ready plans, search across
+  everything, and keep a wishlist for later. The data is real throughout — no
+  invented ratings or prices."
 stats:
-  - number: "20"
-    label: Countries
+  - number: "72"
+    label: Cities to explore
+  - number: "549"
+    label: Real places with real ratings
   - number: "59"
-    label: Cities
-  - number: "236"
-    label: Real places
+    label: Ready-made trip plans
 capabilities:
   - icon: 🗺️
     title: Day-by-Day Itinerary Builder
