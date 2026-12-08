@@ -200,3 +200,4 @@ collections:
           - { label: "App Store", name: "app_store", widget: "string", required: false }
           - { label: "Google Play", name: "google_play", widget: "string", required: false }
           - { label: "Live URL (landing page)", name: "live_url", widget: "string", required: false }
+          - { label: "AppGallery", name: "app_gallery", widget: "string", required: false }
