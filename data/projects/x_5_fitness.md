@@ -120,5 +120,6 @@ tech_tags:
   - tag: Crashlytics
   - tag: App Check
 links:
+  live_url: https://husseinmohamed99.github.io/apps/5x-fitness/
   google_play: https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness
 ---

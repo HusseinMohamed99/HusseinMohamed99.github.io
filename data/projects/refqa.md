@@ -209,5 +209,6 @@ architecture_flow_2:
   - step: Kotlin ForegroundService
   - step: Adhan plays, no UI, no Flutter engine
 links:
+  live_url: https://husseinmohamed99.github.io/apps/refqa/
   google_play: https://play.google.com/store/apps/details?id=com.hsmsoftware.refqa&hl=ar
 ---
