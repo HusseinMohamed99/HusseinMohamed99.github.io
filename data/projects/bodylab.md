@@ -76,7 +76,7 @@ architecture_flow:
   - step: Health engine
   - step: Result
   - step: History
-banner: images/bodylab/bodylab-cover.png
+banner: images/bodylab/bodylab-cover-v2.png
 mockups:
   - caption: Onboarding
     image: images/bodylab/05-onboarding.png
