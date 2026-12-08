@@ -10,6 +10,7 @@ short_description: "Arabic-first Quran app, fully redesigned in version 2.1.0:
   no ads."
 icon: images/quran-kareem/logo.svg
 order: 8
+accent_color: "#1E7A5A"
 overview: "Quran Kareem is an Arabic-first Quran companion, fully redesigned in
   version 2.1.0: read the mushaf with bookmarks and continue-reading, listen to
   reciters and Quran radio with background playback and lock-screen controls,

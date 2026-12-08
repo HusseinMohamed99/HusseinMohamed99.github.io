@@ -11,6 +11,7 @@ short_description: "A private body-metrics app that turns height, age, weight,
   redesign."
 icon: images/bodylab/bodylab-icon.png
 order: 13
+accent_color: "#171724"
 mockups:
   - caption: Result
     image: images/bodylab/bodylab-result.png
@@ -22,6 +23,101 @@ mockups:
     image: images/bodylab/04-history.png
   - caption: Onboarding
     image: images/bodylab/05-onboarding.png
+overview: >
+  BodyLab turns five inputs — height, age, weight, waist and activity level —
+  into a full picture of your body: BMI on an animated gauge, BMR and daily
+  calorie needs, ideal weight range, body-fat estimate, a health score,
+  macros and water targets, and progress toward a target weight. Every check
+  can be saved, so history and a trend chart show where you are heading, not
+  just where you are today.
+
+
+  It is private by design: no account, no ads, no server — measurements never
+  leave the phone. Version 2.2.0 rebuilt the experience with the Neon Lab
+  design, a dark lab look with neon accents that keeps dense health numbers
+  readable at a glance.
+stats:
+  - number: 2.2.0
+    label: Current version with the Neon Lab redesign
+  - number: "0"
+    label: Accounts, ads or servers — data stays on the device
+  - number: "26"
+    label: Passing tests guarding the health calculations
+  - number: "10+"
+    label: Metrics from a single check, BMI to water target
+capabilities:
+  - icon: ⚖️
+    title: BMI with an animated gauge
+    description: Body-mass index plotted on a gauge that animates to your result,
+      with the healthy range marked so the number means something at a glance.
+  - icon: 🔥
+    title: BMR & daily calorie needs
+    description: Basal metabolic rate and total daily energy expenditure from your
+      activity level, turned into a concrete daily calorie goal.
+  - icon: 🎯
+    title: Ideal weight & body-fat estimate
+    description: A healthy weight range for your height and an estimated body-fat
+      percentage from waist and weight — no smart scale required.
+  - icon: ❤️
+    title: Health score
+    description: One plain-language score that combines the metrics, so progress is
+      visible without reading ten numbers.
+  - icon: 🥗
+    title: Macros & water targets
+    description: Daily protein, carbs and fat split for your calorie goal, plus a
+      water target matched to your weight.
+  - icon: 📈
+    title: Target-weight progress
+    description: Set a goal weight and see how far each new check moves you toward
+      it, in kilograms and percent.
+  - icon: 📊
+    title: History & trend chart
+    description: Saved checks build a history list and a trend chart, stored only
+      on the phone.
+  - icon: 📤
+    title: Shareable result card
+    description: Share a clean result card with the numbers you choose — nothing is
+      uploaded anywhere by the app itself.
+architecture_text: >
+  Built with Flutter and BLoC/Cubit, with the health calculations kept as pure,
+  unit-tested Dart so every formula is verified independently of the UI.
+  History lives in local storage only; Firebase Remote Config drives the
+  version gate and Sentry watches for crashes. Releases are signed and shipped
+  through Fastlane and GitHub Actions.
+architecture_flow:
+  - step: Inputs
+  - step: Validation
+  - step: Health engine
+  - step: Result
+  - step: History
+challenges:
+  - label: Health Math
+    title: Numbers people act on have to be right
+    body: BMI, BMR, TDEE and body-fat formulas each have variants and edge cases —
+      extreme inputs, unit rounding, activity multipliers. The calculations were
+      isolated as pure functions with tests around the boundaries, so a UI change
+      can never silently change a medical-adjacent number.
+  - label: Redesign
+    title: Neon Lab without losing clarity
+    body: The 2.2.0 redesign went dark and neon, which fights readability for dense
+      numeric screens. The result screens were rebuilt around hierarchy first —
+      one hero number, supporting metrics below — with the neon reserved for
+      accents and the gauge.
+  - label: Release
+    title: A signed, gated release pipeline
+    body: Shipping a signed Android App Bundle with secrets kept out of the repo, a
+      Remote Config version gate for forced updates, and crash reporting from day
+      one — the full production setup for a personal app.
+tech_tags:
+  - tag: Flutter
+  - tag: flutter_bloc / Cubit
+  - tag: shared_preferences
+  - tag: Firebase Remote Config
+  - tag: Sentry
+  - tag: share_plus
+  - tag: flutter_screenutil
+  - tag: Fastlane
+  - tag: GitHub Actions
 links:
   live_url: https://husseinmohamed99.github.io/BodyLab/
 ---

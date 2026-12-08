@@ -9,6 +9,7 @@ short_description: "Travel companion rebuilt from the ground up: explore 20
   throughout, no invented ratings or plans."
 icon: images/tripso/tripso_icon.png
 order: 10
+accent_color: "#2F5D8A"
 overview: "TRIPSO is a travel companion rebuilt from the ground up: explore 20
   countries, 59 cities and 236 real places with real ratings, open a city to see
   its sights, plan trips day by day, search across everything, and keep a
