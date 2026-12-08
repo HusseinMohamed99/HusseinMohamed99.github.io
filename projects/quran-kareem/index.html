@@ -271,15 +271,14 @@
     <div class="cs-overview">
       <div>
         <div class="cs-h2">Overview</div>
-        <p>Quran Kareem (moshaf_app) is an Arabic-first Flutter application for Android and iOS that bundles a complete Quran reader with a set of Islamic audio and video libraries. Users can read the full mushaf surah by surah, play individual verses or a whole surah recited by Mishary Alafasy, stream live Quran radio stations, browse audio tafsir, explore a directory of reciters and their available riwayat, and watch curated video content. It targets Arabic-speaking Muslim users who want reading, listening, and study material in one offline-aware, RTL-native app.
-</p>
+        <p>Quran Kareem is an Arabic-first Quran companion, fully redesigned in version 2.1.0: read the mushaf with bookmarks and continue-reading, listen to reciters and Quran radio with background playback and lock-screen controls, follow audio tafsir, browse riwayat and videos, and tune font size and theme to your comfort. No account, no ads — your settings and bookmarks stay on your device.</p>
       </div>
       <div class="cs-stats">
-    <div class="cs-stat"><span class="cs-stat-n">6-in-1</span><span class="cs-stat-l">Quran, radio, tafsir, reciters, riwayat &amp; video</span></div>
+    <div class="cs-stat"><span class="cs-stat-n">114</span><span class="cs-stat-l">Surahs to read and hear</span></div>
   
-    <div class="cs-stat"><span class="cs-stat-n">Cubit</span><span class="cs-stat-l">Scoped per-screen state, not global</span></div>
+    <div class="cs-stat"><span class="cs-stat-n">2.1.0</span><span class="cs-stat-l">Current version</span></div>
   
-    <div class="cs-stat"><span class="cs-stat-n">OSS</span><span class="cs-stat-l">Open source on GitHub</span></div>
+    <div class="cs-stat"><span class="cs-stat-n">0</span><span class="cs-stat-l">Accounts or ads</span></div>
   </div>
     </div>
   </div>
@@ -316,8 +315,7 @@
     <div class="cs-arch-in">
       <div class="sec-tag">Architecture</div>
       <h2 class="cs-h2" style="font-size:1.75rem">How it's built</h2>
-      <p>The app uses a feature-per-screen layout — Home, Layout, Onboarding, Moshaf/Ayat reading, Radio, Tafasir, Reciters, Riwayat, Video — each with its own widget subfolder, alongside separate layers for JSON models, cross-cutting shared components, and core helpers.<br><br>State management is Bloc's Cubit layer via flutter_bloc — no events, no HydratedBloc, no Provider. Two cubits carry the app: an InternetCubit, provided once at the root, which listens to the connectivity stream and emits an initial/gained/lost state; and a MainCubit, which owns every data fetch and both audio players. MainCubit is deliberately not global — each home-screen tile constructs a fresh instance, kicks off its fetch, and injects it scoped into the destination route, so a screen's data and playback state die with the screen.<br><br>Networking goes through a static Dio wrapper configured once at startup against the mp3quran API, with the full Quran text and per-ayah audio coming from a second source (alquran.cloud).
-</p>
+      <p>Built with Flutter and BLoC state management, streaming recitation and radio from public Quran audio sources with background playback, and local storage for bookmarks, favourites and reading position — no account and no tracking.</p>
       <div class="cs-flow"><span class="cs-flow-step">App initializes Firebase, boots the networking layer, and locks orientation to portrait</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">InternetCubit is provided app-wide and gates the entire UI based on connection state</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Onboarding fires a remote version check and shows an update dialog when needed</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Home screen renders a feature grid; each tile builds a fresh, scoped MainCubit</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">MainCubit fetches from the mp3quran or alquran.cloud APIs and emits Loading/Success/Error</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Feature screens rebuild from that state, falling back to empty models so a failed fetch renders instead of crashing</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Playback runs through per-feature audio player instances with explicit stop/dispose handling</span></div>
       
     </div>
