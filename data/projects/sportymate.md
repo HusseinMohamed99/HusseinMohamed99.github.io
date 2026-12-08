@@ -105,7 +105,7 @@ architecture_flow:
   - step: Cubit → Repository → Retrofit over Dio (VPN/HTML guard → auth → retry)
   - step: Repository returns a Freezed ApiResult the cubit maps to state
   - step: HydratedCubits rehydrate last-good data, then revalidate silently
-banner: images/sportymate/sportymate-cover-v2.png
+banner: images/sportymate/sportymate-cover-v3.png
 mockups:
   - image: images/uploads/splash-5.png
     caption: Splash Screen
