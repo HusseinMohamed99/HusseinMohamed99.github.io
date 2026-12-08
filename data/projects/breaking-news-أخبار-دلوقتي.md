@@ -11,6 +11,8 @@ icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
 order: 14
 accent_color: "#0B6B4F"
 mockups:
+  - caption: Onboarding
+    image: images/breaking-news-أخبار-دلوقتي/08-onboarding.png
   - caption: Home
     image: images/breaking-news-أخبار-دلوقتي/breaking-news-home.png
   - caption: Home dark
@@ -25,8 +27,6 @@ mockups:
     image: images/breaking-news-أخبار-دلوقتي/06-search.png
   - caption: Saved
     image: images/breaking-news-أخبار-دلوقتي/07-saved.png
-  - caption: Onboarding
-    image: images/breaking-news-أخبار-دلوقتي/08-onboarding.png
 overview: >
   Breaking News (أخبار دلوقتي) is an Arabic news app that starts where its
   readers live: Egypt first, then the Arab world, then the world. Story-circle

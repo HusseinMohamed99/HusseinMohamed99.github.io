@@ -1,5 +1,5 @@
 ---
-name: Tripso
+name: TRIPSO
 category: Travel Planning · Full Redesign
 badge: Personal Project
 period: Nov 2024 – Present
@@ -23,66 +23,65 @@ stats:
   - number: "59"
     label: Ready-made trip plans
 capabilities:
-  - icon: 🗺️
-    title: Day-by-Day Itinerary Builder
-    description: Pick a start and end date and the app generates one slot per day,
-      letting you assign sights to Day 1, Day 2 and so on, stored per user in
-      Firestore.
   - icon: 🏛️
-    title: Curated City & Sight Catalogue
-    description: Browse cities filtered by country (Egypt, Italy, France, UAE) or by
-      a 'Popular' flag, then drill into individual places with photos, ratings,
-      ticket info and best time of day.
-  - icon: ❤️
-    title: Per-City Wishlist
-    description: Save and remove places to a personal wishlist scoped to both the
-      user and the city, kept in sync through live Firestore listeners.
-  - icon: 🔊
-    title: Text-to-Speech Narration
-    description: Any city or landmark history can be read aloud through flutter_tts,
-      so travellers can listen while walking instead of reading.
+    title: 72 cities, 549 real places
+    description: Browse cities and their sights with real photos, ratings, opening
+      hours and ticket info — every number from real data, never placeholders.
+  - icon: 🎲
+    title: "Surprise me"
+    description: Not sure where to go? One tap suggests a destination to start from.
+  - icon: 🔍
+    title: Search with filters
+    description: Search inside the open city with categories, ticket-price filters
+      and recent-search history.
   - icon: 🌤️
-    title: 7-Day Weather Forecast
-    description: Selecting a city fetches a seven-day forecast from WeatherAPI, so
-      trip planning accounts for real conditions.
-  - icon: 🔐
-    title: Full Firebase Account Lifecycle
-    description: Email/password sign-up and sign-in, password reset by email, in-app
-      password change, and full account deletion.
+    title: Live city weather
+    description: Current conditions and forecast for the destination, fetched live
+      when you open the city.
+  - icon: 🗺️
+    title: Day-by-day planner
+    description: Distribute places across your trip days, with a trip budget total,
+      a departure countdown and a packing checklist that remembers your ticks.
   - icon: 🧭
-    title: Curated 'Best Plan' Templates
-    description: Each city ships with pre-built plans, so users can start from a
-      ready-made route instead of an empty itinerary.
+    title: 59 ready-made plans
+    description: Start from a curated plan for the city instead of an empty
+      itinerary, then make it yours.
+  - icon: ❤️
+    title: Keepsakes
+    description: Save places to your Keepsakes, tied to your account so they are
+      there when you come back.
+  - icon: 🔊
+    title: Listen to the story
+    description: Place descriptions can be read aloud with text-to-speech while you
+      walk.
   - icon: 📍
-    title: Hand-off to Native Maps
-    description: Each place stores a map link that opens directly in the device's
-      native maps app.
-  - icon: 🖼️
-    title: Profile Photo Pick, Crop & Upload
-    description: Users update their avatar with built-in pick and crop tools,
-      uploaded straight to Firebase Storage.
-  - icon: 📶
-    title: Offline Detection at Launch
-    description: The splash screen checks for a real network connection and
-      re-prompts until the device is genuinely online.
+    title: Hand-off to native maps
+    description: Every place opens directly in the device's maps app for directions.
+  - icon: 🔐
+    title: Account optional
+    description: Explore everything as a guest; sign in only to keep plans,
+      Keepsakes and your profile. Light and dark themes included.
 architecture_text: >
-  Tripso is organised by layer rather than by feature: screens per area
-  (explore, plans, sights, profile, wishlist, auth, onboarding), a tabbed shell
-  layout, Firestore-backed data models, and a shared layer for cubits,
-  providers, services and reusable widgets.
-
-
-  State management is Cubit-based via flutter_bloc — not plain Bloc, not HydratedBloc. One application-wide TripsoCubit owns most of it: tab index, user profile, city and place queries, wishlist and itinerary writes. Three smaller cubits isolate the auth flows (sign in, sign up, reset password). Weather deliberately runs on a separate track — a plain ChangeNotifier fed by a REST weather service — so the app genuinely mixes Provider and BLoC rather than using one exclusively. Session state is a cached user ID read from local storage before the app even starts, which decides whether the splash screen lands on the city list or the onboarding flow.
+  Built with Flutter and Firebase: Cubit state management for the main flows,
+  a separate Provider track for live weather, Firestore-backed cities, places
+  and plans, and cached place imagery with graceful fallbacks when a photo is
+  unavailable. Firebase Remote Config drives the version gate, Sentry watches
+  for crashes, and releases ship through Fastlane and GitHub Actions. The data
+  is audited so what the app shows is what is real: places whose photos are
+  definitively dead are excluded, while rate-limited or incomplete entries are
+  never silently dropped.
 architecture_flow:
-  - step: App boots Firebase and reads the cached session
-  - step: Splash screen routes to city list or onboarding based on that session
-  - step: TripsoCubit eagerly fetches user, city, place and best-plan data from
-      Firestore
-  - step: Selecting a city fires a parallel weather API call
-  - step: Home shell waits on both weather and city data before rendering
-  - step: Wishlist and itinerary actions write straight to per-user Firestore data
-      and stream back live
+  - step: Guest or signed-in session restored
+  - step: Home loads 72 cities with cached imagery
+  - step: City opens with sights, hours, tickets and live weather
+  - step: Search and filters narrow the places
+  - step: Planner distributes places across days with budget and countdown
+  - step: Keepsakes and plans sync per user through Firestore
 mockups:
+  - caption: Onboarding
+    image: images/tripso/onboarding-dark.webp
+  - caption: Sign in
+    image: images/tripso/signin-light.webp
   - image: images/tripso/tripso-home.webp
     caption: Home
   - caption: City
@@ -95,10 +94,6 @@ mockups:
     image: images/tripso/planner-ios-light.webp
   - caption: Profile
     image: images/tripso/profile-light.webp
-  - caption: Onboarding
-    image: images/tripso/onboarding-dark.webp
-  - caption: Sign in
-    image: images/tripso/signin-light.webp
 challenges:
   - label: Dependency Migration
     title: Carrying a 2022 codebase onto a modern Dart / Firebase toolchain
@@ -121,6 +116,15 @@ challenges:
       the operating system and returns the right native-feeling spinner or alert
       dialog for Android vs iOS. That ~200-line layer is still what the shipped
       app uses for every loading indicator and dialog today.
+  - label: Data Quality
+    title: 72 cities and 549 places, with nothing invented and nothing silently dropped
+    body: The catalogue was audited place by place. Entries whose photos were
+      definitively dead (404, gone, not an image) were excluded and re-verified;
+      rate-limited checks and places missing a category, rating or hours were
+      kept, because inconclusive is not the same as broken. The result the app
+      shows — 72 cities, 549 places — is exactly what survived that audit, with
+      cached imagery and compass fallbacks so a slow photo never leaves a grey
+      hole in the journal.
 tech_tags:
   - tag: Flutter
   - tag: flutter_bloc / Cubit
@@ -136,6 +140,9 @@ tech_tags:
   - tag: image_picker / image_cropper
   - tag: connectivity_plus
   - tag: url_launcher
+  - tag: Firebase Remote Config
+  - tag: Sentry
+  - tag: shimmer
 links:
   github: https://github.com/HusseinMohamed99/Tripso
   live_url: https://husseinmohamed99.github.io/TRIPSO/

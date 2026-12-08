@@ -13,16 +13,16 @@ icon: images/bodylab/bodylab-icon.png
 order: 13
 accent_color: "#171724"
 mockups:
-  - caption: Result
-    image: images/bodylab/bodylab-result.png
+  - caption: Onboarding
+    image: images/bodylab/05-onboarding.png
   - caption: Check
     image: images/bodylab/01-check.png
+  - caption: Result
+    image: images/bodylab/bodylab-result.png
   - caption: Result numbers
     image: images/bodylab/03-result-numbers.png
   - caption: History
     image: images/bodylab/04-history.png
-  - caption: Onboarding
-    image: images/bodylab/05-onboarding.png
 overview: >
   BodyLab turns five inputs — height, age, weight, waist and activity level —
   into a full picture of your body: BMI on an animated gauge, BMR and daily

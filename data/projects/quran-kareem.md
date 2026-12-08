@@ -26,65 +26,58 @@ stats:
     label: Accounts or ads
 capabilities:
   - icon: 📖
-    title: Full Quran Reader
-    description: Lists all surahs from the mushaf index and opens a verse-by-verse
-      reading view with Arabic text, revelation type, and verse count.
+    title: Mushaf reading, your place kept
+    description: Read the mushaf surah by surah with bookmarks and continue-reading
+      that returns you to the exact ayah you left, in the redesigned 2.1.0 reader.
   - icon: 🔊
-    title: Verse & Full-Surah Recitation
-    description: Plays the audio for any individual ayah or streams an entire surah
-      recited by Mishary Alafasy through a dedicated audio player.
-  - icon: 📻
-    title: Live Quran Radio
-    description: Streams Quran radio stations from the mp3quran API with play/pause
-      and previous/next station controls.
-  - icon: 🎓
-    title: Audio Tafsir Library
-    description: Browses tafsir recordings surah by surah with its own transport
-      controls for playback and navigation.
+    title: Background recitation
+    description: Recitation keeps playing with the screen off, with lock-screen
+      controls, so listening continues while you walk, drive or work.
   - icon: 🧑‍🏫
-    title: Reciters Directory
-    description: Lists available reciters and drills into each reciter's individual
-      mushaf recordings.
+    title: Reciters & favourites
+    description: Browse reciters and their mushaf recordings, and save favourite
+      reciters for one-tap access.
+  - icon: 📻
+    title: Live Quran radio
+    description: Quran radio stations streaming live, with station switching from
+      the same player.
+  - icon: 🎓
+    title: Audio tafsir
+    description: Tafsir recordings organised surah by surah, playable in the
+      background like the recitation.
   - icon: 📚
-    title: Riwayat Browser
-    description: Displays the different narrations (riwayat) of the Quran available
-      through the mp3quran catalogue.
+    title: Riwayat browser
+    description: The different narrations (riwayat) of the Quran, browsable from
+      the mp3quran catalogue.
   - icon: 🎬
-    title: Video Section
-    description: Plays Islamic video content inline with custom playback controls.
+    title: Video section
+    description: Islamic video content with inline playback controls.
+  - icon: 🔤
+    title: Font & theme settings
+    description: Font size and theme tuned for long reading sessions, saved on the
+      device.
   - icon: 📤
-    title: Share a Verse
-    description: Shares any ayah's Arabic text together with a direct link to its
-      recitation audio via the native share sheet.
-  - icon: 📶
-    title: Connectivity-Aware Shell
-    description: Watches the device connection and swaps the whole app shell to an
-      offline state the moment the network drops.
-  - icon: ⬆️
-    title: Remote Update Prompt
-    description: Compares the installed build against a version published remotely
-      and prompts the user when an update exists.
+    title: Share a verse
+    description: Share any ayah's Arabic text with a direct link to its recitation
+      through the native share sheet.
+  - icon: 🔒
+    title: No account, no ads
+    description: Bookmarks, favourites and settings stay on your phone — nothing to
+      sign up for and nothing tracking you.
 architecture_text: Built with Flutter and BLoC state management, streaming
   recitation and radio from public Quran audio sources with background playback,
   and local storage for bookmarks, favourites and reading position — no account
   and no tracking.
 architecture_flow:
-  - step: App initializes Firebase, boots the networking layer, and locks
-      orientation to portrait
-  - step: InternetCubit is provided app-wide and gates the entire UI based on
-      connection state
-  - step: Onboarding fires a remote version check and shows an update dialog when
-      needed
-  - step: Home screen renders a feature grid; each tile builds a fresh, scoped
-      MainCubit
-  - step: MainCubit fetches from the mp3quran or alquran.cloud APIs and emits
-      Loading/Success/Error
-  - step: Feature screens rebuild from that state, falling back to empty models so a
-      failed fetch renders instead of crashing
-  - step: Playback runs through per-feature audio player instances with explicit
-      stop/dispose handling
-banner: ""
+  - step: App starts, Firebase and Remote Config version gate check
+  - step: Home opens on continue-reading and the main sections
+  - step: Cubit fetches from mp3quran / alquran.cloud and emits state
+  - step: One audio session coordinates recitation, radio and tafsir
+  - step: Background playback with lock-screen controls via audio_service
+  - step: Bookmarks, favourites and position saved locally
 mockups:
+  - caption: Onboarding
+    image: images/quran-kareem/10-onboarding.png
   - image: images/quran-kareem/quran-home.png
     caption: Home
   - caption: Mushaf
@@ -103,8 +96,6 @@ mockups:
     image: images/quran-kareem/08-videos.png
   - caption: Settings
     image: images/quran-kareem/09-settings.png
-  - caption: Onboarding
-    image: images/quran-kareem/10-onboarding.png
 challenges:
   - label: Audio
     title: Two independent players fighting over the same output
@@ -126,11 +117,21 @@ challenges:
       non-numeric segments and was made to fail gracefully instead, the config
       fetch was wrapped so a failed check can't block app start, and the update
       check was moved to run after the first frame instead of before it."
+  - label: Redesign
+    title: Rebuilding the whole experience in 2.1.0 without losing the reader
+    body: Version 2.1.0 was a full redesign — new reader, background playback with
+      lock-screen controls, favourites and settings — on top of an app people
+      already used daily. Bookmarks, reading position and settings had to survive
+      the move, and the release shipped behind a Remote Config version gate with
+      crash reporting watched from the first build.
 tech_tags:
   - tag: Flutter
   - tag: flutter_bloc / Cubit
   - tag: Dio
   - tag: audioplayers
+  - tag: audio_service
+  - tag: shared_preferences
+  - tag: Sentry
   - tag: video_player
   - tag: connectivity_plus
   - tag: Firebase Core
