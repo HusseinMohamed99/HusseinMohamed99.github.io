@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:27:34.506Z",
+  "generated": "2026-12-08T18:28:12.784Z",
   "count": 13,
   "projects": [
     {
@@ -400,6 +400,15 @@
           "tag": "audioplayers"
         },
         {
+          "tag": "audio_service"
+        },
+        {
+          "tag": "shared_preferences"
+        },
+        {
+          "tag": "Sentry"
+        },
+        {
           "tag": "video_player"
         },
         {
@@ -494,7 +503,7 @@
     },
     {
       "slug": "tripso",
-      "name": "Tripso",
+      "name": "TRIPSO",
       "category": "Travel Planning · Full Redesign",
       "badge": "Personal Project",
       "period": "Nov 2024 – Present",
@@ -544,6 +553,15 @@
         },
         {
           "tag": "url_launcher"
+        },
+        {
+          "tag": "Firebase Remote Config"
+        },
+        {
+          "tag": "Sentry"
+        },
+        {
+          "tag": "shimmer"
         }
       ],
       "links": {

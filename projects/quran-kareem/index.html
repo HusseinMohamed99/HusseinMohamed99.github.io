@@ -288,25 +288,25 @@
     <div class="sec-tag">Core Capabilities</div>
     <h2 class="cs-h2" style="font-size:1.75rem;margin-bottom:2rem">What the app does</h2>
     <div class="cs-cap-grid">
-    <div class="cs-cap"><div class="cs-cap-ico">📖</div><div class="cs-cap-tx"><b>Full Quran Reader</b><p>Lists all surahs from the mushaf index and opens a verse-by-verse reading view with Arabic text, revelation type, and verse count.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">📖</div><div class="cs-cap-tx"><b>Mushaf reading, your place kept</b><p>Read the mushaf surah by surah with bookmarks and continue-reading that returns you to the exact ayah you left, in the redesigned 2.1.0 reader.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">🔊</div><div class="cs-cap-tx"><b>Verse &amp; Full-Surah Recitation</b><p>Plays the audio for any individual ayah or streams an entire surah recited by Mishary Alafasy through a dedicated audio player.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">🔊</div><div class="cs-cap-tx"><b>Background recitation</b><p>Recitation keeps playing with the screen off, with lock-screen controls, so listening continues while you walk, drive or work.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">📻</div><div class="cs-cap-tx"><b>Live Quran Radio</b><p>Streams Quran radio stations from the mp3quran API with play/pause and previous/next station controls.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">🧑‍🏫</div><div class="cs-cap-tx"><b>Reciters &amp; favourites</b><p>Browse reciters and their mushaf recordings, and save favourite reciters for one-tap access.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">🎓</div><div class="cs-cap-tx"><b>Audio Tafsir Library</b><p>Browses tafsir recordings surah by surah with its own transport controls for playback and navigation.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">📻</div><div class="cs-cap-tx"><b>Live Quran radio</b><p>Quran radio stations streaming live, with station switching from the same player.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">🧑‍🏫</div><div class="cs-cap-tx"><b>Reciters Directory</b><p>Lists available reciters and drills into each reciter&#39;s individual mushaf recordings.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">🎓</div><div class="cs-cap-tx"><b>Audio tafsir</b><p>Tafsir recordings organised surah by surah, playable in the background like the recitation.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">📚</div><div class="cs-cap-tx"><b>Riwayat Browser</b><p>Displays the different narrations (riwayat) of the Quran available through the mp3quran catalogue.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">📚</div><div class="cs-cap-tx"><b>Riwayat browser</b><p>The different narrations (riwayat) of the Quran, browsable from the mp3quran catalogue.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">🎬</div><div class="cs-cap-tx"><b>Video Section</b><p>Plays Islamic video content inline with custom playback controls.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">🎬</div><div class="cs-cap-tx"><b>Video section</b><p>Islamic video content with inline playback controls.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">📤</div><div class="cs-cap-tx"><b>Share a Verse</b><p>Shares any ayah&#39;s Arabic text together with a direct link to its recitation audio via the native share sheet.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">🔤</div><div class="cs-cap-tx"><b>Font &amp; theme settings</b><p>Font size and theme tuned for long reading sessions, saved on the device.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">📶</div><div class="cs-cap-tx"><b>Connectivity-Aware Shell</b><p>Watches the device connection and swaps the whole app shell to an offline state the moment the network drops.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">📤</div><div class="cs-cap-tx"><b>Share a verse</b><p>Share any ayah&#39;s Arabic text with a direct link to its recitation through the native share sheet.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">⬆️</div><div class="cs-cap-tx"><b>Remote Update Prompt</b><p>Compares the installed build against a version published remotely and prompts the user when an update exists.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">🔒</div><div class="cs-cap-tx"><b>No account, no ads</b><p>Bookmarks, favourites and settings stay on your phone — nothing to sign up for and nothing tracking you.</p></div></div>
   </div>
   </section>
 
@@ -316,7 +316,7 @@
       <div class="sec-tag">Architecture</div>
       <h2 class="cs-h2" style="font-size:1.75rem">How it's built</h2>
       <p>Built with Flutter and BLoC state management, streaming recitation and radio from public Quran audio sources with background playback, and local storage for bookmarks, favourites and reading position — no account and no tracking.</p>
-      <div class="cs-flow"><span class="cs-flow-step">App initializes Firebase, boots the networking layer, and locks orientation to portrait</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">InternetCubit is provided app-wide and gates the entire UI based on connection state</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Onboarding fires a remote version check and shows an update dialog when needed</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Home screen renders a feature grid; each tile builds a fresh, scoped MainCubit</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">MainCubit fetches from the mp3quran or alquran.cloud APIs and emits Loading/Success/Error</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Feature screens rebuild from that state, falling back to empty models so a failed fetch renders instead of crashing</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Playback runs through per-feature audio player instances with explicit stop/dispose handling</span></div>
+      <div class="cs-flow"><span class="cs-flow-step">App starts, Firebase and Remote Config version gate check</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Home opens on continue-reading and the main sections</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Cubit fetches from mp3quran / alquran.cloud and emits state</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">One audio session coordinates recitation, radio and tafsir</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Background playback with lock-screen controls via audio_service</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Bookmarks, favourites and position saved locally</span></div>
       
     </div>
   </div>
@@ -338,64 +338,64 @@
       
       <div class="cs-mockup-grid" data-walk-panel="mockups">
     <div class="cs-mockup" data-shot="0">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Onboarding" data-lightbox-src="../../images/quran-kareem/10-onboarding.png">
+        <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/10-onboarding.png" alt="Onboarding" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">Onboarding</span>
+    </div>
+    <div class="cs-mockup" data-shot="1">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Home" data-lightbox-src="../../images/quran-kareem/quran-home.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/quran-home.png" alt="Home" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Home</span>
     </div>
-    <div class="cs-mockup" data-shot="1">
+    <div class="cs-mockup" data-shot="2">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Mushaf" data-lightbox-src="../../images/quran-kareem/02-moshaf.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/02-moshaf.png" alt="Mushaf" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Mushaf</span>
     </div>
-    <div class="cs-mockup" data-shot="2">
+    <div class="cs-mockup" data-shot="3">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Ayat" data-lightbox-src="../../images/quran-kareem/03-ayat.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/03-ayat.png" alt="Ayat" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Ayat</span>
     </div>
-    <div class="cs-mockup" data-shot="3">
+    <div class="cs-mockup" data-shot="4">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Reciters" data-lightbox-src="../../images/quran-kareem/04-reciters.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/04-reciters.png" alt="Reciters" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Reciters</span>
     </div>
-    <div class="cs-mockup" data-shot="4">
+    <div class="cs-mockup" data-shot="5">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Radio" data-lightbox-src="../../images/quran-kareem/05-radio.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/05-radio.png" alt="Radio" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Radio</span>
     </div>
-    <div class="cs-mockup" data-shot="5">
+    <div class="cs-mockup" data-shot="6">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Tafsir" data-lightbox-src="../../images/quran-kareem/06-tafasir.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/06-tafasir.png" alt="Tafsir" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Tafsir</span>
     </div>
-    <div class="cs-mockup" data-shot="6">
+    <div class="cs-mockup" data-shot="7">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Riwayat" data-lightbox-src="../../images/quran-kareem/07-riwayat.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/07-riwayat.png" alt="Riwayat" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Riwayat</span>
     </div>
-    <div class="cs-mockup" data-shot="7">
+    <div class="cs-mockup" data-shot="8">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Videos" data-lightbox-src="../../images/quran-kareem/08-videos.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/08-videos.png" alt="Videos" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Videos</span>
     </div>
-    <div class="cs-mockup" data-shot="8">
+    <div class="cs-mockup" data-shot="9">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Settings" data-lightbox-src="../../images/quran-kareem/09-settings.png">
         <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/09-settings.png" alt="Settings" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Settings</span>
-    </div>
-    <div class="cs-mockup" data-shot="9">
-      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Onboarding" data-lightbox-src="../../images/quran-kareem/10-onboarding.png">
-        <div class="cs-phone-mini-inner"><img src="../../images/quran-kareem/10-onboarding.png" alt="Onboarding" loading="lazy" decoding="async"/></div>
-      </div>
-      <span class="cs-mockup-cap">Onboarding</span>
     </div></div>
       
     </div>
@@ -410,6 +410,8 @@
   
     <div class="cs-challenge"><div class="cs-ch-label">Release</div><div class="cs-ch-body"><b>Replacing an off-the-shelf upgrader with a Remote Config version gate</b><p>The project originally depended on a third-party upgrader package, later removed as unused. The replacement is a hand-rolled check built on Firebase Remote Config that compares the installed version against a remotely published one and notifies the user. Getting it stable took several follow-up fixes: the version comparison originally threw on non-numeric segments and was made to fail gracefully instead, the config fetch was wrapped so a failed check can&#39;t block app start, and the update check was moved to run after the first frame instead of before it.</p></div></div>
   
+    <div class="cs-challenge"><div class="cs-ch-label">Redesign</div><div class="cs-ch-body"><b>Rebuilding the whole experience in 2.1.0 without losing the reader</b><p>Version 2.1.0 was a full redesign — new reader, background playback with lock-screen controls, favourites and settings — on top of an app people already used daily. Bookmarks, reading position and settings had to survive the move, and the release shipped behind a Remote Config version gate with crash reporting watched from the first build.</p></div></div>
+  
   </section>
 
   
@@ -417,7 +419,7 @@
     <div class="cs-tech-in">
       <div class="sec-tag" style="justify-content:center">Technologies Employed</div>
       <h2 class="cs-h2" style="font-size:1.5rem">Built with</h2>
-      <div class="cs-tech-tags"><span class="tag hi">Flutter</span><span class="tag hi">flutter_bloc / Cubit</span><span class="tag hi">Dio</span><span class="tag hi">audioplayers</span><span class="tag hi">video_player</span><span class="tag hi">connectivity_plus</span><span class="tag hi">Firebase Core</span><span class="tag hi">Firebase Crashlytics</span><span class="tag hi">Firebase Remote Config</span><span class="tag hi">flutter_screenutil</span><span class="tag hi">share_plus</span><span class="tag hi">url_launcher</span><span class="tag hi">mp3quran API</span><span class="tag hi">alquran.cloud API</span></div>
+      <div class="cs-tech-tags"><span class="tag hi">Flutter</span><span class="tag hi">flutter_bloc / Cubit</span><span class="tag hi">Dio</span><span class="tag hi">audioplayers</span><span class="tag hi">audio_service</span><span class="tag hi">shared_preferences</span><span class="tag hi">Sentry</span><span class="tag hi">video_player</span><span class="tag hi">connectivity_plus</span><span class="tag hi">Firebase Core</span><span class="tag hi">Firebase Crashlytics</span><span class="tag hi">Firebase Remote Config</span><span class="tag hi">flutter_screenutil</span><span class="tag hi">share_plus</span><span class="tag hi">url_launcher</span><span class="tag hi">mp3quran API</span><span class="tag hi">alquran.cloud API</span></div>
     </div>
   </div>
 
@@ -459,7 +461,7 @@
 
 <script src="../../script.js"></script>
 <script src="../../js/hsm-mascot.js"></script>
-<script type="application/json" id="cs-mockups-data">[{"image":"images/quran-kareem/quran-home.png","caption":"Home"},{"caption":"Mushaf","image":"images/quran-kareem/02-moshaf.png"},{"caption":"Ayat","image":"images/quran-kareem/03-ayat.png"},{"caption":"Reciters","image":"images/quran-kareem/04-reciters.png"},{"caption":"Radio","image":"images/quran-kareem/05-radio.png"},{"caption":"Tafsir","image":"images/quran-kareem/06-tafasir.png"},{"caption":"Riwayat","image":"images/quran-kareem/07-riwayat.png"},{"caption":"Videos","image":"images/quran-kareem/08-videos.png"},{"caption":"Settings","image":"images/quran-kareem/09-settings.png"},{"caption":"Onboarding","image":"images/quran-kareem/10-onboarding.png"}]</script>
+<script type="application/json" id="cs-mockups-data">[{"caption":"Onboarding","image":"images/quran-kareem/10-onboarding.png"},{"image":"images/quran-kareem/quran-home.png","caption":"Home"},{"caption":"Mushaf","image":"images/quran-kareem/02-moshaf.png"},{"caption":"Ayat","image":"images/quran-kareem/03-ayat.png"},{"caption":"Reciters","image":"images/quran-kareem/04-reciters.png"},{"caption":"Radio","image":"images/quran-kareem/05-radio.png"},{"caption":"Tafsir","image":"images/quran-kareem/06-tafasir.png"},{"caption":"Riwayat","image":"images/quran-kareem/07-riwayat.png"},{"caption":"Videos","image":"images/quran-kareem/08-videos.png"},{"caption":"Settings","image":"images/quran-kareem/09-settings.png"}]</script>
 <script src="../../js/cs-interactive.js"></script>
 </body>
 </html>
