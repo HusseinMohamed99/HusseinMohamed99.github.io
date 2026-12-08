@@ -73,7 +73,7 @@ architecture_flow:
   - step: Repository
   - step: BLoC
   - step: Feed & article
-banner: images/breaking-news-أخبار-دلوقتي/breaking-cover.png
+banner: images/breaking-news-أخبار-دلوقتي/breaking-cover-v2.png
 mockups:
   - caption: Onboarding
     image: images/breaking-news-أخبار-دلوقتي/08-onboarding.png
