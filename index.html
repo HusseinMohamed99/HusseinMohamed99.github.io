@@ -53,6 +53,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,400&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,600,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="styles.css"/>
+<link rel="preload" as="image" href="photo.jpg" fetchpriority="high"/>
+<link rel="preload" as="fetch" href="data/projects/index.json" crossorigin/>
 <script defer data-domain="husseinmohamed99.github.io" src="https://plausible.io/js/script.js"></script>
 </head>
 <body>
@@ -121,7 +123,7 @@
         <div class="photo-glow"></div>
         <div class="photo-glow2"></div>
         <div class="photo-box">
-          <img src="photo.jpg" alt="Hussein Mohamed"/>
+          <img src="photo.jpg" alt="Hussein Mohamed" fetchpriority="high" decoding="async"/>
         </div>
         <div class="photo-badge">
           <div class="badge-n">3+</div>
@@ -524,11 +526,11 @@
 </a>
 <button class="btt" id="btt" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
 
-<script src="script.js"></script>
-<script src="js/hsm-mascot.js"></script>
-<script src="js/js-yaml.min.js"></script>
-<script src="js/site-data.js"></script>
-<script src="js/render-projects.js"></script>
+<script defer src="script.js"></script>
+<script defer src="js/hsm-mascot.js"></script>
+<script defer src="js/js-yaml.min.js"></script>
+<script defer src="js/site-data.js"></script>
+<script defer src="js/render-projects.js"></script>
 <script>
 (function () {
   document.addEventListener("DOMContentLoaded", function () {

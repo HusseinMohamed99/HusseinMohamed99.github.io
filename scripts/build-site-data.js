@@ -122,7 +122,7 @@ function renderStaticProjectPage(slug, p) {
 
   const banner = p.banner ? `
     <div style="grid-column:1/-1">
-      <img src="../../${htmlEscape(p.banner)}" alt="${htmlEscape(p.name)} Screenshots Banner" style="width:100%;border-radius:18px;display:block;">
+      <img src="../../${htmlEscape(p.banner)}" alt="${htmlEscape(p.name)} Screenshots Banner" fetchpriority="high" decoding="async" style="width:100%;border-radius:18px;display:block;">
     </div>` : "";
 
   const items = p.mockups || [];
@@ -443,7 +443,7 @@ ${JSON.stringify(jsonLd, null, 2)}
 
 <div id="project-root">
   <div class="cs-hero">
-    ${p.icon ? `<div class="cs-icon"><img src="../../${htmlEscape(p.icon)}" alt="${htmlEscape(p.name)} icon"/></div>` : ""}
+    ${p.icon ? `<div class="cs-icon"><img src="../../${htmlEscape(p.icon)}" alt="${htmlEscape(p.name)} icon" fetchpriority="high" decoding="async"/></div>` : ""}
     <div>
       <div class="cs-tag">${htmlEscape(p.badge || "Project")}${p.category ? " · " + htmlEscape(p.category) : ""}${p.period ? " · " + htmlEscape(p.period) : ""}</div>
       <h1 class="cs-title">${htmlEscape(p.name || "")}</h1>
