@@ -10,22 +10,19 @@ short_description: "Arabic-first Quran app, fully redesigned in version 2.1.0:
   no ads."
 icon: images/quran-kareem/logo.svg
 order: 8
-overview: >
-  Quran Kareem (moshaf_app) is an Arabic-first Flutter application for Android
-  and iOS that bundles a complete Quran reader with a set of Islamic audio and
-  video libraries. Users can read the full mushaf surah by surah, play
-  individual verses or a whole surah recited by Mishary Alafasy, stream live
-  Quran radio stations, browse audio tafsir, explore a directory of reciters and
-  their available riwayat, and watch curated video content. It targets
-  Arabic-speaking Muslim users who want reading, listening, and study material
-  in one offline-aware, RTL-native app.
+overview: "Quran Kareem is an Arabic-first Quran companion, fully redesigned in
+  version 2.1.0: read the mushaf with bookmarks and continue-reading, listen to
+  reciters and Quran radio with background playback and lock-screen controls,
+  follow audio tafsir, browse riwayat and videos, and tune font size and theme
+  to your comfort. No account, no ads — your settings and bookmarks stay on your
+  device."
 stats:
-  - number: 6-in-1
-    label: Quran, radio, tafsir, reciters, riwayat & video
-  - number: Cubit
-    label: Scoped per-screen state, not global
-  - number: OSS
-    label: Open source on GitHub
+  - number: "114"
+    label: Surahs to read and hear
+  - number: 2.1.0
+    label: Current version
+  - number: "0"
+    label: Accounts or ads
 capabilities:
   - icon: 📖
     title: Full Quran Reader
@@ -66,17 +63,10 @@ capabilities:
     title: Remote Update Prompt
     description: Compares the installed build against a version published remotely
       and prompts the user when an update exists.
-architecture_text: >
-  The app uses a feature-per-screen layout — Home, Layout, Onboarding,
-  Moshaf/Ayat reading, Radio, Tafasir, Reciters, Riwayat, Video — each with its
-  own widget subfolder, alongside separate layers for JSON models, cross-cutting
-  shared components, and core helpers.
-
-
-  State management is Bloc's Cubit layer via flutter_bloc — no events, no HydratedBloc, no Provider. Two cubits carry the app: an InternetCubit, provided once at the root, which listens to the connectivity stream and emits an initial/gained/lost state; and a MainCubit, which owns every data fetch and both audio players. MainCubit is deliberately not global — each home-screen tile constructs a fresh instance, kicks off its fetch, and injects it scoped into the destination route, so a screen's data and playback state die with the screen.
-
-
-  Networking goes through a static Dio wrapper configured once at startup against the mp3quran API, with the full Quran text and per-ayah audio coming from a second source (alquran.cloud).
+architecture_text: Built with Flutter and BLoC state management, streaming
+  recitation and radio from public Quran audio sources with background playback,
+  and local storage for bookmarks, favourites and reading position — no account
+  and no tracking.
 architecture_flow:
   - step: App initializes Firebase, boots the networking layer, and locks
       orientation to portrait
