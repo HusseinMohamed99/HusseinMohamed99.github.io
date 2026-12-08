@@ -73,6 +73,7 @@ architecture_flow:
   - step: Domain Use-Cases
   - step: Repositories
   - step: Drift / SQLite
+banner: images/studyflow-مذاكرتي/studyflow-cover.png
 mockup_frame: none
 mockups:
   - image: images/study-flow/en/studyflow_play_en_01.png
