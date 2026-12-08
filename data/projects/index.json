@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:28:07.501Z",
+  "generated": "2026-12-08T17:28:28.757Z",
   "count": 13,
   "projects": [
     {
@@ -548,7 +548,7 @@
       "slug": "vaulta",
       "name": "Vaulta (فولتا)",
       "category": "Personal Finance · Offline-First · Bilingual Arabic/English",
-      "badge": "Coming Soon",
+      "badge": "Personal Project",
       "period": "Sep 2026 – Present",
       "short_description": "A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
       "icon": "images/vaulta/logo.png",
@@ -575,7 +575,7 @@
         }
       ],
       "links": {},
-      "lastmod": "2026-11-02"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "bodylab",
