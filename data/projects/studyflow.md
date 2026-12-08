@@ -128,4 +128,5 @@ tech_tags:
   - tag: gen-l10n
 links:
   google_play: https://play.google.com/store/apps/details?id=com.hsmsoftware.studyflow
+  live_url: https://husseinmohamed99.github.io/apps/studyflow/
 ---
