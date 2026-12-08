@@ -82,18 +82,22 @@ architecture_flow:
   - step: Wishlist and itinerary actions write straight to per-user Firestore data
       and stream back live
 mockups:
-  - image: images/uploads/tripso-splash-screen.png
-    caption: Splash Screen
-  - image: images/uploads/onboard.png
-    caption: OnBoarding
   - image: images/tripso/tripso-home.webp
-    caption: Tripso Home
-  - image: images/uploads/explore.png
-    caption: Explore
-  - image: images/uploads/historical.png
-    caption: Historical
-  - image: images/uploads/profile-v2.png
-    caption: Tripso Profile
+    caption: Home
+  - caption: City
+    image: images/tripso/city-dark.webp
+  - caption: Sight
+    image: images/tripso/sight-dark.webp
+  - caption: Search
+    image: images/tripso/search-dark.webp
+  - caption: Planner
+    image: images/tripso/planner-ios-light.webp
+  - caption: Profile
+    image: images/tripso/profile-light.webp
+  - caption: Onboarding
+    image: images/tripso/onboarding-dark.webp
+  - caption: Sign in
+    image: images/tripso/signin-light.webp
 challenges:
   - label: Dependency Migration
     title: Carrying a 2022 codebase onto a modern Dart / Firebase toolchain
