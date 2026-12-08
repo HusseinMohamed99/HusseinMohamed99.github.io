@@ -10,6 +10,7 @@ short_description: Production fintech app used by real merchants across Saudi
   localization.
 icon: images/tuwaiq-pay/tuwaiq_icon.png
 order: 1
+accent_color: "#1D5CFF"
 overview: >
   Tuwaiq Pay is a production fintech app used by real merchants across Saudi
   Arabia to manage invoicing, accept in-person and card payments, and track
