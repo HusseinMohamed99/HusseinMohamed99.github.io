@@ -84,20 +84,26 @@ architecture_flow:
       stop/dispose handling
 banner: images/quran-kareem/cover.png
 mockups:
-  - image: images/quran-kareem/274103048-769c7f72-b776-4d5d-8ac7-e1b39f386d92.jpg
-    caption: OnBoarding
   - image: images/quran-kareem/quran-home.png
     caption: Home
-  - image: images/quran-kareem/274699697-85b1d244-f4b9-41fb-8090-e93ad787af10.jpg
-    caption: Quran List
-  - image: images/quran-kareem/274700243-f8ccea82-07ae-4361-bd8a-c62eba733cbf.jpg
-    caption: Sura
-  - image: images/quran-kareem/274103321-de4198a2-401d-4aa8-9c6f-9ef9f2ccfc92.jpg
-    caption: Radio
-  - image: images/quran-kareem/274103419-fa96b51c-68fa-4d4d-8d4e-55868dacd31d.jpg
-    caption: Tafsir
-  - image: images/quran-kareem/274701740-fa5a1a21-5f52-47f0-a45c-c3cd8a12dcba.jpg
-    caption: Videos
+  - caption: Mushaf
+    image: images/quran-kareem/02-moshaf.png
+  - caption: Ayat
+    image: images/quran-kareem/03-ayat.png
+  - caption: Reciters
+    image: images/quran-kareem/04-reciters.png
+  - caption: Radio
+    image: images/quran-kareem/05-radio.png
+  - caption: Tafsir
+    image: images/quran-kareem/06-tafasir.png
+  - caption: Riwayat
+    image: images/quran-kareem/07-riwayat.png
+  - caption: Videos
+    image: images/quran-kareem/08-videos.png
+  - caption: Settings
+    image: images/quran-kareem/09-settings.png
+  - caption: Onboarding
+    image: images/quran-kareem/10-onboarding.png
 challenges:
   - label: Audio
     title: Two independent players fighting over the same output
