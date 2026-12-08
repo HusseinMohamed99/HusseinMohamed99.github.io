@@ -28,7 +28,8 @@ capabilities:
   - icon: 📖
     title: Mushaf reading, your place kept
     description: Read the mushaf surah by surah with bookmarks and continue-reading
-      that returns you to the exact ayah you left, in the redesigned 2.1.0 reader.
+      that returns you to the exact ayah you left, in the redesigned 2.1.0
+      reader.
   - icon: 🔊
     title: Background recitation
     description: Recitation keeps playing with the screen off, with lock-screen
@@ -47,15 +48,14 @@ capabilities:
       background like the recitation.
   - icon: 📚
     title: Riwayat browser
-    description: The different narrations (riwayat) of the Quran, browsable from
-      the mp3quran catalogue.
+    description: The different narrations (riwayat) of the Quran, browsable from the
+      mp3quran catalogue.
   - icon: 🎬
     title: Video section
     description: Islamic video content with inline playback controls.
   - icon: 🔤
     title: Font & theme settings
-    description: Font size and theme tuned for long reading sessions, saved on the
-      device.
+    description: Font size and theme tuned for long reading sessions, saved on the device.
   - icon: 📤
     title: Share a verse
     description: Share any ayah's Arabic text with a direct link to its recitation
@@ -75,6 +75,7 @@ architecture_flow:
   - step: One audio session coordinates recitation, radio and tafsir
   - step: Background playback with lock-screen controls via audio_service
   - step: Bookmarks, favourites and position saved locally
+banner: images/quran-kareem/quran-cover.png
 mockups:
   - caption: Onboarding
     image: images/quran-kareem/10-onboarding.png
@@ -121,9 +122,9 @@ challenges:
     title: Rebuilding the whole experience in 2.1.0 without losing the reader
     body: Version 2.1.0 was a full redesign — new reader, background playback with
       lock-screen controls, favourites and settings — on top of an app people
-      already used daily. Bookmarks, reading position and settings had to survive
-      the move, and the release shipped behind a Remote Config version gate with
-      crash reporting watched from the first build.
+      already used daily. Bookmarks, reading position and settings had to
+      survive the move, and the release shipped behind a Remote Config version
+      gate with crash reporting watched from the first build.
 tech_tags:
   - tag: Flutter
   - tag: flutter_bloc / Cubit
