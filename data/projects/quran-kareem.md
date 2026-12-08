@@ -8,7 +8,7 @@ short_description: "Arabic-first Quran app, fully redesigned in version 2.1.0:
   lock-screen controls, reciters with saved favourites, Quran radio, audio
   tafsir, riwayat and videos, plus font-size and theme settings. No account and
   no ads."
-icon: images/quran-kareem/logo.svg
+icon: images/quran-kareem/quran-icon.png
 order: 8
 accent_color: "#1E7A5A"
 overview: "Quran Kareem is an Arabic-first Quran companion, fully redesigned in
@@ -83,7 +83,7 @@ architecture_flow:
       failed fetch renders instead of crashing
   - step: Playback runs through per-feature audio player instances with explicit
       stop/dispose handling
-banner: images/quran-kareem/cover.png
+banner: ""
 mockups:
   - image: images/quran-kareem/quran-home.png
     caption: Home
