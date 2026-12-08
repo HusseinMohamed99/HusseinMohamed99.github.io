@@ -28,7 +28,7 @@ capabilities:
     description: Browse cities and their sights with real photos, ratings, opening
       hours and ticket info — every number from real data, never placeholders.
   - icon: 🎲
-    title: "Surprise me"
+    title: Surprise me
     description: Not sure where to go? One tap suggests a destination to start from.
   - icon: 🔍
     title: Search with filters
@@ -52,8 +52,7 @@ capabilities:
       there when you come back.
   - icon: 🔊
     title: Listen to the story
-    description: Place descriptions can be read aloud with text-to-speech while you
-      walk.
+    description: Place descriptions can be read aloud with text-to-speech while you walk.
   - icon: 📍
     title: Hand-off to native maps
     description: Every place opens directly in the device's maps app for directions.
@@ -62,9 +61,9 @@ capabilities:
     description: Explore everything as a guest; sign in only to keep plans,
       Keepsakes and your profile. Light and dark themes included.
 architecture_text: >
-  Built with Flutter and Firebase: Cubit state management for the main flows,
-  a separate Provider track for live weather, Firestore-backed cities, places
-  and plans, and cached place imagery with graceful fallbacks when a photo is
+  Built with Flutter and Firebase: Cubit state management for the main flows, a
+  separate Provider track for live weather, Firestore-backed cities, places and
+  plans, and cached place imagery with graceful fallbacks when a photo is
   unavailable. Firebase Remote Config drives the version gate, Sentry watches
   for crashes, and releases ship through Fastlane and GitHub Actions. The data
   is audited so what the app shows is what is real: places whose photos are
@@ -77,6 +76,7 @@ architecture_flow:
   - step: Search and filters narrow the places
   - step: Planner distributes places across days with budget and countdown
   - step: Keepsakes and plans sync per user through Firestore
+banner: images/tripso/tripso-cover.png
 mockups:
   - caption: Onboarding
     image: images/tripso/onboarding-dark.webp
@@ -117,7 +117,8 @@ challenges:
       dialog for Android vs iOS. That ~200-line layer is still what the shipped
       app uses for every loading indicator and dialog today.
   - label: Data Quality
-    title: 72 cities and 549 places, with nothing invented and nothing silently dropped
+    title: 72 cities and 549 places, with nothing invented and nothing silently
+      dropped
     body: The catalogue was audited place by place. Entries whose photos were
       definitively dead (404, gone, not an image) were excluded and re-verified;
       rate-limited checks and places missing a category, rating or hours were
