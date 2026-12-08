@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyFlow (مذاكرتي) — مخطّط مذاكرة ومؤقّت تركيز دون إنترنت</title>
+<meta name="description" content="StudyFlow (مذاكرتي): مواد بأهداف أسبوعية، جلسات تركيز، مهام وعدّ تنازلي للامتحانات، بطاقات مراجعة متباعدة وإحصائيات أسبوعية. دون حساب، دون إعلانات، ودون صلاحية إنترنت أصلًا.">
+<link rel="icon" type="image/png" href="../../images/study-flow/logo.png">
+<link rel="apple-touch-icon" href="../../images/study-flow/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --accent:#155E75;
+    --accent-deep:#0B3B4A;
+    --accent-soft:#E3F0F4;
+    --paper:#FBF6EC;
+    --ink:#17313B;
+    --muted:#5A6E75;
+    --amber:#F2A93B;
+    --coral:#EF7D5C;
+    --card:#FFFFFF;
+    --line:#E7DCC8;
+    --radius:22px;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;
+    background:
+      repeating-linear-gradient(to bottom, transparent 0 35px, rgba(21,94,117,.055) 35px 36px),
+      var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    overflow-x:hidden;
+    width:100%;
+  }
+  img{max-width:100%;display:block}
+  a{color:var(--accent)}
+  .wrap{width:100%;max-width:1080px;margin-inline:auto;padding-inline:18px}
+  h1,h2,h3{font-family:"Cairo","IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+  section{padding-block:44px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(circle at 88% -10%, rgba(242,169,59,.35), transparent 42%),
+      radial-gradient(circle at 4% 110%, rgba(239,125,92,.28), transparent 45%),
+      linear-gradient(150deg, var(--accent-deep), var(--accent) 62%, #1D7A93);
+    color:#fff;
+    border-bottom:6px solid var(--amber);
+    position:relative;
+  }
+  .hero-inner{padding-block:52px 46px;text-align:center}
+  .app-icon{
+    width:112px;height:112px;border-radius:50%;
+    margin-inline:auto;
+    border:5px solid rgba(255,255,255,.9);
+    box-shadow:0 14px 34px rgba(0,0,0,.32);
+    background:#fff;object-fit:cover;
+  }
+  .hero h1{font-size:clamp(2rem,8vw,3.4rem);font-weight:900;margin-top:18px}
+  .hero h1 .ar{color:var(--amber)}
+  .tagline{font-size:clamp(1.02rem,4vw,1.3rem);max-width:640px;margin:10px auto 0;color:#EAF4F7}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+  .chip{
+    background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.45);
+    color:#fff;border-radius:999px;padding:4px 14px;font-size:.9rem;font-weight:600;
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+  .btn-play{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--amber);color:#3A2703;text-decoration:none;
+    font-family:"Cairo",sans-serif;font-weight:800;font-size:1.08rem;
+    padding:13px 30px;border-radius:999px;
+    box-shadow:0 10px 24px rgba(0,0,0,.28);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-play:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.32)}
+  .btn-play svg{width:22px;height:22px;flex:none}
+  .rating{margin-top:18px;color:#DCEEF3;font-size:.98rem}
+  .stars{letter-spacing:3px;font-size:1.25rem;color:rgba(255,255,255,.55);direction:ltr;display:inline-block}
+
+  /* ---------- Stats strip ---------- */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:-30px;position:relative;z-index:2}
+  .stat{
+    background:var(--card);border:2px solid var(--line);border-radius:var(--radius);
+    padding:18px;text-align:center;box-shadow:0 8px 20px rgba(23,49,59,.08);
+  }
+  .stat .num{font-family:"Cairo",sans-serif;font-weight:900;font-size:2rem;color:var(--accent);line-height:1.2}
+  .stat .lbl{color:var(--muted);font-size:.93rem}
+
+  /* ---------- Section headings ---------- */
+  .sec-head{text-align:center;margin-bottom:26px}
+  .sec-head .kicker{
+    display:inline-block;background:var(--accent-soft);color:var(--accent);
+    font-weight:700;font-size:.88rem;border-radius:999px;padding:3px 16px;margin-bottom:8px;
+  }
+  .sec-head h2{font-size:clamp(1.55rem,6vw,2.2rem);font-weight:900;color:var(--accent-deep)}
+  .sec-head p{color:var(--muted);max-width:620px;margin:6px auto 0}
+
+  /* ---------- What's new / note card ---------- */
+  .note{
+    background:#FFF7DE;border:2px dashed var(--amber);border-radius:var(--radius);
+    padding:24px;max-width:820px;margin-inline:auto;
+  }
+  .note h3{color:#8A5A07;font-size:1.15rem;margin-bottom:6px}
+  .note ul{padding-inline-start:22px}
+  .note li{margin-block:4px}
+
+  /* ---------- Overview ---------- */
+  .banner{
+    border-radius:var(--radius);border:3px solid var(--accent);
+    box-shadow:0 16px 36px rgba(11,59,74,.22);width:100%;height:auto;
+  }
+  .intro{max-width:820px;margin:26px auto 0;font-size:1.06rem;text-align:center}
+  .honesty{
+    max-width:820px;margin:18px auto 0;text-align:center;font-weight:700;color:var(--accent-deep);
+    background:var(--accent-soft);border-radius:14px;padding:12px 18px;
+  }
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:30px}
+  .feature{
+    background:var(--card);border:2px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:0 6px 16px rgba(23,49,59,.06);
+  }
+  .feature .ico{font-size:1.9rem;line-height:1}
+  .feature h3{font-size:1.12rem;font-weight:800;color:var(--accent-deep);margin-block:8px 4px}
+  .feature p{color:var(--muted);font-size:.98rem}
+  .feature p strong{color:var(--ink)}
+
+  /* ---------- Gallery ---------- */
+  .gallery-sec{background:linear-gradient(180deg, var(--accent-soft), transparent)}
+  .gallery{
+    display:flex;gap:20px;overflow-x:auto;overflow-y:hidden;
+    padding:14px 6px 22px;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;max-width:100%;
+    scrollbar-width:thin;scrollbar-color:var(--accent) transparent;
+  }
+  .shot{flex:0 0 auto;width:min(68vw,248px);scroll-snap-align:center;text-align:center}
+  .phone{
+    background:#10222A;border-radius:36px;padding:10px;
+    box-shadow:0 18px 36px rgba(11,59,74,.30);
+    border:2px solid #2A4550;
+  }
+  .phone img{border-radius:27px;width:100%;height:auto}
+  .shot figcaption{margin-top:14px}
+  .shot .cap-title{font-family:"Cairo",sans-serif;font-weight:800;color:var(--accent-deep);font-size:1.05rem}
+  .shot .cap-sub{color:var(--muted);font-size:.9rem}
+  .gallery-hint{text-align:center;color:var(--muted);font-size:.9rem}
+
+  /* ---------- App data ---------- */
+  .data-card{
+    background:var(--card);border:2px solid var(--line);border-radius:var(--radius);
+    max-width:760px;margin-inline:auto;overflow:hidden;
+    box-shadow:0 8px 20px rgba(23,49,59,.07);
+  }
+  .data-row{display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 22px;border-bottom:1px solid var(--line)}
+  .data-row:last-child{border-bottom:none}
+  .data-row dt{font-weight:700;color:var(--accent-deep);flex:0 0 150px}
+  .data-row dd{flex:1 1 180px;color:var(--ink)}
+  @media (max-width:420px){.data-row dt{flex-basis:110px}}
+
+  /* ---------- Clarity ---------- */
+  .clarity{
+    background:var(--accent-deep);color:#EAF4F7;border-radius:28px;
+    padding:34px 26px;max-width:860px;margin-inline:auto;
+    box-shadow:0 18px 38px rgba(11,59,74,.30);
+  }
+  .clarity h2{color:#fff;text-align:center;font-size:clamp(1.5rem,6vw,2.1rem);font-weight:900}
+  .clarity .lead{text-align:center;color:#BFDCE5;margin:8px auto 22px;max-width:600px}
+  .clarity ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+  .clarity li{background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);border-radius:16px;padding:16px 18px}
+  .clarity li strong{color:var(--amber)}
+  .clarity .final-cta{text-align:center;margin-top:28px}
+
+  /* ---------- Footer ---------- */
+  footer{text-align:center;padding-block:40px 48px;color:var(--muted)}
+  footer .f-icon{width:54px;height:54px;border-radius:50%;margin:0 auto 10px;border:3px solid var(--accent-soft)}
+  footer .f-name{font-family:"Cairo",sans-serif;font-weight:800;color:var(--accent-deep);font-size:1.1rem}
+  footer a{font-weight:700}
+  .footer-links{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-top:10px}
+</style>
+</head>
+<body>
+
+<!-- ===== Hero ===== -->
+<header class="hero">
+  <div class="wrap hero-inner">
+    <img class="app-icon" src="../../images/study-flow/logo.png" alt="أيقونة تطبيق StudyFlow (مذاكرتي)">
+    <h1>StudyFlow <span class="ar">(مذاكرتي)</span></h1>
+    <p class="tagline">مخطّط مذاكرة ومؤقّت تركيز يحوّل مجهودك إلى تقدّم تقدر تقيسه — مواد بأهداف أسبوعية، جلسات تركيز، مهام وامتحانات، وبطاقات مراجعة متباعدة، كل ده على موبايلك وبس.</p>
+    <div class="chips">
+      <span class="chip">📴 يعمل دون إنترنت تمامًا</span>
+      <span class="chip">🚫 دون إعلانات</span>
+      <span class="chip">👤 دون حساب</span>
+      <span class="chip">🌐 عربي / English</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.hsmsoftware.studyflow" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12 9.1l-2.7-2.7 3.4-3.4 4.1 2.3c1.2.7 1.2 1.8 0 2.5l-4.8 1.3zm-.6.6l-2.6 2.6 3.9 3.9 4.1-2.3c1.2-.7 1.2-1.8 0-2.5L15 12zm-2 2l-9.3 9.3c.3.3.9.4 1.6 0l7.7-4.4v-4.9zm-7.7-9.4c-.7-.4-1.3-.3-1.6 0l9.3 9.3V9L5.3 4.6z" transform="scale(.92) translate(1 1)"/></svg>
+        حمّله من Google Play
+      </a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">☆☆☆☆☆</span><br>لا توجد تقييمات بعد — كن أول من يجرّبه ويقيّمه على المتجر.</p>
+  </div>
+</header>
+
+<!-- ===== Stats ===== -->
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><div class="num">0</div><div class="lbl">صلاحيات شبكة في نسخة الإصدار — يتم التحقق منها في ملف التطبيق المُجمَّع نفسه</div></div>
+    <div class="stat"><div class="num">5</div><div class="lbl">صناديق مراجعة متباعدة: البطاقة ترجع بعد 1، 3، 7، 16 ثم 35 يومًا</div></div>
+    <div class="stat"><div class="num">AR / EN</div><div class="lbl">التطبيق كامل بالعربية والإنجليزية، من اليمين لليسار ومن اليسار لليمين</div></div>
+  </div>
+</div>
+
+<!-- ===== ما الجديد ===== -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">✨ آخر التحديثات</span>
+      <h2>ما الجديد</h2>
+    </div>
+    <div class="note">
+      <h3>أحدث ما يقدّمه التطبيق حاليًا</h3>
+      <ul>
+        <li><strong>جلسات تركيز دقيقة دائمًا:</strong> الوقت يُحسب من لحظة بدء الجلسة، فيظل المؤقّت صحيحًا حتى لو أُغلق التطبيق أو أُعيد تشغيل الهاتف.</li>
+        <li><strong>مراجعة متباعدة بمواعيد حقيقية:</strong> «بعد 3 أيام» تعني بداية ذلك اليوم، لا بعد 72 ساعة بالضبط.</li>
+        <li><strong>إضافة الامتحان لتقويمك دون صلاحيات:</strong> يفتح التطبيق شاشة حدث جديد جاهزة في تطبيق التقويم نفسه، ولا يُحفظ شيء إلا بموافقتك هناك.</li>
+        <li><strong>نسخة احتياطية بيدك:</strong> احفظ ملف نسخة احتياطية متى شئت واستعده بنفسك على هاتف جديد.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== لمحة عن التطبيق ===== -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">👀 نظرة سريعة</span>
+      <h2>لمحة عن التطبيق</h2>
+    </div>
+    <img class="banner" src="../../images/studyflow-مذاكرتي/studyflow-cover-v2.png" alt="الغلاف الرسمي لتطبيق StudyFlow (مذاكرتي)">
+    <p class="intro">مذاكرتي يجمع المواد والمهام وجلسات التركيز والعدّ التنازلي للامتحانات والمراجعة المتباعدة في مكان واحد يعمل بالكامل على هاتفك. الإحصائيات مصممة لتشجّعك على التقدّم، لا لتشعرك بالذنب، وكل شاشة تعمل بالعربية والإنجليزية.</p>
+    <p class="honesty">بصراحة: الخصوصية هنا خاصية في بناء التطبيق نفسه، لا وعد في سياسة — نسخة الإصدار بلا صلاحية إنترنت أصلًا.</p>
+
+    <div class="features">
+      <article class="feature">
+        <div class="ico">📚</div>
+        <h3>مواد بأهداف أسبوعية</h3>
+        <p>لكل مادة لونها وهدف مذاكرة أسبوعي اختياري، و<strong>ترى كم أنجزت من هدف هذا الأسبوع</strong> في الرئيسية وقائمة المواد وصفحة كل مادة.</p>
+      </article>
+      <article class="feature">
+        <div class="ico">⏱️</div>
+        <h3>جلسات تركيز</h3>
+        <p>ذاكر على فترات مركّزة تتخللها استراحات، و<strong>يظل المؤقّت دقيقًا حتى لو أُغلق التطبيق</strong> أو أُعيد تشغيل الهاتف.</p>
+      </article>
+      <article class="feature">
+        <div class="ico">🗓️</div>
+        <h3>مهام وامتحانات</h3>
+        <p>واجبات ومواعيد امتحانات مرتبطة بموادها، و<strong>ما يستحق اليوم يظهر في الرئيسية</strong>. ويمكنك إرسال امتحان أو مهمة إلى تطبيق تقويم هاتفك.</p>
+      </article>
+      <article class="feature">
+        <div class="ico">🃏</div>
+        <h3>بطاقات ومراجعة متباعدة</h3>
+        <p>بطاقات سؤال وجواب لكل مادة، أو الصق قائمة كاملة دفعة واحدة. <strong>ما تعرفه يعود على فترات أطول</strong>، وما تخطئ فيه يعود غدًا.</p>
+      </article>
+      <article class="feature">
+        <div class="ico">📊</div>
+        <h3>إحصائيات ومراجعة أسبوعية</h3>
+        <p>وقت المذاكرة حسب اليوم والمادة، وأيام مذاكرتك وجلساتك وحالة بطاقاتك — مع <strong>نظرة قصيرة للخلف وللأمام</strong> في بداية كل أسبوع.</p>
+      </article>
+      <article class="feature">
+        <div class="ico">🔒</div>
+        <h3>بياناتك تظل ملكك</h3>
+        <p><strong>دون تسجيل، دون تحليلات، دون معرّف إعلاني</strong> ودون أي تتبّع من طرف ثالث. احفظ نسخة احتياطية واستعدها بنفسك متى شئت.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Gallery ===== -->
+<section class="gallery-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">📱 من داخل التطبيق</span>
+      <h2>لقطات حقيقية من التطبيق</h2>
+      <p>صور فعلية من نسخة التطبيق العربية، كما ستراها على هاتفك بالضبط.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot">
+        <div class="phone"><img src="../../images/study-flow/ar/studyflow_play_ar_01.png" alt="لقطة شاشة بومودورو في تطبيق مذاكرتي" loading="lazy"></div>
+        <figcaption><div class="cap-title">بومودورو</div><div class="cap-sub">جلسات تركيز على فترات تتخللها استراحات</div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="../../images/study-flow/ar/studyflow_play_ar_02.png" alt="لقطة شاشة المواد في تطبيق مذاكرتي" loading="lazy"></div>
+        <figcaption><div class="cap-title">المواد</div><div class="cap-sub">كل مادة بلونها وهدفها الأسبوعي</div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="../../images/study-flow/ar/studyflow_play_ar_03.png" alt="لقطة شاشة المهام في تطبيق مذاكرتي" loading="lazy"></div>
+        <figcaption><div class="cap-title">المهام</div><div class="cap-sub">واجباتك مرتبطة بموادها ومواعيدها</div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="../../images/study-flow/ar/studyflow_play_ar_04.png" alt="لقطة شاشة الاختبارات في تطبيق مذاكرتي" loading="lazy"></div>
+        <figcaption><div class="cap-title">الاختبارات</div><div class="cap-sub">عدّ تنازلي لمواعيد امتحاناتك</div></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="../../images/study-flow/ar/studyflow_play_ar_05.png" alt="لقطة شاشة الإعدادات في تطبيق مذاكرتي" loading="lazy"></div>
+        <figcaption><div class="cap-title">الإعدادات</div><div class="cap-sub">اللغة والنسخ الاحتياطي على ذوقك</div></figcaption>
+      </figure>
+    </div>
+    <p class="gallery-hint">مرّر يمينًا ويسارًا لتصفّح كل اللقطات ←→</p>
+  </div>
+</section>
+
+<!-- ===== بيانات التطبيق ===== -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">ℹ️ حقائق سريعة</span>
+      <h2>بيانات التطبيق</h2>
+    </div>
+    <dl class="data-card">
+      <div class="data-row"><dt>الاسم</dt><dd>StudyFlow (مذاكرتي)</dd></div>
+      <div class="data-row"><dt>الفئة</dt><dd>تعليم وإنتاجية — يعمل دون اتصال أولًا</dd></div>
+      <div class="data-row"><dt>المطوّر</dt><dd>Hussein Mohamed</dd></div>
+      <div class="data-row"><dt>المنصة</dt><dd>Android — متاح على Google Play</dd></div>
+      <div class="data-row"><dt>اللغات</dt><dd>العربية والإنجليزية (RTL وLTR)</dd></div>
+      <div class="data-row"><dt>الاتصال</dt><dd>يعمل بالكامل دون إنترنت — نسخة الإصدار بلا صلاحية شبكة</dd></div>
+      <div class="data-row"><dt>الحساب</dt><dd>لا يحتاج إلى حساب أو تسجيل</dd></div>
+      <div class="data-row"><dt>الإعلانات</dt><dd>لا إعلانات، ولا معرّف إعلاني</dd></div>
+      <div class="data-row"><dt>التقييم</dt><dd>لا توجد تقييمات بعد</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ===== بكل وضوح ===== -->
+<section>
+  <div class="wrap">
+    <div class="clarity">
+      <h2>بكل وضوح</h2>
+      <p class="lead">من غير كلام تسويقي: دي الحقيقة كاملة عن الإعلانات والحساب وبياناتك.</p>
+      <ul>
+        <li><strong>الإعلانات:</strong> مفيش إعلانات خالص، ومفيش معرّف إعلاني في التطبيق.</li>
+        <li><strong>الحساب:</strong> مش هتسجّل ولا هتعمل حساب. افتح التطبيق وابدأ مذاكرة على طول.</li>
+        <li><strong>الإنترنت:</strong> نسخة الإصدار مفيهاش صلاحية إنترنت أصلًا، وده بيتم التحقق منه في ملف التطبيق المُجمَّع مع كل إصدار — يعني التطبيق مش يقدر يبعت بياناتك لأي مكان حتى لو حاول.</li>
+        <li><strong>بياناتك:</strong> مذاكرتك محفوظة في قاعدة بيانات محلية على موبايلك. الطريقتان الوحيدتان لخروجها: ملف نسخة احتياطية تحفظه بنفسك، أو حدث تختار حفظه في تطبيق تقويمك.</li>
+        <li><strong>التتبّع:</strong> مفيش تحليلات ومفيش تتبّع من أي طرف ثالث.</li>
+        <li><strong>التقييمات:</strong> لسه مفيش تقييمات على المتجر، فمش هنخترع لك نجوم. جرّبه واحكم بنفسك.</li>
+      </ul>
+      <div class="final-cta">
+        <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.hsmsoftware.studyflow" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12 9.1l-2.7-2.7 3.4-3.4 4.1 2.3c1.2.7 1.2 1.8 0 2.5l-4.8 1.3zm-.6.6l-2.6 2.6 3.9 3.9 4.1-2.3c1.2-.7 1.2-1.8 0-2.5L15 12zm-2 2l-9.3 9.3c.3.3.9.4 1.6 0l7.7-4.4v-4.9zm-7.7-9.4c-.7-.4-1.3-.3-1.6 0l9.3 9.3V9L5.3 4.6z" transform="scale(.92) translate(1 1)"/></svg>
+          حمّل مذاكرتي من Google Play
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer / Support ===== -->
+<footer>
+  <div class="wrap">
+    <img class="f-icon" src="../../images/study-flow/logo.png" alt="">
+    <div class="f-name">StudyFlow (مذاكرتي)</div>
+    <p>عندك سؤال أو ملاحظة أو فكرة تحسّن التطبيق؟ يسعدني أسمع منك.</p>
+    <div class="footer-links">
+      <a href="https://husseinmohamed99.github.io/#contact">الدعم والتواصل</a>
+      <a href="https://play.google.com/store/apps/details?id=com.hsmsoftware.studyflow" target="_blank" rel="noopener">صفحة التطبيق على Google Play</a>
+      <a href="https://husseinmohamed99.github.io/">كل تطبيقات Hussein Mohamed</a>
+    </div>
+    <p style="margin-top:14px;font-size:.9rem">صُنع بواسطة Hussein Mohamed — مذاكرة أهدى، وتقدّم أوضح. 📚</p>
+  </div>
+</footer>
+
+</body>
+</html>
