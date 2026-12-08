@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:02:24.063Z",
+  "generated": "2026-12-08T20:07:36.555Z",
   "count": 13,
   "projects": [
     {
@@ -231,7 +231,8 @@
         }
       ],
       "links": {
-        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.studyflow"
+        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.studyflow",
+        "live_url": "https://husseinmohamed99.github.io/apps/studyflow/"
       },
       "lastmod": "2026-12-08"
     },
@@ -307,7 +308,9 @@
           "tag": "Fastlane + GitHub Actions"
         }
       ],
-      "links": {},
+      "links": {
+        "live_url": "https://husseinmohamed99.github.io/apps/sportymate/"
+      },
       "lastmod": "2026-12-08"
     },
     {
@@ -373,7 +376,9 @@
           "tag": "Fastlane + GitHub Actions"
         }
       ],
-      "links": {},
+      "links": {
+        "live_url": "https://husseinmohamed99.github.io/apps/systempro/"
+      },
       "lastmod": "2026-12-08"
     },
     {
