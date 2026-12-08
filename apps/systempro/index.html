@@ -1,139 +1,191 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SystemPro — بيتك الجاي يبدأ من هنا — عقارات للبيع والإيجار والحجز في السوق السعودي، ببحث وفلاتر توصلك للاختيار الصح.</title>
-<meta name="description" content="SystemPro — تطبيق عقارات للسوق السعودي: بيع وإيجار وحجز، فلاتر متقدمة، بحث بالحي والمدينة بالعربي والإنجليزي، وتواصل مباشر مع الوكيل.">
-<link rel="icon" href="../../images/systempro/systempro_icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SystemPro — بيتك الجاي يبدأ من هنا</title>
+<meta name="description" content="SystemPro — عقارات للبيع والإيجار والحجز في السوق السعودي، ببحث وفلاتر توصلك للاختيار الصح."/>
+<link rel="icon" href="../../images/systempro/systempro_icon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#14113a;--panel:#1f1b52;--accent:#4339F2;--accent2:#a5b4fc;--text:#f4f6ff;--muted:#b9c2e0}
-body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.75;overflow-x:hidden}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-header{padding:1.1rem 0;display:flex;align-items:center;gap:.7rem}
-header img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--accent2)}
-header b{font-size:1.15rem}
-header a{margin-inline-start:auto;color:var(--muted);text-decoration:none;font-weight:600}
-.hero{position:relative;padding:3.2rem 0 2.6rem;text-align:center;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 15% -10%, rgba(250,204,21,.22), transparent 60%), linear-gradient(135deg,#1b1750 0%,#4339F2 120%);opacity:.9}
-.hero>*{position:relative}
-.hero .icon{width:118px;height:118px;border-radius:50%;object-fit:cover;border:4px solid var(--accent2);box-shadow:0 18px 50px rgba(0,0,0,.45)}
-.hero h1{font-size:clamp(2.2rem,7vw,3.6rem);font-weight:800;line-height:1.25;margin-top:1rem}
-.hero h1 span{color:var(--accent2)}
-.tagline{color:var(--muted);font-size:clamp(1rem,3.4vw,1.25rem);max-width:640px;margin:.6rem auto 0}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:1.3rem}
-.chips span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.25rem .9rem;font-size:.9rem;font-weight:600}
-.cta{margin-top:1.8rem;display:flex;flex-direction:column;align-items:center;gap:.7rem}
-.soon{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:800;font-size:1.1rem;border-radius:999px;padding:.85rem 2.6rem;box-shadow:0 14px 34px rgba(0,0,0,.35)}
-.stars{color:#ffd166;letter-spacing:.25em;font-size:1.05rem}
-.rating{color:var(--muted);font-size:.95rem}
-section{padding:2.6rem 0 .6rem}
-h2{font-size:clamp(1.5rem,5vw,2.1rem);font-weight:800;margin-bottom:1rem}
-h2::after{content:"";display:block;width:64px;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2));margin-top:.45rem}
-.banner{width:100%;border-radius:22px;display:block;box-shadow:0 22px 55px rgba(0,0,0,.4)}
-.intro{color:var(--muted);margin-top:1.2rem;font-size:1.05rem}
-.honest{background:rgba(255,255,255,.06);border-inline-start:5px solid var(--accent2);border-radius:14px;padding:1rem 1.2rem;margin-top:1.1rem}
-.feats{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1rem;margin-top:1.3rem}
-.feats li{background:var(--panel);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:1.1rem;display:flex;gap:.8rem}
-.fic{font-size:1.5rem;line-height:1.4}
-.feats strong{color:var(--accent2)}
-.gallery{display:flex;gap:1.1rem;overflow-x:auto;padding:1.2rem .2rem 1.4rem;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
-.phone{flex:0 0 auto;width:min(230px,68vw);scroll-snap-align:start;text-align:center}
-.screen{background:#0a0d1f;border:3px solid rgba(255,255,255,.22);border-radius:34px;padding:7px;box-shadow:0 18px 40px rgba(0,0,0,.4)}
-.screen img{width:100%;display:block;border-radius:27px;aspect-ratio:9/19.5;object-fit:cover;background:#141a38}
-.phone figcaption{margin-top:.65rem;color:var(--muted);font-weight:600;font-size:.95rem}
-.data{background:var(--panel);border:1px solid rgba(255,255,255,.09);border-radius:20px;overflow:hidden}
-.data div{display:flex;justify-content:space-between;gap:1rem;padding:.95rem 1.2rem;border-bottom:1px solid rgba(255,255,255,.07);flex-wrap:wrap}
-.data div:last-child{border-bottom:0}
-.data b{color:var(--muted);font-weight:600}
-.clear p{color:var(--muted);margin-bottom:.8rem}
-footer{margin-top:3rem;padding:2.4rem 0 3rem;text-align:center;border-top:1px solid rgba(255,255,255,.1);color:var(--muted)}
-footer a{color:var(--accent2);font-weight:700;text-decoration:none}
-.stats{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem}
-.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:1rem 1.5rem;min-width:min(200px,100%)}
-.stat b{display:block;font-size:1.6rem;color:var(--accent2)}
-.stat span{color:var(--muted);font-size:.92rem}
+*{box-sizing:border-box;margin:0}
+:root{--bp:#1b2266;--bp2:#232c7e;--line:rgba(190,200,255,.55);--line2:rgba(190,200,255,.22);--ink:#eef0ff;--mut:#b9c0ea;--amber:#f5c542}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;color:var(--ink);line-height:1.8;overflow-x:hidden;
+ background:linear-gradient(var(--line2) 1px,transparent 1px),linear-gradient(90deg,var(--line2) 1px,transparent 1px),linear-gradient(180deg,var(--bp2),var(--bp) 420px);
+ background-size:34px 34px,34px 34px,100% 100%}
+a{color:inherit}
+.wrap{width:min(1080px,100% - 2.2rem);margin-inline:auto}
+.mono{font-family:'Space Mono',monospace;direction:ltr;unicode-bidi:embed}
+.sheet{border:2px solid var(--line);margin:1.1rem auto;width:min(1120px,100% - 1.6rem);position:relative}
+.sheet::before{content:"";position:absolute;inset:7px;border:1px solid var(--line2);pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.4rem;border-bottom:1px solid var(--line2);position:relative}
+.brand{display:flex;gap:.6rem;align-items:center;font-weight:700}
+.brand img{width:42px;height:42px;border-radius:50%;background:#fff;padding:3px}
+.top a.back{text-decoration:none;color:var(--amber);font-weight:700}
+/* HERO — architectural sheet */
+.hero{position:relative;padding:2.6rem 1.4rem 0;overflow:hidden}
+.dim{display:flex;align-items:center;gap:.7rem;color:var(--mut);font-size:.8rem;margin-bottom:1.4rem}
+.dim::before,.dim::after{content:"";flex:1;border-top:1px dashed var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:end;position:relative;z-index:2}
+.stamp{display:inline-block;border:2px solid var(--amber);color:var(--amber);padding:.1rem .9rem;font-weight:700;transform:rotate(-2deg);border-radius:3px}
+h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.12;font-weight:700;margin:.9rem 0 .5rem}
+h1 .en{font-family:'Space Mono',monospace;letter-spacing:-.03em}
+.tag{font-size:clamp(1.02rem,2.4vw,1.25rem);color:var(--mut);max-width:33rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
+.chips span{border:1px dashed var(--line);padding:.1rem .8rem;font-size:.9rem;font-weight:600;background:rgba(27,34,102,.55)}
+.cta-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;padding-bottom:2rem}
+.soon{border:2px solid #fff;color:#fff;font-weight:700;padding:.6rem 2rem;background:rgba(255,255,255,.08)}
+.stars{color:var(--amber);letter-spacing:.2em}
+.rate{color:var(--mut);font-weight:600}
+.elev{position:relative;justify-self:center;width:min(250px,70vw)}
+.elev img{width:100%;display:block;border:2px solid var(--line);background:#141a4d}
+.elev::before{content:"ELEVATION A — HOME";position:absolute;top:-1.7rem;right:0;font-family:'Space Mono',monospace;font-size:.72rem;color:var(--mut);direction:ltr}
+.elev::after{content:"";position:absolute;left:-16px;top:0;bottom:0;border-left:1px dashed var(--line)}
+.skyline{display:block;width:100%;height:auto;margin-top:1.6rem;opacity:.9}
+/* TITLE BLOCK */
+.titleblock{border-top:2px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);background:rgba(10,14,52,.55)}
+.titleblock div{padding:.9rem 1.2rem}
+.titleblock div+div{border-inline-start:1px solid var(--line2)}
+.titleblock small{display:block;color:var(--mut);font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.12em;direction:ltr;text-align:right}
+.titleblock b{font-family:'Space Mono',monospace;font-size:1.5rem;color:#fff;direction:ltr;display:inline-block}
+.titleblock span{display:block;color:var(--mut);font-size:.9rem}
+section{padding:3.2rem 1.4rem 0}
+.sec-head{display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem}
+.sec-head .no{font-family:'Space Mono',monospace;border:2px solid var(--line);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;flex:0 0 auto}
+.sec-head h2{font-size:clamp(1.5rem,4vw,2.1rem);font-weight:700}
+.sec-head::after{content:"";flex:1;border-top:1px dashed var(--line)}
+.cover{width:100%;display:block;border:2px solid var(--line)}
+.intro{margin:1.4rem 0;font-size:1.06rem}
+.note{border:1px dashed var(--amber);padding:1rem 1.2rem;color:#ffe9b0;background:rgba(245,197,66,.06)}
+.note b{color:var(--amber)}
+/* SPEC SHEET */
+.spec{margin-top:1.8rem;border:2px solid var(--line)}
+.spec-row{display:grid;grid-template-columns:56px 1fr;gap:1rem;padding:1rem 1.1rem;align-items:start}
+.spec-row+.spec-row{border-top:1px solid var(--line2)}
+.spec-row:nth-child(even){background:rgba(255,255,255,.03)}
+.spec-row .ref{font-family:'Space Mono',monospace;color:var(--amber);font-weight:700;direction:ltr;text-align:center;border:1px dashed var(--line);padding:.15rem 0}
+.spec-row h3{font-size:1.05rem;font-weight:700}
+.spec-row p{color:var(--mut)}
+/* GALLERY — elevations */
+.gal{display:flex;gap:1.6rem;overflow-x:auto;padding:2rem .4rem 1.4rem;scroll-snap-type:x mandatory}
+.gal figure{flex:0 0 auto;width:min(215px,64vw);scroll-snap-align:start;position:relative}
+.gal figure::before{content:attr(data-ref);position:absolute;top:-1.7rem;right:0;font-family:'Space Mono',monospace;font-size:.7rem;color:var(--mut);direction:ltr}
+.gal img{width:100%;display:block;border:2px solid var(--line);background:#141a4d}
+.gal figcaption{margin-top:.55rem;text-align:center;font-weight:600;border-top:1px dashed var(--line);padding-top:.4rem}
+/* DATA — schedule table */
+table{width:100%;border-collapse:collapse;border:2px solid var(--line)}
+th,td{padding:.75rem 1.1rem;text-align:right;border-bottom:1px solid var(--line2)}
+th{color:var(--mut);font-weight:600;width:38%;border-inline-end:1px solid var(--line2);background:rgba(255,255,255,.03)}
+td{font-weight:700}
+.clarity{border:2px solid var(--amber);padding:1.5rem;position:relative;background:rgba(10,14,52,.5)}
+.clarity::before{content:"NOTE";position:absolute;top:-.85rem;right:1.2rem;background:var(--bp);padding:0 .6rem;font-family:'Space Mono',monospace;color:var(--amber);font-size:.8rem;letter-spacing:.2em}
+.clarity p+p{margin-top:.8rem}
+footer{padding:2.8rem 1.4rem 2.6rem;text-align:center;color:var(--mut)}
+footer a{color:var(--amber);font-weight:700}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.titleblock{grid-template-columns:1fr}.titleblock div+div{border-inline-start:none;border-top:1px solid var(--line2)}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-<img src="../../images/systempro/systempro_icon.png" alt="SystemPro">
-<b>SystemPro</b>
-<a href="../../#projects">كل المشاريع ←</a>
+<div class="sheet">
+<div class="top">
+  <div class="brand"><img src="../../images/systempro/systempro_icon.png" alt="SystemPro"/> SystemPro</div>
+  <a class="back" href="../../#projects">كل المشاريع ←</a>
+</div>
+
+<header class="hero">
+  <div class="dim mono">DWG NO. SP-2023 · SCALE 1:1 · SHEET 01</div>
+  <div class="hero-grid">
+    <div>
+      <span class="stamp">سوق عقاري — السعودية</span>
+      <h1><span class="en">SystemPro</span><br/>بيتك الجاي يبدأ من هنا</h1>
+      <p class="tag">عقارات للبيع والإيجار والحجز في السوق السعودي، ببحث وفلاتر توصلك للاختيار الصح.</p>
+      <div class="chips"><span>🏠 بيع وإيجار وحجز</span><span>🎛️ فلاتر متقدمة</span><span>🔎 بحث بالحي والمدينة</span><span>📞 مكالمة وواتساب</span><span>🌍 عربي / English</span></div>
+      <div class="cta-row">
+        <span class="soon">قريبًا / Coming soon</span>
+        <span><span class="stars">☆☆☆☆☆</span> <span class="rate">لا توجد تقييمات بعد</span></span>
+      </div>
+    </div>
+    <div class="elev"><img src="../../images/uploads/real-estate-home.png" alt="الرئيسية — العقارات"/></div>
+  </div>
+  <svg class="skyline" viewBox="0 0 1080 150" fill="none" stroke="rgba(190,200,255,.65)" stroke-width="2" aria-hidden="true">
+    <path d="M0 148 H1080"/>
+    <path d="M40 148 V70 h70 v78 M60 95 h12 M82 95 h12 M60 118 h12 M82 118 h12"/>
+    <path d="M150 148 V34 h84 v114 M168 58 h14 M196 58 h14 M168 84 h14 M196 84 h14 M168 110 h14 M196 110 h14 M184 148 v-24 h18 v24"/>
+    <path d="M280 148 V92 h60 v56 M296 112 h12 M318 112 h12"/>
+    <path d="M390 148 V18 h96 v130 M408 44 h16 M440 44 h16 M408 72 h16 M440 72 h16 M408 100 h16 M440 100 h16 M428 148 v-26 h20 v26"/>
+    <path d="M530 148 V64 h72 v84 M548 88 h13 M574 88 h13 M548 114 h13 M574 114 h13"/>
+    <path d="M650 148 V44 h80 v104 M668 68 h14 M696 68 h14 M668 94 h14 M696 94 h14 M668 120 h14 M696 120 h14"/>
+    <path d="M780 148 V96 h58 v52 M794 116 h12 M816 116 h12"/>
+    <path d="M880 148 V28 h88 v120 M898 54 h15 M928 54 h15 M898 82 h15 M928 82 h15 M898 110 h15 M928 110 h15"/>
+    <path d="M1000 148 V78 h56 v70 M1014 100 h12 M1034 100 h12"/>
+  </svg>
 </header>
+
+<div class="titleblock">
+  <div><small>LANGUAGES</small><b>AR / EN</b><span>ثنائي اللغة مع دعم RTL كامل</span></div>
+  <div><small>ADVANCED FILTERS</small><b>6</b><span>فلاتر متقدمة: سعر ومساحة وغرف وحمامات ومرافق</span></div>
+  <div><small>RELEASE PIPELINE</small><b>CI/CD</b><span>خط إصدار آلي عبر Fastlane وGitHub Actions</span></div>
 </div>
-<div class="hero">
-<div class="wrap">
-<img class="icon" src="../../images/systempro/systempro_icon.png" alt="أيقونة SystemPro">
-<h1>System<span>Pro</span></h1>
-<p class="tagline">بيتك الجاي يبدأ من هنا — عقارات للبيع والإيجار والحجز في السوق السعودي، ببحث وفلاتر توصلك للاختيار الصح.</p>
-<div class="chips"><span>🏠 بيع وإيجار وحجز</span><span>🎛️ فلاتر متقدمة</span><span>🔎 بحث بالحي والمدينة</span><span>📞 مكالمة وواتساب</span><span>🌍 عربي / English</span></div>
-<div class="cta">
-<div class="soon">قريبًا / Coming soon</div>
-<div><span class="stars">☆☆☆☆☆</span> <span class="rating">لا توجد تقييمات بعد</span></div>
-</div>
-<div class="stats"><div class="stat"><b>AR / EN</b><span>ثنائي اللغة مع دعم RTL كامل</span></div><div class="stat"><b>6</b><span>فلاتر متقدمة: سعر ومساحة وغرف وحمامات ومرافق</span></div><div class="stat"><b>CI/CD</b><span>خط إصدار آلي عبر Fastlane وGitHub Actions</span></div></div>
-</div>
-</div>
-<main class="wrap">
+
 <section>
-<h2>لمحة عن التطبيق</h2>
-<img class="banner" src="../../images/systempro/systempro-cover-v2.png" alt="SystemPro cover" fetchpriority="high" decoding="async">
-<p class="intro">SystemPro تطبيق سوق عقاري بالعربي والإنجليزي موجه للسوق السعودي: تصفح عقارات للبيع والإيجار والحجز القصير، فلترها بالفئة والسعر والمساحة وعدد الغرف والحمامات والمرافق، دور بالحي أو المدينة أو المنطقة بأي لغة، احفظ المفضلة، وكلم الشركة المعلنة مباشرة بالتليفون أو واتساب. كل إعلان وراه صفحة شركة عقارية تقدر تتصفح باقي إعلاناتها.</p>
-<div class="honest">باختصار: ده مشروع شركة بناه حسين محمد في Valuerythm للسوق السعودي، والتطبيق مش متاح للتحميل العام من الصفحة دي.</div>
-<ul class="feats">
-<li><span class="fic">🏘️</span><div><strong>سوق عقارات كامل:</strong> إعلانات بيع وإيجار وحجز بتمرير لا نهائي، وترتيب بالأحدث أو الأقدم أو السعر.</div></li>
-<li><span class="fic">🎛️</span><div><strong>فلاتر متقدمة:</strong> فلترة بالفئة ونوع العقار (بما فيها الأراضي) والسعر والمساحة والأدوار والغرف والحمامات والمرافق.</div></li>
-<li><span class="fic">🔎</span><div><strong>بحث موقع بلغتين:</strong> اكتب الحي أو المدينة أو المنطقة بالعربي أو الإنجليزي، والبحث يطابق الاسمين وانت بتكتب.</div></li>
-<li><span class="fic">🕘</span><div><strong>عمليات بحث سابقة:</strong> الأماكن اللي دورت عليها قبل كده بتتحفظ وتظهرلك كاقتراحات في المرة الجاية.</div></li>
-<li><span class="fic">❤️</span><div><strong>مفضلة متزامنة:</strong> حفظ أي إعلان أو إلغاؤه بيحدث القائمة والتفاصيل وتبويب المفضلة مع بعض في نفس اللحظة.</div></li>
-<li><span class="fic">🖼️</span><div><strong>تفاصيل غنية:</strong> معرض صور قابل للسحب والتكبير بملء الشاشة، مع المرافق والأدوار والغرف والمساحة والموقع وبيانات المعلن.</div></li>
-<li><span class="fic">🏢</span><div><strong>صفحات شركات:</strong> كل إعلان مربوط بصفحة الشركة اللي نشرته، وفيها بياناتها وباقي إعلاناتها النشطة.</div></li>
-<li><span class="fic">📞</span><div><strong>تواصل مباشر:</strong> مكالمة أو واتساب بضغطة واحدة للوكيل، من غير وسطاء.</div></li>
-<li><span class="fic">🔗</span><div><strong>مشاركة برابط:</strong> شارك أي عقار برابط يفتح التطبيق على نفس الإعلان مباشرة، مع بديل ويب للي مش مثبت التطبيق.</div></li>
-<li><span class="fic">🌓</span><div><strong>مظهر ولغة:</strong> وضع ليلي ونهاري وتبديل عربي/إنجليزي في أي وقت، وكل اختيار بيتحفظ ويتطبق باتجاه RTL صح.</div></li>
-</ul>
+  <div class="sec-head"><div class="no">01</div><h2>لمحة عن التطبيق</h2></div>
+  <img class="cover" src="../../images/systempro/systempro-cover-v2.png" alt="SystemPro"/>
+  <p class="intro">SystemPro تطبيق سوق عقاري بالعربي والإنجليزي موجه للسوق السعودي: تصفح عقارات للبيع والإيجار والحجز القصير، فلترها بالفئة والسعر والمساحة وعدد الغرف والحمامات والمرافق، دور بالحي أو المدينة أو المنطقة بأي لغة، احفظ المفضلة، وكلم الشركة المعلنة مباشرة بالتليفون أو واتساب. كل إعلان وراه صفحة شركة عقارية تقدر تتصفح باقي إعلاناتها.</p>
+  <p class="note">باختصار: ده مشروع شركة بناه حسين محمد في Valuerythm للسوق السعودي، والتطبيق مش متاح للتحميل العام من الصفحة دي.</p>
+
+  <div class="spec">
+    <div class="spec-row"><div class="ref">A1</div><div><h3>🏘️ سوق عقارات كامل:</h3><p>إعلانات بيع وإيجار وحجز بتمرير لا نهائي، وترتيب بالأحدث أو الأقدم أو السعر.</p></div></div>
+    <div class="spec-row"><div class="ref">A2</div><div><h3>🎛️ فلاتر متقدمة:</h3><p>فلترة بالفئة ونوع العقار (بما فيها الأراضي) والسعر والمساحة والأدوار والغرف والحمامات والمرافق.</p></div></div>
+    <div class="spec-row"><div class="ref">A3</div><div><h3>🔎 بحث موقع بلغتين:</h3><p>اكتب الحي أو المدينة أو المنطقة بالعربي أو الإنجليزي، والبحث يطابق الاسمين وانت بتكتب.</p></div></div>
+    <div class="spec-row"><div class="ref">A4</div><div><h3>🕘 عمليات بحث سابقة:</h3><p>الأماكن اللي دورت عليها قبل كده بتتحفظ وتظهرلك كاقتراحات في المرة الجاية.</p></div></div>
+    <div class="spec-row"><div class="ref">A5</div><div><h3>❤️ مفضلة متزامنة:</h3><p>حفظ أي إعلان أو إلغاؤه بيحدث القائمة والتفاصيل وتبويب المفضلة مع بعض في نفس اللحظة.</p></div></div>
+    <div class="spec-row"><div class="ref">A6</div><div><h3>🖼️ تفاصيل غنية:</h3><p>معرض صور قابل للسحب والتكبير بملء الشاشة، مع المرافق والأدوار والغرف والمساحة والموقع وبيانات المعلن.</p></div></div>
+    <div class="spec-row"><div class="ref">A7</div><div><h3>🏢 صفحات شركات:</h3><p>كل إعلان مربوط بصفحة الشركة اللي نشرته، وفيها بياناتها وباقي إعلاناتها النشطة.</p></div></div>
+    <div class="spec-row"><div class="ref">A8</div><div><h3>📞 تواصل مباشر:</h3><p>مكالمة أو واتساب بضغطة واحدة للوكيل، من غير وسطاء.</p></div></div>
+    <div class="spec-row"><div class="ref">A9</div><div><h3>🔗 مشاركة برابط:</h3><p>شارك أي عقار برابط يفتح التطبيق على نفس الإعلان مباشرة، مع بديل ويب للي مش مثبت التطبيق.</p></div></div>
+    <div class="spec-row"><div class="ref">B1</div><div><h3>🌓 مظهر ولغة:</h3><p>وضع ليلي ونهاري وتبديل عربي/إنجليزي في أي وقت، وكل اختيار بيتحفظ ويتطبق باتجاه RTL صح.</p></div></div>
+  </div>
 </section>
+
 <section>
-<h2>شاشات من التطبيق</h2>
-<div class="gallery">
-<figure class="phone"><div class="screen"><img src="../../images/uploads/real-estate-home.png" alt="الرئيسية — العقارات" loading="lazy" decoding="async"></div><figcaption>الرئيسية — العقارات</figcaption></figure>
-<figure class="phone"><div class="screen"><img src="../../images/uploads/favorites.png" alt="المفضلة" loading="lazy" decoding="async"></div><figcaption>المفضلة</figcaption></figure>
-<figure class="phone"><div class="screen"><img src="../../images/uploads/filter.png" alt="الفلاتر" loading="lazy" decoding="async"></div><figcaption>الفلاتر</figcaption></figure>
-<figure class="phone"><div class="screen"><img src="../../images/uploads/details.png" alt="تفاصيل العقار" loading="lazy" decoding="async"></div><figcaption>تفاصيل العقار</figcaption></figure>
-<figure class="phone"><div class="screen"><img src="../../images/uploads/company-profile.png" alt="صفحة الشركة" loading="lazy" decoding="async"></div><figcaption>صفحة الشركة</figcaption></figure>
-<figure class="phone"><div class="screen"><img src="../../images/uploads/profile.png" alt="الملف الشخصي" loading="lazy" decoding="async"></div><figcaption>الملف الشخصي</figcaption></figure>
-</div>
+  <div class="sec-head"><div class="no">02</div><h2>شاشات من التطبيق</h2></div>
+  <div class="gal">
+    <figure data-ref="ELEV. 01"><img src="../../images/uploads/real-estate-home.png" alt="الرئيسية — العقارات" loading="lazy"/><figcaption>الرئيسية — العقارات</figcaption></figure>
+    <figure data-ref="ELEV. 02"><img src="../../images/uploads/favorites.png" alt="المفضلة" loading="lazy"/><figcaption>المفضلة</figcaption></figure>
+    <figure data-ref="ELEV. 03"><img src="../../images/uploads/filter.png" alt="الفلاتر" loading="lazy"/><figcaption>الفلاتر</figcaption></figure>
+    <figure data-ref="ELEV. 04"><img src="../../images/uploads/details.png" alt="تفاصيل العقار" loading="lazy"/><figcaption>تفاصيل العقار</figcaption></figure>
+    <figure data-ref="ELEV. 05"><img src="../../images/uploads/company-profile.png" alt="صفحة الشركة" loading="lazy"/><figcaption>صفحة الشركة</figcaption></figure>
+    <figure data-ref="ELEV. 06"><img src="../../images/uploads/profile.png" alt="الملف الشخصي" loading="lazy"/><figcaption>الملف الشخصي</figcaption></figure>
+  </div>
 </section>
+
 <section>
-<h2>بيانات التطبيق</h2>
-<div class="data">
-<div><b>النوع</b><span>سوق عقارات — مشروع شركة</span></div>
-<div><b>الشركة</b><span>Valuerythm</span></div>
-<div><b>السوق</b><span>السعودية</span></div>
-<div><b>فترة التطوير</b><span>نوفمبر 2023 – مايو 2025</span></div>
-<div><b>المنصات</b><span>Android و iOS</span></div>
-<div><b>اللغات</b><span>العربية والإنجليزية (RTL كامل)</span></div>
-<div><b>التقييمات</b><span>لا توجد تقييمات بعد</span></div>
-<div><b>التحميل</b><span>غير متاح للتحميل العام من هذه الصفحة</span></div>
-</div>
+  <div class="sec-head"><div class="no">03</div><h2>بيانات التطبيق</h2></div>
+  <table>
+    <tr><th>النوع</th><td>سوق عقارات — مشروع شركة</td></tr>
+    <tr><th>الشركة</th><td>Valuerythm</td></tr>
+    <tr><th>السوق</th><td>السعودية</td></tr>
+    <tr><th>فترة التطوير</th><td>نوفمبر 2023 – مايو 2025</td></tr>
+    <tr><th>المنصات</th><td>Android و iOS</td></tr>
+    <tr><th>اللغات</th><td>العربية والإنجليزية (RTL كامل)</td></tr>
+    <tr><th>التقييمات</th><td>لا توجد تقييمات بعد</td></tr>
+    <tr><th>التحميل</th><td>غير متاح للتحميل العام من هذه الصفحة</td></tr>
+  </table>
 </section>
-<section class="clear">
-<h2>بكل وضوح</h2>
-<p>SystemPro مشروع شركة طوّره حسين محمد أثناء شغله في Valuerythm، وملكية التطبيق وحقوق نشره عند الشركة، فمش متاح للتحميل العام من الصفحة دي — عشان كده زرار التحميل مكتوب عليه «قريبًا» ومفيش رابط تحميل.</p>
-<p>الصفحة دي لعرض المشروع والمميزات والشاشات الحقيقية من التطبيق زي ما اتبنى، من غير أي أرقام تحميل أو تقييمات مخترعة: لا توجد تقييمات بعد.</p>
+
+<section>
+  <div class="sec-head"><div class="no">04</div><h2>بكل وضوح</h2></div>
+  <div class="clarity">
+    <p>SystemPro مشروع شركة طوّره حسين محمد أثناء شغله في Valuerythm، وملكية التطبيق وحقوق نشره عند الشركة، فمش متاح للتحميل العام من الصفحة دي — عشان كده زرار التحميل مكتوب عليه «قريبًا» ومفيش رابط تحميل.</p>
+    <p>الصفحة دي لعرض المشروع والمميزات والشاشات الحقيقية من التطبيق زي ما اتبنى، من غير أي أرقام تحميل أو تقييمات مخترعة: لا توجد تقييمات بعد.</p>
+  </div>
 </section>
-</main>
+
 <footer>
-<div class="wrap">
-<p>SystemPro — مشروع طوّره <a href="../../">حسين محمد</a></p>
-<p style="margin-top:.6rem">للتواصل والدعم: <a href="https://husseinmohamed99.github.io/#contact">صفحة التواصل</a></p>
-</div>
+  SystemPro — مشروع طوّره <a href="../../">حسين محمد</a><br/>
+  للتواصل والدعم: <a href="https://husseinmohamed99.github.io/#contact">صفحة التواصل</a>
 </footer>
+</div>
 </body>
 </html>
