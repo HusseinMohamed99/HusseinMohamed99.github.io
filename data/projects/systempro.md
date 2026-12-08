@@ -206,5 +206,6 @@ tech_tags:
   - tag: permission_handler
   - tag: url_launcher
   - tag: Fastlane + GitHub Actions
-links: {}
+links:
+  live_url: https://husseinmohamed99.github.io/apps/systempro/
 ---

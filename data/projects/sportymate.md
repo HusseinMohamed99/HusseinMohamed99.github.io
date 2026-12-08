@@ -221,5 +221,6 @@ tech_tags:
   - tag: video_player / Chewie
   - tag: flutter_phoenix
   - tag: Fastlane + GitHub Actions
-links: {}
+links:
+  live_url: https://husseinmohamed99.github.io/apps/sportymate/
 ---
