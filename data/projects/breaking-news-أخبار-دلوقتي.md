@@ -11,4 +11,6 @@ order: 14
 mockups:
   - caption: Home
     image: images/breaking-news-أخبار-دلوقتي/breaking-news-home.png
+links:
+  live_url: https://husseinmohamed99.github.io/Breaking-News/
 ---

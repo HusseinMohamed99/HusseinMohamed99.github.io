@@ -138,4 +138,5 @@ tech_tags:
   - tag: url_launcher
 links:
   github: https://github.com/HusseinMohamed99/Tripso
+  live_url: https://husseinmohamed99.github.io/TRIPSO/
 ---

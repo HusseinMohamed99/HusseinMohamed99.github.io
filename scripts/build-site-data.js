@@ -165,6 +165,7 @@ function renderStaticProjectPage(slug, p) {
 
   const links = p.links || {};
   const linkButtons = [
+    links.live_url ? `<a href="${htmlEscape(links.live_url)}" target="_blank" class="pl pl-case">🌐 Visit Landing ↗</a>` : "",
     links.github ? `<a href="${htmlEscape(links.github)}" target="_blank" class="pl pl-store">GitHub ↗</a>` : "",
     links.app_store ? `<a href="${htmlEscape(links.app_store)}" target="_blank" class="pl pl-store">App Store ↗</a>` : "",
     links.google_play ? `<a href="${htmlEscape(links.google_play)}" target="_blank" class="pl pl-store">Google Play ↗</a>` : "",

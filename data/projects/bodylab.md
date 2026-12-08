@@ -13,4 +13,6 @@ order: 13
 mockups:
   - caption: Result
     image: images/bodylab/bodylab-result.png
+links:
+  live_url: https://husseinmohamed99.github.io/BodyLab/
 ---
