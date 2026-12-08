@@ -267,10 +267,59 @@
   </div>
 
   
+  <div class="cs-band">
+    <div class="cs-overview">
+      <div>
+        <div class="cs-h2">Overview</div>
+        <p>Breaking News (أخبار دلوقتي) is an Arabic news app that starts where its readers live: Egypt first, then the Arab world, then the world. Story-circle sections, a live breaking ticker and ranked top stories get you oriented in seconds, and every article opens with a two-line summary so you know what happened before you commit to reading it.<br><br>Version 2.1.0 rebuilt the original 2022 app with the Dlwaqti identity — Arabic-first, light and dark, search, saved articles and sharing, with no ads and no account. Where the news source has no direct Egypt feed, Egypt coverage is aggregated by keyword and presented honestly as such.
+</p>
+      </div>
+      <div class="cs-stats">
+    <div class="cs-stat"><span class="cs-stat-n">2.1.0</span><span class="cs-stat-l">Current version with the Dlwaqti identity</span></div>
+  
+    <div class="cs-stat"><span class="cs-stat-n">3</span><span class="cs-stat-l">Sections — Egypt, the Arab world and the world</span></div>
+  
+    <div class="cs-stat"><span class="cs-stat-n">2-line</span><span class="cs-stat-l">Summary opening every single article</span></div>
+  
+    <div class="cs-stat"><span class="cs-stat-n">0</span><span class="cs-stat-l">Ads or accounts, ever</span></div>
+  </div>
+    </div>
+  </div>
 
   
+  <section class="cs-caps">
+    <div class="sec-tag">Core Capabilities</div>
+    <h2 class="cs-h2" style="font-size:1.75rem;margin-bottom:2rem">What the app does</h2>
+    <div class="cs-cap-grid">
+    <div class="cs-cap"><div class="cs-cap-ico">🇪🇬</div><div class="cs-cap-tx"><b>Egypt-first feed</b><p>Egyptian headlines lead the home screen, followed by the Arab world and world sections — the order an Egyptian reader actually wants.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">⚡</div><div class="cs-cap-tx"><b>Live breaking ticker</b><p>A scrolling ticker carries the latest breaking headlines across the top of the feed.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">⭕</div><div class="cs-cap-tx"><b>Story-circle sections</b><p>Sections presented as story circles for fast, familiar navigation between Egypt, Arab world and world coverage.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🏆</div><div class="cs-cap-tx"><b>Ranked top stories</b><p>The most important stories are ranked up front instead of buried in a chronological stream.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">✂️</div><div class="cs-cap-tx"><b>Two-line article summaries</b><p>Every article opens with a two-line summary of what happened, so scanning ten stories takes a minute, not ten.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🔍</div><div class="cs-cap-tx"><b>Search</b><p>Debounced search across headlines and topics, in Arabic or English.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🔖</div><div class="cs-cap-tx"><b>Save &amp; share</b><p>Save articles to read later, stored on the device, and share any story to other apps.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🌙</div><div class="cs-cap-tx"><b>Arabic-first, light &amp; dark</b><p>Full RTL Arabic interface with light and dark themes designed for long reading sessions.</p></div></div>
+  </div>
+  </section>
 
   
+  <div class="cs-arch">
+    <div class="cs-arch-in">
+      <div class="sec-tag">Architecture</div>
+      <h2 class="cs-h2" style="font-size:1.75rem">How it's built</h2>
+      <p>Built with Flutter and BLoC, with a Dio client for the news API whose key is injected at build time, never committed. Egypt coverage is aggregated by keyword because the source has no direct Egypt feed; results are ranked and de-duplicated before they reach the feed. Saved articles live in local storage, images are cached, Firebase Remote Config drives the version gate and Sentry watches for crashes. Releases ship through Fastlane and GitHub Actions.
+</p>
+      <div class="cs-flow"><span class="cs-flow-step">News API</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Dio client</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Repository</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">BLoC</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Feed &amp; article</span></div>
+      
+    </div>
+  </div>
 
   
   <div class="cs-walk">
@@ -341,8 +390,26 @@
   </div>
 
   
+  <section class="cs-challenges">
+    <div class="sec-tag">Problems Solved</div>
+    <h2 class="cs-h2" style="font-size:1.75rem;margin-bottom:2rem">Real engineering challenges</h2>
+    
+    <div class="cs-challenge"><div class="cs-ch-label">Data Source</div><div class="cs-ch-body"><b>No Egypt feed exists — so build one honestly</b><p>The news API has no direct Egypt source, the exact coverage the app promises first. The solution aggregates Egyptian outlets by keyword, ranks and de-duplicates the results, and the app says plainly how the Egypt section is built instead of pretending it is a wire feed.</p></div></div>
+  
+    <div class="cs-challenge"><div class="cs-ch-label">Revival</div><div class="cs-ch-body"><b>Bringing a 2022 codebase back to life</b><p>The original app carried a hardcoded API key, an inverted theme and unguarded empty states. The revival removed the key into build-time injection, fixed the theming, added search debounce and empty-list guards, and modernised the toolchain before any redesign work began.</p></div></div>
+  
+    <div class="cs-challenge"><div class="cs-ch-label">Arabic UX</div><div class="cs-ch-body"><b>RTL layout with mixed-direction headlines</b><p>Arabic headlines routinely embed English names, numbers and scores. Getting bidi text, tickers and story circles to behave in full RTL — without breaking the English world section — took deliberate layout work, not a direction flag.</p></div></div>
+  
+  </section>
 
   
+  <div class="cs-tech-band">
+    <div class="cs-tech-in">
+      <div class="sec-tag" style="justify-content:center">Technologies Employed</div>
+      <h2 class="cs-h2" style="font-size:1.5rem">Built with</h2>
+      <div class="cs-tech-tags"><span class="tag hi">Flutter</span><span class="tag hi">flutter_bloc / BLoC</span><span class="tag hi">Dio</span><span class="tag hi">NewsAPI</span><span class="tag hi">cached_network_image</span><span class="tag hi">shared_preferences</span><span class="tag hi">Firebase Remote Config</span><span class="tag hi">Sentry</span><span class="tag hi">share_plus</span><span class="tag hi">Fastlane</span><span class="tag hi">GitHub Actions</span></div>
+    </div>
+  </div>
 
   <section class="cs-cta" aria-label="Work with me">
     <div class="ct-wrap">

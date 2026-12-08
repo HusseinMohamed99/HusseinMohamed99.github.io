@@ -267,10 +267,59 @@
   </div>
 
   
+  <div class="cs-band">
+    <div class="cs-overview">
+      <div>
+        <div class="cs-h2">Overview</div>
+        <p>BodyLab turns five inputs — height, age, weight, waist and activity level — into a full picture of your body: BMI on an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, a health score, macros and water targets, and progress toward a target weight. Every check can be saved, so history and a trend chart show where you are heading, not just where you are today.<br><br>It is private by design: no account, no ads, no server — measurements never leave the phone. Version 2.2.0 rebuilt the experience with the Neon Lab design, a dark lab look with neon accents that keeps dense health numbers readable at a glance.
+</p>
+      </div>
+      <div class="cs-stats">
+    <div class="cs-stat"><span class="cs-stat-n">2.2.0</span><span class="cs-stat-l">Current version with the Neon Lab redesign</span></div>
+  
+    <div class="cs-stat"><span class="cs-stat-n">0</span><span class="cs-stat-l">Accounts, ads or servers — data stays on the device</span></div>
+  
+    <div class="cs-stat"><span class="cs-stat-n">26</span><span class="cs-stat-l">Passing tests guarding the health calculations</span></div>
+  
+    <div class="cs-stat"><span class="cs-stat-n">10+</span><span class="cs-stat-l">Metrics from a single check, BMI to water target</span></div>
+  </div>
+    </div>
+  </div>
 
   
+  <section class="cs-caps">
+    <div class="sec-tag">Core Capabilities</div>
+    <h2 class="cs-h2" style="font-size:1.75rem;margin-bottom:2rem">What the app does</h2>
+    <div class="cs-cap-grid">
+    <div class="cs-cap"><div class="cs-cap-ico">⚖️</div><div class="cs-cap-tx"><b>BMI with an animated gauge</b><p>Body-mass index plotted on a gauge that animates to your result, with the healthy range marked so the number means something at a glance.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🔥</div><div class="cs-cap-tx"><b>BMR &amp; daily calorie needs</b><p>Basal metabolic rate and total daily energy expenditure from your activity level, turned into a concrete daily calorie goal.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🎯</div><div class="cs-cap-tx"><b>Ideal weight &amp; body-fat estimate</b><p>A healthy weight range for your height and an estimated body-fat percentage from waist and weight — no smart scale required.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">❤️</div><div class="cs-cap-tx"><b>Health score</b><p>One plain-language score that combines the metrics, so progress is visible without reading ten numbers.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🥗</div><div class="cs-cap-tx"><b>Macros &amp; water targets</b><p>Daily protein, carbs and fat split for your calorie goal, plus a water target matched to your weight.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">📈</div><div class="cs-cap-tx"><b>Target-weight progress</b><p>Set a goal weight and see how far each new check moves you toward it, in kilograms and percent.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">📊</div><div class="cs-cap-tx"><b>History &amp; trend chart</b><p>Saved checks build a history list and a trend chart, stored only on the phone.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">📤</div><div class="cs-cap-tx"><b>Shareable result card</b><p>Share a clean result card with the numbers you choose — nothing is uploaded anywhere by the app itself.</p></div></div>
+  </div>
+  </section>
 
   
+  <div class="cs-arch">
+    <div class="cs-arch-in">
+      <div class="sec-tag">Architecture</div>
+      <h2 class="cs-h2" style="font-size:1.75rem">How it's built</h2>
+      <p>Built with Flutter and BLoC/Cubit, with the health calculations kept as pure, unit-tested Dart so every formula is verified independently of the UI. History lives in local storage only; Firebase Remote Config drives the version gate and Sentry watches for crashes. Releases are signed and shipped through Fastlane and GitHub Actions.
+</p>
+      <div class="cs-flow"><span class="cs-flow-step">Inputs</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Validation</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Health engine</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Result</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">History</span></div>
+      
+    </div>
+  </div>
 
   
   <div class="cs-walk">
@@ -323,8 +372,26 @@
   </div>
 
   
+  <section class="cs-challenges">
+    <div class="sec-tag">Problems Solved</div>
+    <h2 class="cs-h2" style="font-size:1.75rem;margin-bottom:2rem">Real engineering challenges</h2>
+    
+    <div class="cs-challenge"><div class="cs-ch-label">Health Math</div><div class="cs-ch-body"><b>Numbers people act on have to be right</b><p>BMI, BMR, TDEE and body-fat formulas each have variants and edge cases — extreme inputs, unit rounding, activity multipliers. The calculations were isolated as pure functions with tests around the boundaries, so a UI change can never silently change a medical-adjacent number.</p></div></div>
+  
+    <div class="cs-challenge"><div class="cs-ch-label">Redesign</div><div class="cs-ch-body"><b>Neon Lab without losing clarity</b><p>The 2.2.0 redesign went dark and neon, which fights readability for dense numeric screens. The result screens were rebuilt around hierarchy first — one hero number, supporting metrics below — with the neon reserved for accents and the gauge.</p></div></div>
+  
+    <div class="cs-challenge"><div class="cs-ch-label">Release</div><div class="cs-ch-body"><b>A signed, gated release pipeline</b><p>Shipping a signed Android App Bundle with secrets kept out of the repo, a Remote Config version gate for forced updates, and crash reporting from day one — the full production setup for a personal app.</p></div></div>
+  
+  </section>
 
   
+  <div class="cs-tech-band">
+    <div class="cs-tech-in">
+      <div class="sec-tag" style="justify-content:center">Technologies Employed</div>
+      <h2 class="cs-h2" style="font-size:1.5rem">Built with</h2>
+      <div class="cs-tech-tags"><span class="tag hi">Flutter</span><span class="tag hi">flutter_bloc / Cubit</span><span class="tag hi">shared_preferences</span><span class="tag hi">Firebase Remote Config</span><span class="tag hi">Sentry</span><span class="tag hi">share_plus</span><span class="tag hi">flutter_screenutil</span><span class="tag hi">Fastlane</span><span class="tag hi">GitHub Actions</span></div>
+    </div>
+  </div>
 
   <section class="cs-cta" aria-label="Work with me">
     <div class="ct-wrap">
