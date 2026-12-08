@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:59:02.716Z",
+  "generated": "2026-12-08T18:11:39.011Z",
   "count": 13,
   "projects": [
     {
@@ -11,6 +11,7 @@
       "short_description": "Production fintech app used by real merchants across Saudi Arabia for invoicing, payment processing, and transaction management. Features biometric login, NearPay SDK tap-to-pay, HyperPay card payments, sub-account management, Firebase Remote Config feature flags, and full Arabic/English localization.",
       "icon": "images/tuwaiq-pay/tuwaiq_icon.png",
       "order": 1,
+      "accent_color": "#1D5CFF",
       "tech_tags": [
         {
           "tag": "Flutter"
@@ -53,7 +54,7 @@
         "app_store": "https://apps.apple.com/sa/app/tuwaiq-pay/id6745802564",
         "google_play": "https://play.google.com/store/apps/details?id=com.tuwaiq.tuwaiq_pay"
       },
-      "lastmod": "2026-11-01"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "refqa",
@@ -243,6 +244,7 @@
       "short_description": "Two-sided sports booking marketplace built at Octopus Software Solutions, connecting players with trainers and clubs. Players book sessions and pay through Paymob; trainers publish their own schedule, approve requests, verify attendance by QR scan, and track earnings — one Flutter binary serving both roles, bilingual Arabic/English, built on Cubit + HydratedBloc over a Retrofit/Dio layer and shipped by an automated Fastlane pipeline.",
       "icon": "images/sportymate/sporty_icon.png",
       "order": 6,
+      "accent_color": "#202E94",
       "tech_tags": [
         {
           "tag": "Flutter"
@@ -306,7 +308,7 @@
         }
       ],
       "links": {},
-      "lastmod": "2026-11-01"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "systempro",
@@ -317,6 +319,7 @@
       "short_description": "Bilingual (Arabic/English) real estate marketplace built at Valuerythm for the Saudi market — listings for sale, rent and booking, advanced filters, bilingual location search, and direct agent contact via call or WhatsApp.",
       "icon": "images/systempro/systempro_icon.png",
       "order": 7,
+      "accent_color": "#4339F2",
       "tech_tags": [
         {
           "tag": "Flutter"
@@ -371,7 +374,7 @@
         }
       ],
       "links": {},
-      "lastmod": "2026-11-01"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "quran-kareem",
@@ -442,6 +445,7 @@
       "short_description": "All-in-one Islamic app with Quran, Hadith, Azkar, Zakat calculator, and prayer tools. Built with bilingual AR/EN support, light & dark themes, and the full Quran and Hadith bundled for offline use.",
       "icon": "images/muslim-app/muslim_icon.png",
       "order": 9,
+      "accent_color": "#B7935F",
       "tech_tags": [
         {
           "tag": "Flutter"
@@ -486,7 +490,7 @@
       "links": {
         "github": "https://github.com/HusseinMohamed99/Muslim"
       },
-      "lastmod": "2026-11-01"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "tripso",
