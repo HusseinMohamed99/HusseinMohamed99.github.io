@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:20:12.379Z",
+  "generated": "2026-12-08T17:22:11.400Z",
   "count": 12,
   "projects": [
     {
@@ -489,10 +489,10 @@
     {
       "slug": "tripso",
       "name": "Tripso",
-      "category": "Travel Planning · Graduation Project",
-      "badge": "Graduation",
-      "period": "Nov 2024 – Aug 2025",
-      "short_description": "Tourism app covering Egypt, UAE, France, and Italy with top attractions, ticket pricing, interactive maps, and historical insights. Graduation project built with Cubit state management, Dio REST integration, and Firebase auth.",
+      "category": "Travel Planning · Atlas Journal Redesign",
+      "badge": "Personal Project",
+      "period": "Nov 2024 – Present",
+      "short_description": "Travel companion rebuilt with the Atlas Journal design: explore 20 countries, 59 cities and 236 real places with real ratings, plan trips day by day, and keep a wishlist — built on Flutter and Firebase with real data throughout, no invented ratings or plans.",
       "icon": "images/tripso/tripso_icon.png",
       "order": 10,
       "tech_tags": [
@@ -542,7 +542,7 @@
       "links": {
         "github": "https://github.com/HusseinMohamed99/Tripso"
       },
-      "lastmod": "2026-11-01"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "vaulta",
