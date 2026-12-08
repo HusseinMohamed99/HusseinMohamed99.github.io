@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:07:36.555Z",
+  "generated": "2026-12-08T20:09:06.096Z",
   "count": 13,
   "projects": [
     {
@@ -108,6 +108,7 @@
         }
       ],
       "links": {
+        "live_url": "https://husseinmohamed99.github.io/apps/refqa/",
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.refqa&hl=ar"
       },
       "lastmod": "2026-12-08"
@@ -155,9 +156,10 @@
         }
       ],
       "links": {
+        "live_url": "https://husseinmohamed99.github.io/apps/5x-fitness/",
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness"
       },
-      "lastmod": "2026-10-30"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "expense_splitter",
