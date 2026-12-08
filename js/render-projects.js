@@ -37,7 +37,7 @@
     const isBuilding = badgeLabel === "Currently building";
     const isComingSoon = UNRELEASED.includes(p.badge);
     const isNeutralPill = isBuilding || isComingSoon;
-    const isLive = !isBuilding && !isComingSoon && !!(p.links && (p.links.app_store || p.links.google_play));
+    const isLive = !isBuilding && !isComingSoon && !!(p.links && (p.links.app_store || p.links.google_play || p.links.app_gallery));
 
     const iconBox = p.icon
       ? `<img src="${ICON_BASE}${escapeHtml(p.icon)}" alt="${escapeHtml(p.name || '')} icon" ${i < 6 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="width:100%;height:100%;object-fit:contain;border-radius:12px"/>`
@@ -51,6 +51,7 @@
       links.github && !links.live_url ? `<a href="${escapeHtml(links.github)}" target="_blank" class="pl pl-store">GitHub ↗</a>` : "",
       links.app_store ? `<a href="${escapeHtml(links.app_store)}" target="_blank" class="pl pl-store">App Store ↗</a>` : "",
       links.google_play ? `<a href="${escapeHtml(links.google_play)}" target="_blank" class="pl pl-store">Google Play ↗</a>` : "",
+      links.app_gallery ? `<a href="${escapeHtml(links.app_gallery)}" target="_blank" class="pl pl-store">AppGallery ↗</a>` : "",
     ].join("");
 
     const href = `${CASE_BASE}${encodeURIComponent(p.slug)}/`;
@@ -83,7 +84,7 @@
 
   function renderHeroCard(p, color) {
     const links = p.links || {};
-    const isLive = !!(links.app_store || links.google_play);
+    const isLive = !!(links.app_store || links.google_play || links.app_gallery);
     const iconBox = p.icon
       ? `<img src="${ICON_BASE}${escapeHtml(p.icon)}" alt="${escapeHtml(p.name || '')} icon" fetchpriority="high" decoding="async" style="width:100%;height:100%;object-fit:contain;border-radius:18px"/>`
       : `<span style="font-family:'Fraunces',serif;font-size:1.8rem;font-weight:700;color:${color}">${escapeHtml((p.name || "?").charAt(0))}</span>`;
@@ -100,6 +101,7 @@
       links.github && !links.live_url ? `<a href="${escapeHtml(links.github)}" target="_blank" class="pl pl-store">GitHub ↗</a>` : "",
       links.app_store ? `<a href="${escapeHtml(links.app_store)}" target="_blank" class="pl pl-store">App Store ↗</a>` : "",
       links.google_play ? `<a href="${escapeHtml(links.google_play)}" target="_blank" class="pl pl-store">Google Play ↗</a>` : "",
+      links.app_gallery ? `<a href="${escapeHtml(links.app_gallery)}" target="_blank" class="pl pl-store">AppGallery ↗</a>` : "",
     ].join("");
 
     const href = `${CASE_BASE}${encodeURIComponent(p.slug)}/`;
