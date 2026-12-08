@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Muslim App — قرآن وأحاديث وأذكار في مكان واحد</title>
+<meta name="description" content="Muslim App: المصحف كاملًا والأحاديث والأذكار والسبحة وحاسبة الزكاة وراديو القرآن في تطبيق واحد يعمل بدون إنترنت، بالعربي والإنجليزي."/>
+<link rel="icon" href="../../images/muslim-app/muslim_icon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Amiri:wght@700&display=swap" rel="stylesheet"/>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --gold:#B7935F;--gold-2:#d9bc85;--ink:#0d0f14;--ink-2:#141824;--card:#171c2b;
+    --line:rgba(183,147,95,.28);--text:#f3ecdd;--muted:#b9b2a1;
+  }
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--ink);color:var(--text);
+    line-height:1.8;overflow-x:hidden;
+    background-image:
+      radial-gradient(900px 500px at 85% -10%,rgba(183,147,95,.20),transparent 60%),
+      radial-gradient(700px 500px at 0% 30%,rgba(183,147,95,.10),transparent 60%);
+  }
+  img{max-width:100%;display:block}
+  .wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+  /* header */
+  header{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(13,15,20,.78);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:.8rem;padding:.7rem 0}
+  .bar img{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+  .bar b{font-size:1.05rem}
+  .bar .sp{flex:1}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#1a1408;font-weight:700;
+    padding:.65rem 1.5rem;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;
+    box-shadow:0 8px 24px rgba(183,147,95,.35)}
+  .btn.ghost{background:transparent;color:var(--gold-2);border:1px solid var(--line);box-shadow:none}
+  .btn.soon{cursor:default;opacity:.92}
+  /* hero */
+  .hero{text-align:center;padding:4.5rem 0 3rem;position:relative}
+  .hero .arch{width:132px;height:132px;margin:0 auto 1.4rem;border-radius:50%;padding:6px;
+    background:conic-gradient(from 210deg,var(--gold),transparent 30%,var(--gold-2) 55%,transparent 80%,var(--gold))}
+  .hero .arch img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--ink-2)}
+  .hero h1{font-family:"Amiri",serif;font-size:clamp(2.4rem,7vw,4rem);line-height:1.3}
+  .hero h1 .g{color:var(--gold-2)}
+  .hero .tag{color:var(--muted);font-size:clamp(1.05rem,3vw,1.3rem);max-width:640px;margin:.6rem auto 1.6rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.8rem}
+  .chip{border:1px solid var(--line);color:var(--gold-2);border-radius:999px;padding:.25rem .95rem;font-size:.92rem;background:rgba(183,147,95,.08)}
+  .stars{color:var(--muted);margin-top:1rem;font-size:.98rem}
+  .stars .s{color:var(--gold);letter-spacing:.25em}
+  /* sections */
+  section{padding:2.6rem 0}
+  h2{font-family:"Amiri",serif;font-size:clamp(1.7rem,5vw,2.3rem);margin-bottom:1.1rem;display:flex;align-items:center;gap:.8rem}
+  h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line))}
+  .card{background:linear-gradient(180deg,var(--card),var(--ink-2));border:1px solid var(--line);border-radius:20px;padding:1.5rem}
+  .banner{border-radius:22px;border:1px solid var(--line);overflow:hidden;margin-bottom:1.4rem}
+  .banner img{width:100%;height:auto}
+  .lead{font-size:1.08rem;color:var(--text);margin-bottom:.8rem}
+  .honest{color:var(--gold-2);font-weight:600;margin-bottom:1.2rem}
+  ul.feat{list-style:none;display:grid;gap:.85rem}
+  @media(min-width:720px){ul.feat{grid-template-columns:1fr 1fr}}
+  ul.feat li{background:rgba(183,147,95,.06);border:1px solid rgba(183,147,95,.16);border-radius:14px;padding:.9rem 1.1rem}
+  ul.feat b{color:var(--gold-2)}
+  /* gallery */
+  .gal{display:flex;gap:1.1rem;overflow-x:auto;padding:.4rem .2rem 1.1rem;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .gal figure{flex:0 0 auto;width:min(230px,68vw);scroll-snap-align:start;text-align:center}
+  .phone{border:3px solid #2a3049;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .phone img{width:100%;height:auto;aspect-ratio:9/19.5;object-fit:cover;object-position:top}
+  .gal figcaption{margin-top:.6rem;color:var(--muted);font-size:.95rem}
+  .gal figcaption b{color:var(--text);display:block;font-size:1rem}
+  /* data table */
+  .data{display:grid;gap:0}
+  .data div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem .2rem;border-bottom:1px dashed rgba(183,147,95,.22)}
+  .data div:last-child{border-bottom:0}
+  .data dt{color:var(--muted)}
+  .data dd{font-weight:600;text-align:left}
+  .clear p{margin-bottom:.7rem;color:var(--text)}
+  .clear p::before{content:"✦ ";color:var(--gold)}
+  footer{border-top:1px solid var(--line);padding:2.2rem 0 3rem;text-align:center;color:var(--muted)}
+  footer .btn{margin:.4rem}
+  .final{text-align:center;padding:3rem 0 1rem}
+  .final h2{justify-content:center}
+  .final h2::after{display:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <img src="../../images/muslim-app/muslim_icon.png" alt="أيقونة Muslim App"/>
+    <b>Muslim App</b>
+    <span class="sp"></span>
+    <a class="btn soon" href="#download">قريبًا</a>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <div class="arch"><img src="../../images/muslim-app/muslim_icon.png" alt="أيقونة Muslim App"/></div>
+  <h1>رفيقك اليومي<br/><span class="g">للقرآن والذكر</span></h1>
+  <p class="tag">المصحف كاملًا، الأحاديث، الأذكار، السبحة، حاسبة الزكاة، وراديو القرآن — كلها في تطبيق واحد يشتغل من غير إنترنت.</p>
+  <div class="chips">
+    <span class="chip">📖 قرآن كامل</span>
+    <span class="chip">📜 أحاديث</span>
+    <span class="chip">🤲 أذكار</span>
+    <span class="chip">📿 سبحة</span>
+    <span class="chip">🧮 زكاة</span>
+    <span class="chip">📻 راديو قرآن</span>
+  </div>
+  <a class="btn soon" id="download" href="#download">قريبًا / Coming soon</a>
+  <p class="stars"><span class="s">☆☆☆☆☆</span><br/>لا توجد تقييمات بعد</p>
+</div>
+
+<section class="wrap">
+  <h2>ما الجديد</h2>
+  <div class="card">
+    <p class="lead">الإصدار الحالي <b>1.2.3</b> — التطبيق بيتحقق من وجود تحديث جديد وينبّهك أول ما ينزل، فمش هتفضل على نسخة قديمة من غير ما تعرف.</p>
+    <p>الواجهة بالعربي والإنجليزي بالكامل مع وضع ليلي ونهاري، واختيارك للغة والمظهر بيتحفظ ويفضل زي ما هو كل مرة تفتح التطبيق.</p>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>لمحة عن التطبيق</h2>
+  <div class="banner"><img src="../../images/muslim-app/muslim-cover.png" alt="Muslim App" loading="lazy" decoding="async"/></div>
+  <p class="lead">Muslim App بيجمع أساسيات يوم المسلم في مكان واحد هادي وبسيط: تقرأ القرآن، تراجع حديث، تقول أذكارك، تسبّح، تحسب زكاتك، وتسمع إذاعة قرآن — من غير ما تتنقل بين خمس تطبيقات.</p>
+  <p class="honest">القرآن والأحاديث موجودين جوه التطبيق نفسه، فبيشتغلوا من غير إنترنت ومن غير حساب.</p>
+  <ul class="feat">
+    <li><b>المصحف كاملًا:</b> السور الـ114 كلها، آية آية، بعلامات نهاية الآية بالأرقام العربية.</li>
+    <li><b>الأحاديث:</b> مجموعة أحاديث مدمجة في التطبيق، بالعربي والإنجليزي حسب لغة الواجهة.</li>
+    <li><b>الأذكار والأدعية:</b> أذكار الصباح والمساء والاستيقاظ والنوم وبعد الصلاة في بطاقات واضحة.</li>
+    <li><b>السبحة الرقمية:</b> عدّاد تسبيح متحرك بيتنقل بين الأذكار الستة بعد الصلاة كل ما العدّ يتقدم.</li>
+    <li><b>حاسبة الزكاة:</b> حساب 2.5% بيتحدث لحظيًا وانت بتكتب المبلغ.</li>
+    <li><b>راديو القرآن:</b> محطات إذاعية لقرّاء مختلفين مع تشغيل وإيقاف وتنقل بين المحطات.</li>
+    <li><b>عربي وإنجليزي:</b> واجهة كاملة باللغتين مع اتجاه نص صحيح في كل شاشة.</li>
+    <li><b>ليلي ونهاري:</b> مظهر فاتح وداكن، واختيارك بيتحفظ بين مرات الاستخدام.</li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2>صور من التطبيق</h2>
+  <div class="gal">
+    <figure><div class="phone"><img src="../../images/muslim-app/275237644-999b5948-7976-4e3d-a23b-e4054bce0db1.png" alt="شاشة البداية" loading="lazy" decoding="async"/></div><figcaption><b>شاشة البداية</b>Splash</figcaption></figure>
+    <figure><div class="phone"><img src="../../images/muslim-app/275237714-869fb410-7843-40e6-91e8-f99c19d4f5bc.png" alt="قائمة السور" loading="lazy" decoding="async"/></div><figcaption><b>قائمة السور</b>Quran List</figcaption></figure>
+    <figure><div class="phone"><img src="../../images/muslim-app/275237809-0d81fb42-5199-40b9-934d-a8d4ce42fa9b.png" alt="قراءة السورة" loading="lazy" decoding="async"/></div><figcaption><b>قراءة السورة</b>Sura Details</figcaption></figure>
+    <figure><div class="phone"><img src="../../images/muslim-app/275237917-e12eddc6-505d-4cbc-8d34-e3a456a3184d.png" alt="الأحاديث" loading="lazy" decoding="async"/></div><figcaption><b>الأحاديث</b>Hadith List</figcaption></figure>
+    <figure><div class="phone"><img src="../../images/muslim-app/275237675-d6828593-5b06-4669-81d8-678087c81ca2.png" alt="شاشة البداية بالوضع الليلي" loading="lazy" decoding="async"/></div><figcaption><b>الوضع الليلي</b>Splash Dark</figcaption></figure>
+    <figure><div class="phone"><img src="../../images/muslim-app/275237750-745b340d-6b27-42b8-9940-df363609ce63.png" alt="قائمة السور بالوضع الليلي" loading="lazy" decoding="async"/></div><figcaption><b>السور ليلًا</b>Quran List Dark</figcaption></figure>
+    <figure><div class="phone"><img src="../../images/muslim-app/275237825-810ac246-8976-4532-815c-1454f16f2961.png" alt="قراءة السورة بالوضع الليلي" loading="lazy" decoding="async"/></div><figcaption><b>القراءة ليلًا</b>Sura Details Dark</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>بيانات التطبيق</h2>
+  <div class="card">
+    <dl class="data">
+      <div><dt>الإصدار</dt><dd>1.2.3</dd></div>
+      <div><dt>المنصات</dt><dd>Android و iOS</dd></div>
+      <div><dt>اللغات</dt><dd>العربية والإنجليزية</dd></div>
+      <div><dt>العمل بدون إنترنت</dt><dd>القرآن والأحاديث والأذكار</dd></div>
+      <div><dt>الحساب</dt><dd>مش مطلوب</dd></div>
+      <div><dt>التقييمات</dt><dd>لا توجد تقييمات بعد</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="wrap clear">
+  <h2>بكل وضوح</h2>
+  <div class="card">
+    <p>التطبيق لسه مش متاح للتحميل من متجر رسمي، فزر التحميل مكتوب عليه «قريبًا» لحد ما يبقى فيه رابط رسمي.</p>
+    <p>القرآن والأحاديث والأذكار والسبحة وحاسبة الزكاة بيشتغلوا من غير إنترنت، لأن المحتوى موجود جوه التطبيق.</p>
+    <p>راديو القرآن هو الجزء الوحيد اللي محتاج إنترنت، لأنه بث مباشر لمحطات إذاعية.</p>
+    <p>مفيش حساب ولا تسجيل دخول، ومفيش إعلانات ولا مشتريات داخل التطبيق في الإصدار الحالي.</p>
+    <p>التطبيق بيتحقق بس من رقم أحدث إصدار عشان ينبّهك لو فيه تحديث، ومش بيجمع بياناتك الشخصية.</p>
+  </div>
+</section>
+
+<section class="wrap final">
+  <h2>جرّبه أول ما ينزل</h2>
+  <p class="tag" style="color:var(--muted);margin-bottom:1.4rem">Muslim App — قرآن وأحاديث وأذكار في مكان واحد، من غير إنترنت.</p>
+  <a class="btn soon" href="#download">قريبًا / Coming soon</a>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p style="margin-bottom:1rem">الدعم والتواصل</p>
+    <a class="btn ghost" href="https://husseinmohamed99.github.io/#contact">تواصل مع المطوّر</a>
+    <a class="btn ghost" href="https://github.com/HusseinMohamed99/Muslim" target="_blank" rel="noopener">المشروع على GitHub</a>
+    <p style="margin-top:1.4rem;font-size:.92rem">Muslim App من تطوير Hussein Mohamed</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -149,4 +149,5 @@ tech_tags:
   - tag: Shorebird code push
 links:
   github: https://github.com/HusseinMohamed99/Muslim
+  live_url: https://husseinmohamed99.github.io/apps/muslim/
 ---
