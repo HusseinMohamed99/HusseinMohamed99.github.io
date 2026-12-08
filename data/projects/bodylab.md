@@ -12,30 +12,16 @@ short_description: "A private body-metrics app that turns height, age, weight,
 icon: images/bodylab/bodylab-icon.png
 order: 13
 accent_color: "#171724"
-mockups:
-  - caption: Onboarding
-    image: images/bodylab/05-onboarding.png
-  - caption: Check
-    image: images/bodylab/01-check.png
-  - caption: Result
-    image: images/bodylab/bodylab-result.png
-  - caption: Result numbers
-    image: images/bodylab/03-result-numbers.png
-  - caption: History
-    image: images/bodylab/04-history.png
 overview: >
   BodyLab turns five inputs — height, age, weight, waist and activity level —
   into a full picture of your body: BMI on an animated gauge, BMR and daily
-  calorie needs, ideal weight range, body-fat estimate, a health score,
-  macros and water targets, and progress toward a target weight. Every check
-  can be saved, so history and a trend chart show where you are heading, not
-  just where you are today.
+  calorie needs, ideal weight range, body-fat estimate, a health score, macros
+  and water targets, and progress toward a target weight. Every check can be
+  saved, so history and a trend chart show where you are heading, not just where
+  you are today.
 
 
-  It is private by design: no account, no ads, no server — measurements never
-  leave the phone. Version 2.2.0 rebuilt the experience with the Neon Lab
-  design, a dark lab look with neon accents that keeps dense health numbers
-  readable at a glance.
+  It is private by design: no account, no ads, no server — measurements never leave the phone. Version 2.2.0 rebuilt the experience with the Neon Lab design, a dark lab look with neon accents that keeps dense health numbers readable at a glance.
 stats:
   - number: 2.2.0
     label: Current version with the Neon Lab redesign
@@ -43,7 +29,7 @@ stats:
     label: Accounts, ads or servers — data stays on the device
   - number: "26"
     label: Passing tests guarding the health calculations
-  - number: "10+"
+  - number: 10+
     label: Metrics from a single check, BMI to water target
 capabilities:
   - icon: ⚖️
@@ -72,31 +58,43 @@ capabilities:
       it, in kilograms and percent.
   - icon: 📊
     title: History & trend chart
-    description: Saved checks build a history list and a trend chart, stored only
-      on the phone.
+    description: Saved checks build a history list and a trend chart, stored only on
+      the phone.
   - icon: 📤
     title: Shareable result card
     description: Share a clean result card with the numbers you choose — nothing is
       uploaded anywhere by the app itself.
 architecture_text: >
   Built with Flutter and BLoC/Cubit, with the health calculations kept as pure,
-  unit-tested Dart so every formula is verified independently of the UI.
-  History lives in local storage only; Firebase Remote Config drives the
-  version gate and Sentry watches for crashes. Releases are signed and shipped
-  through Fastlane and GitHub Actions.
+  unit-tested Dart so every formula is verified independently of the UI. History
+  lives in local storage only; Firebase Remote Config drives the version gate
+  and Sentry watches for crashes. Releases are signed and shipped through
+  Fastlane and GitHub Actions.
 architecture_flow:
   - step: Inputs
   - step: Validation
   - step: Health engine
   - step: Result
   - step: History
+banner: images/bodylab/bodylab-cover.png
+mockups:
+  - caption: Onboarding
+    image: images/bodylab/05-onboarding.png
+  - caption: Check
+    image: images/bodylab/01-check.png
+  - caption: Result
+    image: images/bodylab/bodylab-result.png
+  - caption: Result numbers
+    image: images/bodylab/03-result-numbers.png
+  - caption: History
+    image: images/bodylab/04-history.png
 challenges:
   - label: Health Math
     title: Numbers people act on have to be right
     body: BMI, BMR, TDEE and body-fat formulas each have variants and edge cases —
       extreme inputs, unit rounding, activity multipliers. The calculations were
-      isolated as pure functions with tests around the boundaries, so a UI change
-      can never silently change a medical-adjacent number.
+      isolated as pure functions with tests around the boundaries, so a UI
+      change can never silently change a medical-adjacent number.
   - label: Redesign
     title: Neon Lab without losing clarity
     body: The 2.2.0 redesign went dark and neon, which fights readability for dense
@@ -106,8 +104,8 @@ challenges:
   - label: Release
     title: A signed, gated release pipeline
     body: Shipping a signed Android App Bundle with secrets kept out of the repo, a
-      Remote Config version gate for forced updates, and crash reporting from day
-      one — the full production setup for a personal app.
+      Remote Config version gate for forced updates, and crash reporting from
+      day one — the full production setup for a personal app.
 tech_tags:
   - tag: Flutter
   - tag: flutter_bloc / Cubit
