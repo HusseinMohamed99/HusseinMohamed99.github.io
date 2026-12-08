@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T19:54:52.192Z",
+  "generated": "2026-12-08T20:02:24.063Z",
   "count": 13,
   "projects": [
     {
@@ -497,7 +497,8 @@
         }
       ],
       "links": {
-        "github": "https://github.com/HusseinMohamed99/Muslim"
+        "github": "https://github.com/HusseinMohamed99/Muslim",
+        "live_url": "https://husseinmohamed99.github.io/apps/muslim/"
       },
       "lastmod": "2026-12-08"
     },
