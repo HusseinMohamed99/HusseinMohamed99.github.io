@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:17:03.988Z",
+  "generated": "2026-12-08T17:20:12.379Z",
   "count": 12,
   "projects": [
     {
@@ -376,10 +376,10 @@
     {
       "slug": "quran-kareem",
       "name": "Quran Kareem",
-      "category": "Islamic Education · Personal Project",
+      "category": "Quran Reading & Listening · Arabic-First",
       "badge": "Personal Project",
-      "period": "Oct 2023 – Aug 2025",
-      "short_description": "Arabic-first Quran app with full mushaf reading, verse and surah recitation, live radio, audio tafsir, reciters directory, and riwayat browser.",
+      "period": "Oct 2023 – Present",
+      "short_description": "Arabic-first Quran app, fully redesigned in version 2.1.0: mushaf reading with bookmarks and continue-reading, background recitation with lock-screen controls, reciters with saved favourites, Quran radio, audio tafsir, riwayat and videos, plus font-size and theme settings. No account and no ads.",
       "icon": "images/quran-kareem/logo.svg",
       "order": 8,
       "tech_tags": [
@@ -429,7 +429,7 @@
       "links": {
         "github": "https://github.com/HusseinMohamed99/Quran_Kareem"
       },
-      "lastmod": "2026-11-01"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "muslim-app",
