@@ -479,7 +479,7 @@ ${JSON.stringify(jsonLd, null, 2)}
     </div>
   </div>` : ""}
 
-  ${(hasMockups || hasVideo) ? `
+  ${(hasMockups || hasVideo || banner) ? `
   <div class="cs-walk">
     <div class="cs-walk-in">
       <div class="cs-walk-head">
