@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:09:06.096Z",
+  "generated": "2026-12-08T20:10:21.559Z",
   "count": 13,
   "projects": [
     {
@@ -198,9 +198,10 @@
         }
       ],
       "links": {
-        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly"
+        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly",
+        "live_url": "https://husseinmohamed99.github.io/apps/qisma/"
       },
-      "lastmod": "2026-10-30"
+      "lastmod": "2026-12-08"
     },
     {
       "slug": "studyflow",
