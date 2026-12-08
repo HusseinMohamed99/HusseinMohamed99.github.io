@@ -3,10 +3,10 @@ name: Tripso
 category: Travel Planning · Full Redesign
 badge: Personal Project
 period: Nov 2024 – Present
-short_description: "Travel companion rebuilt with the Atlas Journal design:
-  explore 20 countries, 59 cities and 236 real places with real ratings, plan
-  trips day by day, and keep a wishlist — built on Flutter and Firebase with
-  real data throughout, no invented ratings or plans."
+short_description: "Travel companion rebuilt from the ground up: explore 20
+  countries, 59 cities and 236 real places with real ratings, plan trips day by
+  day, and keep a wishlist — built on Flutter and Firebase with real data
+  throughout, no invented ratings or plans."
 icon: images/tripso/tripso_icon.png
 order: 10
 overview: "TRIPSO is a travel companion rebuilt from the ground up: explore 20
