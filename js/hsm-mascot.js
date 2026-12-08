@@ -227,7 +227,7 @@
     }
 
     avoidRects = [];
-    document.querySelectorAll('#proj-grid .proj-card, #proj-grid .proj-x-card').forEach(function (card) {
+    document.querySelectorAll('#proj-grid .proj-card, #proj-grid .proj-x-card, .cs-mockup-grid, .cs-phone-wrap, .cs-icon').forEach(function (card) {
       var r = card.getBoundingClientRect();
       if (r.width && r.height) {
         avoidRects.push({ left: r.left, right: r.right, top: r.top + sy, bottom: r.bottom + sy });
@@ -496,7 +496,7 @@
     var st = stateName();
     if (st !== root.getAttribute('data-state')) root.setAttribute('data-state', st);
 
-    // --- keep Refqa and other project cards completely unobstructed --------
+    // --- keep project cards and case-study images completely unobstructed --
     var shouldAvoid = false;
     if (vw > 960 && phase === 'free' && avoidRects.length) {
       var ap = POSES[pose || 'idle'] || POSES.idle;
