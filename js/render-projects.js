@@ -48,7 +48,7 @@
     const links = p.links || {};
     const storeLinks = [
       links.live_url ? `<a href="${escapeHtml(links.live_url)}" target="_blank" class="pl pl-case">🌐 Visit Landing ↗</a>` : "",
-      links.github ? `<a href="${escapeHtml(links.github)}" target="_blank" class="pl pl-store">GitHub ↗</a>` : "",
+      links.github && !links.live_url ? `<a href="${escapeHtml(links.github)}" target="_blank" class="pl pl-store">GitHub ↗</a>` : "",
       links.app_store ? `<a href="${escapeHtml(links.app_store)}" target="_blank" class="pl pl-store">App Store ↗</a>` : "",
       links.google_play ? `<a href="${escapeHtml(links.google_play)}" target="_blank" class="pl pl-store">Google Play ↗</a>` : "",
     ].join("");
@@ -97,7 +97,7 @@
 
     const storeLinks = [
       links.live_url ? `<a href="${escapeHtml(links.live_url)}" target="_blank" class="pl pl-case">🌐 Visit Landing ↗</a>` : "",
-      links.github ? `<a href="${escapeHtml(links.github)}" target="_blank" class="pl pl-store">GitHub ↗</a>` : "",
+      links.github && !links.live_url ? `<a href="${escapeHtml(links.github)}" target="_blank" class="pl pl-store">GitHub ↗</a>` : "",
       links.app_store ? `<a href="${escapeHtml(links.app_store)}" target="_blank" class="pl pl-store">App Store ↗</a>` : "",
       links.google_play ? `<a href="${escapeHtml(links.google_play)}" target="_blank" class="pl pl-store">Google Play ↗</a>` : "",
     ].join("");
