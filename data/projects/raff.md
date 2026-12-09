@@ -1,0 +1,92 @@
+---
+name: Raff (رفّ)
+category: Free Books · Arabic & English
+badge: Personal Project
+period: Dec 2026 – Present
+short_description: "A free-books app built on the Google Books API: browse
+  categories on wooden shelves, search with filters, read previews inside the
+  app, and keep your own shelf with notes, personal ratings and reading
+  progress. Reading goal, streak, book of the day, offline cache and a daily
+  reminder — in Arabic (RTL) and English. Version 2.3.0 with a signed Android
+  release."
+icon: images/raff/icon.svg
+order: 16
+accent_color: "#100B20"
+overview: >
+  Raff (رفّ) is a free-books app powered by the Google Books API. Featured and
+  newest titles sit on wooden shelves under a night-shelf identity, categories
+  from programming to novels load on demand and cache for the API quota, and
+  search is real — debounced, with advanced filters and recent searches kept.
+
+
+  Your shelf is the heart of it: save books, add notes and a personal rating,
+  track reading progress and pick up where you left off. A yearly reading
+  goal, a day streak, book of the day, recommendations from your own shelf,
+  author books, JSON backup of your shelf, and a daily reading reminder make
+  it a complete reading companion — in Arabic RTL or English, with an embedded
+  Google Books preview reader so you never leave the app to sample a book.
+stats:
+  - number: 2.3.0
+    label: Current version with a signed Android release
+  - number: "57"
+    label: Passing tests across the feature set
+  - number: ar/en
+    label: Full bilingual UI with real RTL switching
+  - number: "0"
+    label: Fake ratings or prices — only what the API returns
+capabilities:
+  - icon: 📚
+    title: Shelves & categories
+    description: Featured and newest free books on wooden shelves, with
+      categories that load on demand and cache against the API quota.
+  - icon: 🔎
+    title: Search with filters
+    description: Debounced Google Books search with advanced filters, recent
+      searches, and load-more pagination.
+  - icon: 📖
+    title: In-app preview reader
+    description: Google Books previews open embedded inside Raff, with honest
+      loading, failure and no-preview states.
+  - icon: ❤️
+    title: My shelf
+    description: Custom shelves with notes, personal ratings, reading progress
+      and continue-reading, backed up as JSON.
+  - icon: 🎯
+    title: Goal, streak & book of the day
+    description: A yearly reading goal with progress, a reading-day streak, a
+      daily book pick, and recommendations from your shelf.
+  - icon: 🌙
+    title: Offline & reminders
+    description: Cached books stay readable offline with a last-updated note,
+      plus a local daily reading reminder.
+architecture_text: >
+  Built with Flutter and Cubit state management, organized as core and
+  features following a scaled production pattern. The Google Books API is the
+  single source of truth — covers load through a cached image pipeline with
+  shimmer placeholders, and nothing is invented where the API returns nothing.
+  Firebase Remote Config gates versions, Sentry watches crashes, and releases
+  ship through Fastlane and GitHub Actions with CI green before every merge.
+challenges:
+  - label: Honesty
+    title: No invented book data
+    body: Ratings, prices and page counts only appear when the API actually
+      returns them. Where a preview is unavailable, the app says so plainly
+      instead of faking a reader.
+  - label: Quota
+    title: Living within a free API quota
+    body: Categories load lazily and cache locally, search debounces, and
+      covers are cached — so a free-tier key survives real daily use.
+tech_tags:
+  - tag: Flutter
+  - tag: flutter_bloc / Cubit
+  - tag: Google Books API
+  - tag: Firebase Remote Config
+  - tag: Sentry
+  - tag: webview_flutter
+  - tag: share_plus
+  - tag: Fastlane
+  - tag: GitHub Actions
+links:
+  github: https://github.com/HusseinMohamed99/Raff
+  live_url: https://husseinmohamed99.github.io/Raff/
+---
