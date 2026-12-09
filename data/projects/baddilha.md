@@ -1,0 +1,91 @@
+---
+name: Baddilha (بدّلها)
+category: Barter Marketplace · Arabic & English
+badge: Personal Project
+period: Dec 2026 – Present
+short_description: "A barter app for swapping what you have for what you need:
+  post an ad with photos, browse categories, and send a swap request offering
+  one of your own items. Real swap requests with accept, decline and cancel,
+  favorites, notifications with an unread counter, and full Arabic (RTL) and
+  English support. Version 2.1.0 with a signed Android release."
+icon: images/baddilha/icon.svg
+order: 15
+accent_color: "#2B3A8F"
+overview: >
+  Baddilha (بدّلها) is a barter marketplace: instead of buying and selling, you
+  post what you have, browse what others offer, and propose a swap — your item
+  for theirs. Ads live in eight categories with twenty-seven subcategories,
+  each in Arabic and English, and search and filters narrow the feed down to
+  what you actually want.
+
+
+  Swap requests are real, not decorative: you pick one of your own ads, add a
+  message, and the other side gets a notification and can accept, decline or
+  cancel. Accepting marks both ads as swapped and closes other requests on
+  them. Favorites, an editable profile, and notifications with an unread
+  counter round out the experience, in Arabic RTL or English.
+stats:
+  - number: 2.1.0
+    label: Current version with a signed Android release
+  - number: "8"
+    label: Categories with 27 subcategories, Arabic and English
+  - number: ar/en
+    label: Full bilingual UI with real RTL switching
+  - number: "0"
+    label: Public reads — Firestore rules are owner-only
+capabilities:
+  - icon: 🔁
+    title: Real swap requests
+    description: Offer one of your own ads plus a message; the other side is
+      notified and can accept, decline or cancel, and accepting marks both ads
+      as swapped.
+  - icon: 🗂️
+    title: Categories & search
+    description: Eight categories and twenty-seven subcategories in Arabic and
+      English, with search and filtering across live ads.
+  - icon: ❤️
+    title: Favorites
+    description: Save ads you like and come back to them from your profile.
+  - icon: 🔔
+    title: Notifications
+    description: Swap requests and updates land as real notifications with an
+      unread counter.
+  - icon: 🌐
+    title: Arabic & English
+    description: A fully bilingual interface with proper RTL layout in Arabic
+      and LTR in English.
+  - icon: 🔒
+    title: Owner-only data rules
+    description: Firestore security rules keep ads, profiles, favorites and
+      notifications readable only by their owners — no public reads.
+architecture_text: >
+  Built with Flutter and Cubit state management, organized as core and
+  features. Firebase provides email authentication and Firestore for ads,
+  profiles, favorites, notifications and swap requests, guarded by published
+  owner-only security rules. Ad photos upload through Cloudinary, and releases
+  ship through Fastlane and GitHub Actions with CI green before every merge.
+challenges:
+  - label: Rebuild
+    title: A 2023 app rebuilt from scratch
+    body: The original project dated from 2023 with an old Firebase project
+      whose data was publicly readable. Rather than patch it, the app was
+      rebuilt on a fresh Firebase project with owner-only rules, a new package
+      id, and a new identity — navy, blue and violet with custom flat icons.
+  - label: Swap logic
+    title: Two-sided state that cannot desync
+    body: A swap touches two ads and every open request on them. Accepting a
+      request marks both ads swapped and closes competing requests in one
+      flow, so the marketplace never shows an item as available after it has
+      been traded.
+tech_tags:
+  - tag: Flutter
+  - tag: flutter_bloc / Cubit
+  - tag: Firebase Auth
+  - tag: Cloud Firestore
+  - tag: Cloudinary
+  - tag: Fastlane
+  - tag: GitHub Actions
+links:
+  github: https://github.com/HusseinMohamed99/Baddilha
+  live_url: https://husseinmohamed99.github.io/Baddilha/
+---
