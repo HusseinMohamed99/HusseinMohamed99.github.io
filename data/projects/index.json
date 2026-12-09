@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T21:35:35.867Z",
-  "count": 14,
+  "generated": "2026-12-09T21:37:28.124Z",
+  "count": 15,
   "projects": [
     {
       "slug": "tuwaiq-pay",
@@ -742,6 +742,51 @@
       "links": {
         "github": "https://github.com/HusseinMohamed99/Baddilha",
         "live_url": "https://husseinmohamed99.github.io/Baddilha/"
+      },
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "raff",
+      "name": "Raff (رفّ)",
+      "category": "Free Books · Arabic & English",
+      "badge": "Personal Project",
+      "period": "Dec 2026 – Present",
+      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.3.0 with a signed Android release.",
+      "icon": "images/raff/icon.svg",
+      "order": 16,
+      "accent_color": "#100B20",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "flutter_bloc / Cubit"
+        },
+        {
+          "tag": "Google Books API"
+        },
+        {
+          "tag": "Firebase Remote Config"
+        },
+        {
+          "tag": "Sentry"
+        },
+        {
+          "tag": "webview_flutter"
+        },
+        {
+          "tag": "share_plus"
+        },
+        {
+          "tag": "Fastlane"
+        },
+        {
+          "tag": "GitHub Actions"
+        }
+      ],
+      "links": {
+        "github": "https://github.com/HusseinMohamed99/Raff",
+        "live_url": "https://husseinmohamed99.github.io/Raff/"
       },
       "lastmod": "2026-12-09"
     }
