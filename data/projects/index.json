@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T21:33:22.865Z",
-  "count": 13,
+  "generated": "2026-12-09T21:35:35.867Z",
+  "count": 14,
   "projects": [
     {
       "slug": "tuwaiq-pay",
@@ -705,6 +705,45 @@
         "live_url": "https://husseinmohamed99.github.io/Breaking-News/"
       },
       "lastmod": "2026-12-08"
+    },
+    {
+      "slug": "baddilha",
+      "name": "Baddilha (بدّلها)",
+      "category": "Barter Marketplace · Arabic & English",
+      "badge": "Personal Project",
+      "period": "Dec 2026 – Present",
+      "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests with accept, decline and cancel, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.1.0 with a signed Android release.",
+      "icon": "images/baddilha/icon.svg",
+      "order": 15,
+      "accent_color": "#2B3A8F",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "flutter_bloc / Cubit"
+        },
+        {
+          "tag": "Firebase Auth"
+        },
+        {
+          "tag": "Cloud Firestore"
+        },
+        {
+          "tag": "Cloudinary"
+        },
+        {
+          "tag": "Fastlane"
+        },
+        {
+          "tag": "GitHub Actions"
+        }
+      ],
+      "links": {
+        "github": "https://github.com/HusseinMohamed99/Baddilha",
+        "live_url": "https://husseinmohamed99.github.io/Baddilha/"
+      },
+      "lastmod": "2026-12-09"
     }
   ]
 }
