@@ -65,7 +65,7 @@
     ].join("");
 
     return `
-    <div class="proj-x-card" style="--dot:${color};animation-delay:${i * 0.05}s">
+    <div class="proj-x-card" data-slug="${escapeHtml(p.slug||"")}" style="--dot:${color};animation-delay:${i * 0.05}s">
       <div class="proj-x-visual" style="background:${color};background-image:radial-gradient(circle,rgba(255,255,255,.18) 1px,transparent 1px)">
         <span class="proj-x-idx">${String(i + 1).padStart(2, "0")}</span>
         <div class="proj-x-icon">${iconBox}</div>
