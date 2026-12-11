@@ -7,7 +7,7 @@ short_description: "A barter app for swapping what you have for what you need:
   post an ad with photos, browse categories, and send a swap request offering
   one of your own items. Real swap requests with accept, decline and cancel,
   favorites, notifications with an unread counter, and full Arabic (RTL) and
-  English support. Version 2.1.0 with a signed Android release."
+  English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links."
 icon: images/baddilha/icon.svg
 order: 15
 accent_color: "#2B3A8F"
@@ -25,8 +25,8 @@ overview: >
   them. Favorites, an editable profile, and notifications with an unread
   counter round out the experience, in Arabic RTL or English.
 stats:
-  - number: 2.1.0
-    label: Current version with a signed Android release
+  - number: 2.2.0
+    label: Current version — 65.8 MB signed Android APK
   - number: "8"
     label: Categories with 27 subcategories, Arabic and English
   - number: ar/en

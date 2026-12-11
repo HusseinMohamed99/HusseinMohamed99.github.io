@@ -7,7 +7,7 @@ short_description: "A private body-metrics app that turns height, age, weight,
   waist and activity level into a full picture: BMI with an animated gauge, BMR
   and daily calorie needs, ideal weight range, body-fat estimate, health score,
   macros and water targets — with saved history and a trend chart. No account,
-  no ads, and data never leaves the phone. Version 2.3.0 with water tracking, macros and history stats."
+  no ads, and data never leaves the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI."
 icon: images/bodylab/bodylab-icon.png
 order: 13
 accent_color: "#171724"
@@ -20,10 +20,12 @@ overview: >
   you are today.
 
 
-  It is private by design: no account, no ads, no server — measurements never leave the phone. Version 2.3.0 added a water tracker with a daily goal, a macros donut, a BMI scale bar, goal ETA, kg/lb units, history statistics with CSV export, and body-fat classification — on top of the Neon Lab design, a dark lab look with neon accents that keeps dense health numbers readable at a glance.
+  It is private by design: no account, no ads, no server — measurements never leave the phone. Version 2.5.2 adds daily water and weekly weight reminders (Arabic or English), backup import with full validation, and a first-launch privacy prompt — on top of the water tracker, macros donut, BMI scale bar, goal ETA, kg/lb units, history statistics with CSV export, and body-fat classification, all in the Neon Lab design.
 stats:
-  - number: 2.3.0
-    label: Current version — water tracker, macros, history stats
+  - number: 2.5.2
+    label: Current version — reminders, backup import, Arabic UI
+  - number: 63.2 MB
+    label: Signed Android APK, also published on Huawei AppGallery (2.2.0)
   - number: "0"
     label: Accounts, ads or servers — data stays on the device
   - number: "26"

@@ -1,27 +1,27 @@
 ---
-name: Breaking News (أخبار دلوقتي)
+name: أخبار دلوقتي
 category: Arabic News · Egypt-First
 badge: Personal Project
 period: 2022 – Present
 short_description: "Arabic news app that starts with Egypt, then the Arab world
   and the world: story-circle sections, a live breaking ticker, ranked top
   stories, and every article opening with a two-line summary. Search, save and
-  share — no ads and no account. Version 2.1.0 with the Dlwaqti identity."
+  share — no ads and no account. Version 2.3.0 (61.1 MB) with «اهتماماتي» personal topics feed."
 icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
 order: 14
 accent_color: "#0B6B4F"
 overview: >
-  Breaking News (أخبار دلوقتي) is an Arabic news app that starts where its
+  أخبار دلوقتي is an Arabic news app that starts where its
   readers live: Egypt first, then the Arab world, then the world. Story-circle
   sections, a live breaking ticker and ranked top stories get you oriented in
   seconds, and every article opens with a two-line summary so you know what
   happened before you commit to reading it.
 
 
-  Version 2.1.0 rebuilt the original 2022 app with the Dlwaqti identity — Arabic-first, light and dark, search, saved articles and sharing, with no ads and no account. Where the news source has no direct Egypt feed, Egypt coverage is aggregated by keyword and presented honestly as such.
+  Version 2.3.0 adds «اهتماماتي» — pick your topics or keywords for a personal feed — real notifications with quiet hours, a full settings screen, reading history and stats, and an offline cache, on the Arabic-first light/dark identity. Where the news source has no direct Egypt feed, Egypt coverage is aggregated by keyword and presented honestly as such.
 stats:
-  - number: 2.1.0
-    label: Current version with the Dlwaqti identity
+  - number: 2.3.0
+    label: Current version — 61.1 MB signed Android APK
   - number: "3"
     label: Sections — Egypt, the Arab world and the world
   - number: 2-line
@@ -123,5 +123,6 @@ tech_tags:
   - tag: Fastlane
   - tag: GitHub Actions
 links:
-  live_url: https://husseinmohamed99.github.io/Breaking-News/
+  github: https://github.com/HusseinMohamed99/Akhbar-Dlwaqti
+  live_url: https://husseinmohamed99.github.io/Akhbar-Dlwaqti/
 ---

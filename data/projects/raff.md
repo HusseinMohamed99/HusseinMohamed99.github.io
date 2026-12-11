@@ -7,8 +7,7 @@ short_description: "A free-books app built on the Google Books API: browse
   categories on wooden shelves, search with filters, read previews inside the
   app, and keep your own shelf with notes, personal ratings and reading
   progress. Reading goal, streak, book of the day, offline cache and a daily
-  reminder — in Arabic (RTL) and English. Version 2.3.0 with a signed Android
-  release."
+  reminder — in Arabic (RTL) and English. Version 2.5.2 with optional account and cloud sync, offline downloads of legally free books, and ISBN scanning."
 icon: images/raff/icon.svg
 order: 16
 accent_color: "#100B20"
@@ -24,10 +23,10 @@ overview: >
   goal, a day streak, book of the day, recommendations from your own shelf,
   author books, JSON backup of your shelf, and a daily reading reminder make
   it a complete reading companion — in Arabic RTL or English, with an embedded
-  Google Books preview reader so you never leave the app to sample a book.
+  Google Books preview reader so you never leave the app to sample a book. Version 2.5.2 cleans up search into one filter row with a bottom-sheet for all filters; optional account syncs your shelf across devices (the app works fully without one), legally free books download for offline reading, and ISBN scanning works by camera or manual entry.
 stats:
-  - number: 2.3.0
-    label: Current version with a signed Android release
+  - number: 2.5.2
+    label: Current version — cloud sync, offline downloads, ISBN scan
   - number: "57"
     label: Passing tests across the feature set
   - number: ar/en
