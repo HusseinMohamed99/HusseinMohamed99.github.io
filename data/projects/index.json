@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T11:40:06.376Z",
-  "count": 15,
+  "generated": "2026-12-11T19:38:21.256Z",
+  "count": 16,
   "projects": [
     {
       "slug": "tuwaiq-pay",
@@ -620,7 +620,7 @@
       "category": "Health & Body Metrics · Offline-First",
       "badge": "Personal Project",
       "period": "Dec 2026 – Present",
-      "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and data never leaves the phone. Version 2.3.0 with water tracking, macros and history stats.",
+      "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and data never leaves the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI.",
       "icon": "images/bodylab/bodylab-icon.png",
       "order": 13,
       "accent_color": "#171724",
@@ -656,15 +656,15 @@
       "links": {
         "live_url": "https://husseinmohamed99.github.io/BodyLab/"
       },
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "breaking-news-أخبار-دلوقتي",
-      "name": "Breaking News (أخبار دلوقتي)",
+      "name": "أخبار دلوقتي",
       "category": "Arabic News · Egypt-First",
       "badge": "Personal Project",
       "period": "2022 – Present",
-      "short_description": "Arabic news app that starts with Egypt, then the Arab world and the world: story-circle sections, a live breaking ticker, ranked top stories, and every article opening with a two-line summary. Search, save and share — no ads and no account. Version 2.1.0 with the Dlwaqti identity.",
+      "short_description": "Arabic news app that starts with Egypt, then the Arab world and the world: story-circle sections, a live breaking ticker, ranked top stories, and every article opening with a two-line summary. Search, save and share — no ads and no account. Version 2.3.0 (61.1 MB) with «اهتماماتي» personal topics feed.",
       "icon": "images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png",
       "order": 14,
       "accent_color": "#0B6B4F",
@@ -704,9 +704,10 @@
         }
       ],
       "links": {
-        "live_url": "https://husseinmohamed99.github.io/Breaking-News/"
+        "github": "https://github.com/HusseinMohamed99/Akhbar-Dlwaqti",
+        "live_url": "https://husseinmohamed99.github.io/Akhbar-Dlwaqti/"
       },
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "baddilha",
@@ -714,7 +715,7 @@
       "category": "Barter Marketplace · Arabic & English",
       "badge": "Personal Project",
       "period": "Dec 2026 – Present",
-      "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests with accept, decline and cancel, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.1.0 with a signed Android release.",
+      "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests with accept, decline and cancel, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links.",
       "icon": "images/baddilha/icon.svg",
       "order": 15,
       "accent_color": "#2B3A8F",
@@ -745,7 +746,7 @@
         "github": "https://github.com/HusseinMohamed99/Baddilha",
         "live_url": "https://husseinmohamed99.github.io/Baddilha/"
       },
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "raff",
@@ -753,7 +754,7 @@
       "category": "Free Books · Arabic & English",
       "badge": "Personal Project",
       "period": "Dec 2026 – Present",
-      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.3.0 with a signed Android release.",
+      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.5.2 with optional account and cloud sync, offline downloads of legally free books, and ISBN scanning.",
       "icon": "images/raff/icon.svg",
       "order": 16,
       "accent_color": "#100B20",
@@ -790,7 +791,43 @@
         "github": "https://github.com/HusseinMohamed99/Raff",
         "live_url": "https://husseinmohamed99.github.io/Raff/"
       },
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-11"
+    },
+    {
+      "slug": "fakahani",
+      "name": "Fakahani (فاكهاني)",
+      "category": "Fruit E-Commerce · Cash on Delivery",
+      "badge": "Personal Project",
+      "period": "Dec 2026 – Present",
+      "short_description": "A fruit shop in your pocket: a real catalog of fresh fruit ready to order, weekly basket and seasonal offers, Arabic and English with real switching, light and dark themes — and cash on delivery, no card needed. Version 2.0.1 with a signed Android release.",
+      "icon": "images/fakahani/icon.svg",
+      "order": 17,
+      "accent_color": "#A21CAF",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "Firebase Auth"
+        },
+        {
+          "tag": "Firestore"
+        },
+        {
+          "tag": "Firebase Remote Config"
+        },
+        {
+          "tag": "Sentry"
+        },
+        {
+          "tag": "GitHub Actions"
+        }
+      ],
+      "links": {
+        "github": "https://github.com/HusseinMohamed99/Fakahani",
+        "live_url": "https://husseinmohamed99.github.io/Fakahani/"
+      },
+      "lastmod": "2026-12-11"
     }
   ]
 }
