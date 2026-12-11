@@ -107,5 +107,6 @@ tech_tags:
   - tag: Drift / SQLite
   - tag: Tesseract OCR
   - tag: gen-l10n
-links: {}
+links:
+  live_url: "https://husseinmohamed99.github.io/apps/vaulta/"
 ---

@@ -1,794 +1,792 @@
-{
-  "generated": "2026-12-09T21:45:26.732Z",
-  "count": 15,
-  "projects": [
-    {
-      "slug": "tuwaiq-pay",
-      "name": "Tuwaiq Pay",
-      "category": "Fintech · iOS & Android · Saudi Market",
-      "badge": "Featured Project",
-      "period": "Sep 2025 – Sep 2026",
-      "short_description": "Production fintech app used by real merchants across Saudi Arabia for invoicing, payment processing, and transaction management. Features biometric login, NearPay SDK tap-to-pay, HyperPay card payments, sub-account management, Firebase Remote Config feature flags, and full Arabic/English localization.",
-      "icon": "images/tuwaiq-pay/tuwaiq_icon.png",
-      "order": 1,
-      "accent_color": "#1D5CFF",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "Clean Architecture"
-        },
-        {
-          "tag": "NearPay SDK"
-        },
-        {
-          "tag": "HyperPay"
-        },
-        {
-          "tag": "Geidea"
-        },
-        {
-          "tag": "Freezed"
-        },
-        {
-          "tag": "GoRouter"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "Dio"
-        },
-        {
-          "tag": "GitHub Actions"
-        },
-        {
-          "tag": "Fastlane"
-        }
-      ],
-      "links": {
-        "app_store": "https://apps.apple.com/sa/app/tuwaiq-pay/id6745802564",
-        "google_play": "https://play.google.com/store/apps/details?id=com.tuwaiq.tuwaiq_pay"
+[
+  {
+    "slug": "tuwaiq-pay",
+    "name": "Tuwaiq Pay",
+    "category": "Fintech · iOS & Android · Saudi Market",
+    "badge": "Featured Project",
+    "period": "Sep 2025 – Sep 2026",
+    "short_description": "Production fintech app used by real merchants across Saudi Arabia for invoicing, payment processing, and transaction management. Features biometric login, NearPay SDK tap-to-pay, HyperPay card payments, sub-account management, Firebase Remote Config feature flags, and full Arabic/English localization.",
+    "icon": "images/tuwaiq-pay/tuwaiq_icon.png",
+    "order": 1,
+    "accent_color": "#1D5CFF",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "refqa",
-      "name": "Refqa (رِفقة)",
-      "category": "Islamic Lifestyle · Offline-First · Arabic/English",
-      "badge": "Personal Project",
-      "period": "Jul 2026 – Present",
-      "short_description": "Islamic companion with dual-mode Quran reading (604-page Madani Mushaf), live Qur'an radio, on-device recitation checking, and a native Kotlin adhan that fires without launching the app — plus Seerah, the 99 Names, Hadith and khatm tracking. Bilingual, offline-first, privacy-first.",
-      "icon": "images/refqa-رِفقة/play_store_icon_512.png",
-      "order": 2,
-      "accent_color": "#2d6e96",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "Clean Architecture"
-        },
-        {
-          "tag": "Freezed"
-        },
-        {
-          "tag": "sqflite"
-        },
-        {
-          "tag": "Kotlin (native)"
-        },
-        {
-          "tag": "go_router"
-        },
-        {
-          "tag": "just_audio"
-        },
-        {
-          "tag": "audio_service"
-        },
-        {
-          "tag": "speech_to_text"
-        },
-        {
-          "tag": "easy_localization"
-        },
-        {
-          "tag": "hijri"
-        },
-        {
-          "tag": "Sentry"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/apps/refqa/",
-        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.refqa&hl=ar"
+      {
+        "tag": "Riverpod"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "x_5_fitness",
-      "name": "5X Fitness",
-      "category": "Fitness & Habit Tracking · Flutter · Firebase",
-      "badge": "Personal Project",
-      "period": "Aug 2026 – Sep 2026",
-      "short_description": "A bilingual (Arabic/English) fitness companion built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
-      "icon": "images/5x-fitness/logo.png",
-      "order": 3,
-      "accent_color": "#00d4ff",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "GoRouter"
-        },
-        {
-          "tag": "Firebase Auth"
-        },
-        {
-          "tag": "Firestore"
-        },
-        {
-          "tag": "Firebase Storage"
-        },
-        {
-          "tag": "Cloud Messaging"
-        },
-        {
-          "tag": "Firebase Analytics"
-        },
-        {
-          "tag": "Crashlytics"
-        },
-        {
-          "tag": "App Check"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/apps/5x-fitness/",
-        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness"
+      {
+        "tag": "Clean Architecture"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "expense_splitter",
-      "name": "Qisma (قِسمة)",
-      "category": "Shared Expenses · Offline-First · Bilingual Arabic/English",
-      "badge": "Personal Project",
-      "period": "Aug 2026",
-      "short_description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group.",
-      "icon": "images/splitly-قسمة/logo.svg",
-      "order": 4,
-      "accent_color": "#10b981",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "GoRouter"
-        },
-        {
-          "tag": "Drift / SQLite"
-        },
-        {
-          "tag": "Firebase Auth"
-        },
-        {
-          "tag": "Cloud Firestore"
-        },
-        {
-          "tag": "Cloud Functions"
-        },
-        {
-          "tag": "gen-l10n"
-        }
-      ],
-      "links": {
-        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly",
-        "live_url": "https://husseinmohamed99.github.io/apps/qisma/"
+      {
+        "tag": "NearPay SDK"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "studyflow",
-      "name": "StudyFlow (مذاكرتي)",
-      "category": "Education & Productivity · Offline-First · Bilingual Arabic/English",
-      "badge": "Personal Project",
-      "period": "Sep 2026 – Oct 2026",
-      "short_description": "An offline study planner and focus timer for students — subjects with weekly targets, focus sessions, tasks and exam countdowns, flashcards with spaced review, and weekly statistics. No account, no ads, and no internet permission at all.",
-      "icon": "images/study-flow/logo.png",
-      "order": 5,
-      "accent_color": "#155E75",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "GoRouter"
-        },
-        {
-          "tag": "Drift / SQLite"
-        },
-        {
-          "tag": "Freezed"
-        },
-        {
-          "tag": "gen-l10n"
-        }
-      ],
-      "links": {
-        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.studyflow",
-        "live_url": "https://husseinmohamed99.github.io/apps/studyflow/"
+      {
+        "tag": "HyperPay"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "sportymate",
-      "name": "SportyMate",
-      "category": "Sports Booking Marketplace · Android & iOS · Arabic/English · Octopus Software Solutions",
-      "badge": "Company Project",
-      "period": "Jun 2025 – Aug 2025",
-      "short_description": "Two-sided sports booking marketplace built at Octopus Software Solutions, connecting players with trainers and clubs. Players book sessions and pay through Paymob; trainers publish their own schedule, approve requests, verify attendance by QR scan, and track earnings — one Flutter binary serving both roles, bilingual Arabic/English, built on Cubit + HydratedBloc over a Retrofit/Dio layer and shipped by an automated Fastlane pipeline.",
-      "icon": "images/sportymate/sporty_icon.png",
-      "order": 6,
-      "accent_color": "#202E94",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "flutter_bloc / Cubit"
-        },
-        {
-          "tag": "HydratedBloc"
-        },
-        {
-          "tag": "Freezed"
-        },
-        {
-          "tag": "get_it"
-        },
-        {
-          "tag": "Dio + Retrofit"
-        },
-        {
-          "tag": "json_serializable"
-        },
-        {
-          "tag": "flutter_secure_storage"
-        },
-        {
-          "tag": "shared_preferences"
-        },
-        {
-          "tag": "Paymob / InstaPay"
-        },
-        {
-          "tag": "mobile_scanner (QR)"
-        },
-        {
-          "tag": "geolocator / geocoding"
-        },
-        {
-          "tag": "intl (Arabic / English)"
-        },
-        {
-          "tag": "flutter_screenutil"
-        },
-        {
-          "tag": "Firebase Analytics & Performance"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "Syncfusion (PDF & calendar)"
-        },
-        {
-          "tag": "video_player / Chewie"
-        },
-        {
-          "tag": "flutter_phoenix"
-        },
-        {
-          "tag": "Fastlane + GitHub Actions"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/apps/sportymate/"
+      {
+        "tag": "Geidea"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "systempro",
-      "name": "SystemPro",
-      "category": "Real Estate Marketplace · Valuerythm",
-      "badge": "Company Project",
-      "period": "Nov 2023 – May 2025",
-      "short_description": "Bilingual (Arabic/English) real estate marketplace built at Valuerythm for the Saudi market — listings for sale, rent and booking, advanced filters, bilingual location search, and direct agent contact via call or WhatsApp.",
-      "icon": "images/systempro/systempro_icon.png",
-      "order": 7,
-      "accent_color": "#4339F2",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Bloc / Cubit"
-        },
-        {
-          "tag": "HydratedBloc"
-        },
-        {
-          "tag": "Dio"
-        },
-        {
-          "tag": "Retrofit"
-        },
-        {
-          "tag": "Freezed"
-        },
-        {
-          "tag": "GetIt"
-        },
-        {
-          "tag": "flutter_secure_storage"
-        },
-        {
-          "tag": "Firebase Core"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "Branch SDK"
-        },
-        {
-          "tag": "flutter_localizations"
-        },
-        {
-          "tag": "flutter_screenutil"
-        },
-        {
-          "tag": "cached_network_image"
-        },
-        {
-          "tag": "permission_handler"
-        },
-        {
-          "tag": "url_launcher"
-        },
-        {
-          "tag": "Fastlane + GitHub Actions"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/apps/systempro/"
+      {
+        "tag": "Freezed"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "quran-kareem",
-      "name": "Quran Kareem",
-      "category": "Quran Reading & Listening · Arabic-First",
-      "badge": "Personal Project",
-      "period": "Oct 2023 – Present",
-      "short_description": "Arabic-first Quran app, fully redesigned in version 2.1.0: mushaf reading with bookmarks and continue-reading, background recitation with lock-screen controls, reciters with saved favourites, Quran radio, audio tafsir, riwayat and videos, plus font-size and theme settings. No account and no ads.",
-      "icon": "images/quran-kareem/quran-icon.png",
-      "order": 8,
-      "accent_color": "#1E7A5A",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "flutter_bloc / Cubit"
-        },
-        {
-          "tag": "Dio"
-        },
-        {
-          "tag": "audioplayers"
-        },
-        {
-          "tag": "audio_service"
-        },
-        {
-          "tag": "shared_preferences"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "video_player"
-        },
-        {
-          "tag": "connectivity_plus"
-        },
-        {
-          "tag": "Firebase Core"
-        },
-        {
-          "tag": "Firebase Crashlytics"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "flutter_screenutil"
-        },
-        {
-          "tag": "share_plus"
-        },
-        {
-          "tag": "url_launcher"
-        },
-        {
-          "tag": "mp3quran API"
-        },
-        {
-          "tag": "alquran.cloud API"
-        }
-      ],
-      "links": {
-        "github": "https://github.com/HusseinMohamed99/Quran_Kareem",
-        "live_url": "https://husseinmohamed99.github.io/Quran_Kareem/"
+      {
+        "tag": "GoRouter"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "muslim-app",
-      "name": "Muslim App",
-      "category": "Islamic Lifestyle · Offline-First",
-      "badge": "Personal Project",
-      "period": "Sep 2024 – Aug 2025",
-      "short_description": "All-in-one Islamic app with Quran, Hadith, Azkar, Zakat calculator, and prayer tools. Built with bilingual AR/EN support, light & dark themes, and the full Quran and Hadith bundled for offline use.",
-      "icon": "images/muslim-app/muslim_icon.png",
-      "order": 9,
-      "accent_color": "#B7935F",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Provider"
-        },
-        {
-          "tag": "ChangeNotifier"
-        },
-        {
-          "tag": "SharedPreferences"
-        },
-        {
-          "tag": "Dio"
-        },
-        {
-          "tag": "audioplayers"
-        },
-        {
-          "tag": "Firebase Core"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "flutter_screenutil"
-        },
-        {
-          "tag": "flutter_localizations / intl"
-        },
-        {
-          "tag": "url_launcher"
-        },
-        {
-          "tag": "package_info_plus"
-        },
-        {
-          "tag": "Shorebird code push"
-        }
-      ],
-      "links": {
-        "github": "https://github.com/HusseinMohamed99/Muslim",
-        "live_url": "https://husseinmohamed99.github.io/apps/muslim/"
+      {
+        "tag": "Firebase Remote Config"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "tripso",
-      "name": "TRIPSO",
-      "category": "Travel Planning · Full Redesign",
-      "badge": "Personal Project",
-      "period": "Nov 2024 – Present",
-      "short_description": "Travel companion rebuilt from the ground up: explore 72 cities and 549 real places with real ratings, plan trips day by day or follow one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase with real data throughout, no invented ratings.",
-      "icon": "images/tripso/tripso-icon.png",
-      "order": 10,
-      "accent_color": "#2F5D8A",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "flutter_bloc / Cubit"
-        },
-        {
-          "tag": "Provider (ChangeNotifier)"
-        },
-        {
-          "tag": "Firebase Auth"
-        },
-        {
-          "tag": "Cloud Firestore"
-        },
-        {
-          "tag": "Firebase Storage"
-        },
-        {
-          "tag": "shared_preferences"
-        },
-        {
-          "tag": "REST (WeatherAPI)"
-        },
-        {
-          "tag": "flutter_screenutil"
-        },
-        {
-          "tag": "cached_network_image"
-        },
-        {
-          "tag": "flutter_tts"
-        },
-        {
-          "tag": "image_picker / image_cropper"
-        },
-        {
-          "tag": "connectivity_plus"
-        },
-        {
-          "tag": "url_launcher"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "shimmer"
-        }
-      ],
-      "links": {
-        "github": "https://github.com/HusseinMohamed99/Tripso",
-        "live_url": "https://husseinmohamed99.github.io/TRIPSO/"
+      {
+        "tag": "Dio"
       },
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "vaulta",
-      "name": "Vaulta (فولتا)",
-      "category": "Personal Finance · Offline-First · Bilingual Arabic/English",
-      "badge": "Personal Project",
-      "period": "Sep 2026 – Present",
-      "short_description": "A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
-      "icon": "images/vaulta/logo.png",
-      "order": 12,
-      "accent_color": "#334F88",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "GoRouter"
-        },
-        {
-          "tag": "Drift / SQLite"
-        },
-        {
-          "tag": "Tesseract OCR"
-        },
-        {
-          "tag": "gen-l10n"
-        }
-      ],
-      "links": {},
-      "lastmod": "2026-12-08"
-    },
-    {
-      "slug": "bodylab",
-      "name": "BodyLab",
-      "category": "Health & Body Metrics · Offline-First",
-      "badge": "Personal Project",
-      "period": "Dec 2026 – Present",
-      "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and data never leaves the phone. Version 2.3.0 with water tracking, macros and history stats.",
-      "icon": "images/bodylab/bodylab-icon.png",
-      "order": 13,
-      "accent_color": "#171724",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "flutter_bloc / Cubit"
-        },
-        {
-          "tag": "shared_preferences"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "share_plus"
-        },
-        {
-          "tag": "flutter_screenutil"
-        },
-        {
-          "tag": "Fastlane"
-        },
-        {
-          "tag": "GitHub Actions"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/BodyLab/"
+      {
+        "tag": "GitHub Actions"
       },
-      "lastmod": "2026-12-09"
+      {
+        "tag": "Fastlane"
+      }
+    ],
+    "links": {
+      "app_store": "https://apps.apple.com/sa/app/tuwaiq-pay/id6745802564",
+      "google_play": "https://play.google.com/store/apps/details?id=com.tuwaiq.tuwaiq_pay"
     },
-    {
-      "slug": "breaking-news-أخبار-دلوقتي",
-      "name": "Breaking News (أخبار دلوقتي)",
-      "category": "Arabic News · Egypt-First",
-      "badge": "Personal Project",
-      "period": "2022 – Present",
-      "short_description": "Arabic news app that starts with Egypt, then the Arab world and the world: story-circle sections, a live breaking ticker, ranked top stories, and every article opening with a two-line summary. Search, save and share — no ads and no account. Version 2.1.0 with the Dlwaqti identity.",
-      "icon": "images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png",
-      "order": 14,
-      "accent_color": "#0B6B4F",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "flutter_bloc / BLoC"
-        },
-        {
-          "tag": "Dio"
-        },
-        {
-          "tag": "NewsAPI"
-        },
-        {
-          "tag": "cached_network_image"
-        },
-        {
-          "tag": "shared_preferences"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "share_plus"
-        },
-        {
-          "tag": "Fastlane"
-        },
-        {
-          "tag": "GitHub Actions"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/Breaking-News/"
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "refqa",
+    "name": "Refqa (رِفقة)",
+    "category": "Islamic Lifestyle · Offline-First · Arabic/English",
+    "badge": "Personal Project",
+    "period": "Jul 2026 – Present",
+    "short_description": "Islamic companion with dual-mode Quran reading (604-page Madani Mushaf), live Qur'an radio, on-device recitation checking, and a native Kotlin adhan that fires without launching the app — plus Seerah, the 99 Names, Hadith and khatm tracking. Bilingual, offline-first, privacy-first.",
+    "icon": "images/refqa-رِفقة/play_store_icon_512.png",
+    "order": 2,
+    "accent_color": "#2d6e96",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
       },
-      "lastmod": "2026-12-08"
+      {
+        "tag": "Riverpod"
+      },
+      {
+        "tag": "Clean Architecture"
+      },
+      {
+        "tag": "Freezed"
+      },
+      {
+        "tag": "sqflite"
+      },
+      {
+        "tag": "Kotlin (native)"
+      },
+      {
+        "tag": "go_router"
+      },
+      {
+        "tag": "just_audio"
+      },
+      {
+        "tag": "audio_service"
+      },
+      {
+        "tag": "speech_to_text"
+      },
+      {
+        "tag": "easy_localization"
+      },
+      {
+        "tag": "hijri"
+      },
+      {
+        "tag": "Sentry"
+      }
+    ],
+    "links": {
+      "live_url": "https://husseinmohamed99.github.io/apps/refqa/",
+      "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.refqa&hl=ar"
     },
-    {
-      "slug": "baddilha",
-      "name": "Baddilha (بدّلها)",
-      "category": "Barter Marketplace · Arabic & English",
-      "badge": "Personal Project",
-      "period": "Dec 2026 – Present",
-      "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests with accept, decline and cancel, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.1.0 with a signed Android release.",
-      "icon": "images/baddilha/icon.svg",
-      "order": 15,
-      "accent_color": "#2B3A8F",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "flutter_bloc / Cubit"
-        },
-        {
-          "tag": "Firebase Auth"
-        },
-        {
-          "tag": "Cloud Firestore"
-        },
-        {
-          "tag": "Cloudinary"
-        },
-        {
-          "tag": "Fastlane"
-        },
-        {
-          "tag": "GitHub Actions"
-        }
-      ],
-      "links": {
-        "github": "https://github.com/HusseinMohamed99/Baddilha",
-        "live_url": "https://husseinmohamed99.github.io/Baddilha/"
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "x_5_fitness",
+    "name": "5X Fitness",
+    "category": "Fitness & Habit Tracking · Flutter · Firebase",
+    "badge": "Personal Project",
+    "period": "Aug 2026 – Sep 2026",
+    "short_description": "A bilingual (Arabic/English) fitness companion built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
+    "icon": "images/5x-fitness/logo.png",
+    "order": 3,
+    "accent_color": "#00d4ff",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
       },
-      "lastmod": "2026-12-09"
+      {
+        "tag": "Riverpod"
+      },
+      {
+        "tag": "GoRouter"
+      },
+      {
+        "tag": "Firebase Auth"
+      },
+      {
+        "tag": "Firestore"
+      },
+      {
+        "tag": "Firebase Storage"
+      },
+      {
+        "tag": "Cloud Messaging"
+      },
+      {
+        "tag": "Firebase Analytics"
+      },
+      {
+        "tag": "Crashlytics"
+      },
+      {
+        "tag": "App Check"
+      }
+    ],
+    "links": {
+      "live_url": "https://husseinmohamed99.github.io/apps/5x-fitness/",
+      "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness"
     },
-    {
-      "slug": "raff",
-      "name": "Raff (رفّ)",
-      "category": "Free Books · Arabic & English",
-      "badge": "Personal Project",
-      "period": "Dec 2026 – Present",
-      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.3.0 with a signed Android release.",
-      "icon": "images/raff/icon.svg",
-      "order": 16,
-      "accent_color": "#100B20",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "flutter_bloc / Cubit"
-        },
-        {
-          "tag": "Google Books API"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "webview_flutter"
-        },
-        {
-          "tag": "share_plus"
-        },
-        {
-          "tag": "Fastlane"
-        },
-        {
-          "tag": "GitHub Actions"
-        }
-      ],
-      "links": {
-        "github": "https://github.com/HusseinMohamed99/Raff",
-        "live_url": "https://husseinmohamed99.github.io/Raff/"
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "expense_splitter",
+    "name": "Qisma (قِسمة)",
+    "category": "Shared Expenses · Offline-First · Bilingual Arabic/English",
+    "badge": "Personal Project",
+    "period": "Aug 2026",
+    "short_description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group.",
+    "icon": "images/splitly-قسمة/logo.svg",
+    "order": 4,
+    "accent_color": "#10b981",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
       },
-      "lastmod": "2026-12-09"
-    }
-  ]
-}
+      {
+        "tag": "Riverpod"
+      },
+      {
+        "tag": "GoRouter"
+      },
+      {
+        "tag": "Drift / SQLite"
+      },
+      {
+        "tag": "Firebase Auth"
+      },
+      {
+        "tag": "Cloud Firestore"
+      },
+      {
+        "tag": "Cloud Functions"
+      },
+      {
+        "tag": "gen-l10n"
+      }
+    ],
+    "links": {
+      "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly",
+      "live_url": "https://husseinmohamed99.github.io/apps/qisma/"
+    },
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "studyflow",
+    "name": "StudyFlow (مذاكرتي)",
+    "category": "Education & Productivity · Offline-First · Bilingual Arabic/English",
+    "badge": "Personal Project",
+    "period": "Sep 2026 – Oct 2026",
+    "short_description": "An offline study planner and focus timer for students — subjects with weekly targets, focus sessions, tasks and exam countdowns, flashcards with spaced review, and weekly statistics. No account, no ads, and no internet permission at all.",
+    "icon": "images/study-flow/logo.png",
+    "order": 5,
+    "accent_color": "#155E75",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "Riverpod"
+      },
+      {
+        "tag": "GoRouter"
+      },
+      {
+        "tag": "Drift / SQLite"
+      },
+      {
+        "tag": "Freezed"
+      },
+      {
+        "tag": "gen-l10n"
+      }
+    ],
+    "links": {
+      "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.studyflow",
+      "live_url": "https://husseinmohamed99.github.io/apps/studyflow/"
+    },
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "sportymate",
+    "name": "SportyMate",
+    "category": "Sports Booking Marketplace · Android & iOS · Arabic/English · Octopus Software Solutions",
+    "badge": "Company Project",
+    "period": "Jun 2025 – Aug 2025",
+    "short_description": "Two-sided sports booking marketplace built at Octopus Software Solutions, connecting players with trainers and clubs. Players book sessions and pay through Paymob; trainers publish their own schedule, approve requests, verify attendance by QR scan, and track earnings — one Flutter binary serving both roles, bilingual Arabic/English, built on Cubit + HydratedBloc over a Retrofit/Dio layer and shipped by an automated Fastlane pipeline.",
+    "icon": "images/sportymate/sporty_icon.png",
+    "order": 6,
+    "accent_color": "#202E94",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "flutter_bloc / Cubit"
+      },
+      {
+        "tag": "HydratedBloc"
+      },
+      {
+        "tag": "Freezed"
+      },
+      {
+        "tag": "get_it"
+      },
+      {
+        "tag": "Dio + Retrofit"
+      },
+      {
+        "tag": "json_serializable"
+      },
+      {
+        "tag": "flutter_secure_storage"
+      },
+      {
+        "tag": "shared_preferences"
+      },
+      {
+        "tag": "Paymob / InstaPay"
+      },
+      {
+        "tag": "mobile_scanner (QR)"
+      },
+      {
+        "tag": "geolocator / geocoding"
+      },
+      {
+        "tag": "intl (Arabic / English)"
+      },
+      {
+        "tag": "flutter_screenutil"
+      },
+      {
+        "tag": "Firebase Analytics & Performance"
+      },
+      {
+        "tag": "Sentry"
+      },
+      {
+        "tag": "Syncfusion (PDF & calendar)"
+      },
+      {
+        "tag": "video_player / Chewie"
+      },
+      {
+        "tag": "flutter_phoenix"
+      },
+      {
+        "tag": "Fastlane + GitHub Actions"
+      }
+    ],
+    "links": {
+      "live_url": "https://husseinmohamed99.github.io/apps/sportymate/"
+    },
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "systempro",
+    "name": "SystemPro",
+    "category": "Real Estate Marketplace · Valuerythm",
+    "badge": "Company Project",
+    "period": "Nov 2023 – May 2025",
+    "short_description": "Bilingual (Arabic/English) real estate marketplace built at Valuerythm for the Saudi market — listings for sale, rent and booking, advanced filters, bilingual location search, and direct agent contact via call or WhatsApp.",
+    "icon": "images/systempro/systempro_icon.png",
+    "order": 7,
+    "accent_color": "#4339F2",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "Bloc / Cubit"
+      },
+      {
+        "tag": "HydratedBloc"
+      },
+      {
+        "tag": "Dio"
+      },
+      {
+        "tag": "Retrofit"
+      },
+      {
+        "tag": "Freezed"
+      },
+      {
+        "tag": "GetIt"
+      },
+      {
+        "tag": "flutter_secure_storage"
+      },
+      {
+        "tag": "Firebase Core"
+      },
+      {
+        "tag": "Sentry"
+      },
+      {
+        "tag": "Branch SDK"
+      },
+      {
+        "tag": "flutter_localizations"
+      },
+      {
+        "tag": "flutter_screenutil"
+      },
+      {
+        "tag": "cached_network_image"
+      },
+      {
+        "tag": "permission_handler"
+      },
+      {
+        "tag": "url_launcher"
+      },
+      {
+        "tag": "Fastlane + GitHub Actions"
+      }
+    ],
+    "links": {
+      "live_url": "https://husseinmohamed99.github.io/apps/systempro/"
+    },
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "quran-kareem",
+    "name": "Quran Kareem",
+    "category": "Quran Reading & Listening · Arabic-First",
+    "badge": "Personal Project",
+    "period": "Oct 2023 – Present",
+    "short_description": "Arabic-first Quran app, fully redesigned in version 2.1.0: mushaf reading with bookmarks and continue-reading, background recitation with lock-screen controls, reciters with saved favourites, Quran radio, audio tafsir, riwayat and videos, plus font-size and theme settings. No account and no ads.",
+    "icon": "images/quran-kareem/quran-icon.png",
+    "order": 8,
+    "accent_color": "#1E7A5A",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "flutter_bloc / Cubit"
+      },
+      {
+        "tag": "Dio"
+      },
+      {
+        "tag": "audioplayers"
+      },
+      {
+        "tag": "audio_service"
+      },
+      {
+        "tag": "shared_preferences"
+      },
+      {
+        "tag": "Sentry"
+      },
+      {
+        "tag": "video_player"
+      },
+      {
+        "tag": "connectivity_plus"
+      },
+      {
+        "tag": "Firebase Core"
+      },
+      {
+        "tag": "Firebase Crashlytics"
+      },
+      {
+        "tag": "Firebase Remote Config"
+      },
+      {
+        "tag": "flutter_screenutil"
+      },
+      {
+        "tag": "share_plus"
+      },
+      {
+        "tag": "url_launcher"
+      },
+      {
+        "tag": "mp3quran API"
+      },
+      {
+        "tag": "alquran.cloud API"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/HusseinMohamed99/Quran_Kareem",
+      "live_url": "https://husseinmohamed99.github.io/Quran_Kareem/"
+    },
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "muslim-app",
+    "name": "Muslim App",
+    "category": "Islamic Lifestyle · Offline-First",
+    "badge": "Personal Project",
+    "period": "Sep 2024 – Aug 2025",
+    "short_description": "All-in-one Islamic app with Quran, Hadith, Azkar, Zakat calculator, and prayer tools. Built with bilingual AR/EN support, light & dark themes, and the full Quran and Hadith bundled for offline use.",
+    "icon": "images/muslim-app/muslim_icon.png",
+    "order": 9,
+    "accent_color": "#B7935F",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "Provider"
+      },
+      {
+        "tag": "ChangeNotifier"
+      },
+      {
+        "tag": "SharedPreferences"
+      },
+      {
+        "tag": "Dio"
+      },
+      {
+        "tag": "audioplayers"
+      },
+      {
+        "tag": "Firebase Core"
+      },
+      {
+        "tag": "Firebase Remote Config"
+      },
+      {
+        "tag": "flutter_screenutil"
+      },
+      {
+        "tag": "flutter_localizations / intl"
+      },
+      {
+        "tag": "url_launcher"
+      },
+      {
+        "tag": "package_info_plus"
+      },
+      {
+        "tag": "Shorebird code push"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/HusseinMohamed99/Muslim",
+      "live_url": "https://husseinmohamed99.github.io/apps/muslim/"
+    },
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "tripso",
+    "name": "TRIPSO",
+    "category": "Travel Planning · Full Redesign",
+    "badge": "Personal Project",
+    "period": "Nov 2024 – Present",
+    "short_description": "Travel companion rebuilt from the ground up: explore 72 cities and 549 real places with real ratings, plan trips day by day or follow one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase with real data throughout, no invented ratings.",
+    "icon": "images/tripso/tripso-icon.png",
+    "order": 10,
+    "accent_color": "#2F5D8A",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "flutter_bloc / Cubit"
+      },
+      {
+        "tag": "Provider (ChangeNotifier)"
+      },
+      {
+        "tag": "Firebase Auth"
+      },
+      {
+        "tag": "Cloud Firestore"
+      },
+      {
+        "tag": "Firebase Storage"
+      },
+      {
+        "tag": "shared_preferences"
+      },
+      {
+        "tag": "REST (WeatherAPI)"
+      },
+      {
+        "tag": "flutter_screenutil"
+      },
+      {
+        "tag": "cached_network_image"
+      },
+      {
+        "tag": "flutter_tts"
+      },
+      {
+        "tag": "image_picker / image_cropper"
+      },
+      {
+        "tag": "connectivity_plus"
+      },
+      {
+        "tag": "url_launcher"
+      },
+      {
+        "tag": "Firebase Remote Config"
+      },
+      {
+        "tag": "Sentry"
+      },
+      {
+        "tag": "shimmer"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/HusseinMohamed99/Tripso",
+      "live_url": "https://husseinmohamed99.github.io/TRIPSO/"
+    },
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "vaulta",
+    "name": "Vaulta (فولتا)",
+    "category": "Personal Finance · Offline-First · Bilingual Arabic/English",
+    "badge": "Personal Project",
+    "period": "Sep 2026 – Present",
+    "short_description": "A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
+    "icon": "images/vaulta/logo.png",
+    "order": 12,
+    "accent_color": "#334F88",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "Riverpod"
+      },
+      {
+        "tag": "GoRouter"
+      },
+      {
+        "tag": "Drift / SQLite"
+      },
+      {
+        "tag": "Tesseract OCR"
+      },
+      {
+        "tag": "gen-l10n"
+      }
+    ],
+    "links": {
+      "live_url": "https://husseinmohamed99.github.io/apps/vaulta/"
+    },
+    "lastmod": "2026-12-11"
+  },
+  {
+    "slug": "bodylab",
+    "name": "BodyLab",
+    "category": "Health & Body Metrics · Offline-First",
+    "badge": "Personal Project",
+    "period": "Dec 2026 – Present",
+    "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and data never leaves the phone. Version 2.3.0 with water tracking, macros and history stats.",
+    "icon": "images/bodylab/bodylab-icon.png",
+    "order": 13,
+    "accent_color": "#171724",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "flutter_bloc / Cubit"
+      },
+      {
+        "tag": "shared_preferences"
+      },
+      {
+        "tag": "Firebase Remote Config"
+      },
+      {
+        "tag": "Sentry"
+      },
+      {
+        "tag": "share_plus"
+      },
+      {
+        "tag": "flutter_screenutil"
+      },
+      {
+        "tag": "Fastlane"
+      },
+      {
+        "tag": "GitHub Actions"
+      }
+    ],
+    "links": {
+      "live_url": "https://husseinmohamed99.github.io/BodyLab/"
+    },
+    "lastmod": "2026-12-09"
+  },
+  {
+    "slug": "breaking-news-أخبار-دلوقتي",
+    "name": "Breaking News (أخبار دلوقتي)",
+    "category": "Arabic News · Egypt-First",
+    "badge": "Personal Project",
+    "period": "2022 – Present",
+    "short_description": "Arabic news app that starts with Egypt, then the Arab world and the world: story-circle sections, a live breaking ticker, ranked top stories, and every article opening with a two-line summary. Search, save and share — no ads and no account. Version 2.1.0 with the Dlwaqti identity.",
+    "icon": "images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png",
+    "order": 14,
+    "accent_color": "#0B6B4F",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "flutter_bloc / BLoC"
+      },
+      {
+        "tag": "Dio"
+      },
+      {
+        "tag": "NewsAPI"
+      },
+      {
+        "tag": "cached_network_image"
+      },
+      {
+        "tag": "shared_preferences"
+      },
+      {
+        "tag": "Firebase Remote Config"
+      },
+      {
+        "tag": "Sentry"
+      },
+      {
+        "tag": "share_plus"
+      },
+      {
+        "tag": "Fastlane"
+      },
+      {
+        "tag": "GitHub Actions"
+      }
+    ],
+    "links": {
+      "live_url": "https://husseinmohamed99.github.io/Breaking-News/"
+    },
+    "lastmod": "2026-12-08"
+  },
+  {
+    "slug": "baddilha",
+    "name": "Baddilha (بدّلها)",
+    "category": "Barter Marketplace · Arabic & English",
+    "badge": "Personal Project",
+    "period": "Dec 2026 – Present",
+    "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests with accept, decline and cancel, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.1.0 with a signed Android release.",
+    "icon": "images/baddilha/icon.svg",
+    "order": 15,
+    "accent_color": "#2B3A8F",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "flutter_bloc / Cubit"
+      },
+      {
+        "tag": "Firebase Auth"
+      },
+      {
+        "tag": "Cloud Firestore"
+      },
+      {
+        "tag": "Cloudinary"
+      },
+      {
+        "tag": "Fastlane"
+      },
+      {
+        "tag": "GitHub Actions"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/HusseinMohamed99/Baddilha",
+      "live_url": "https://husseinmohamed99.github.io/Baddilha/"
+    },
+    "lastmod": "2026-12-09"
+  },
+  {
+    "slug": "raff",
+    "name": "Raff (رفّ)",
+    "category": "Free Books · Arabic & English",
+    "badge": "Personal Project",
+    "period": "Dec 2026 – Present",
+    "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.3.0 with a signed Android release.",
+    "icon": "images/raff/icon.svg",
+    "order": 16,
+    "accent_color": "#100B20",
+    "tech_tags": [
+      {
+        "tag": "Flutter"
+      },
+      {
+        "tag": "flutter_bloc / Cubit"
+      },
+      {
+        "tag": "Google Books API"
+      },
+      {
+        "tag": "Firebase Remote Config"
+      },
+      {
+        "tag": "Sentry"
+      },
+      {
+        "tag": "webview_flutter"
+      },
+      {
+        "tag": "share_plus"
+      },
+      {
+        "tag": "Fastlane"
+      },
+      {
+        "tag": "GitHub Actions"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/HusseinMohamed99/Raff",
+      "live_url": "https://husseinmohamed99.github.io/Raff/"
+    },
+    "lastmod": "2026-12-09"
+  }
+]
