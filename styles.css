@@ -2047,7 +2047,7 @@ select:focus-visible,
 .cs-icon {
   width: 76px;
   height: 76px;
-  border-radius: 20px;
+  border-radius: 50%;
   overflow: hidden;
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
@@ -2639,8 +2639,8 @@ select:focus-visible,
 .proj-x-icon {
   width: 52px;
   height: 52px;
-  border-radius: 14px;
-  background: #fff;
+  border-radius: 50%;
+  background: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
