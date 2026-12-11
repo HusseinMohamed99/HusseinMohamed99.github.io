@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:38:21.256Z",
-  "count": 16,
+  "generated": "2026-12-11T19:46:08.470Z",
+  "count": 17,
   "projects": [
     {
       "slug": "tuwaiq-pay",
@@ -827,6 +827,38 @@
         "github": "https://github.com/HusseinMohamed99/Fakahani",
         "live_url": "https://husseinmohamed99.github.io/Fakahani/"
       },
+      "lastmod": "2026-12-11"
+    },
+    {
+      "slug": "ahly-1907",
+      "name": "Ahly 1907 (١٩٠٧ — حكاية الأهلي)",
+      "category": "Fan Museum · Club History Archive",
+      "badge": "Coming Soon",
+      "period": "Dec 2026 – Present",
+      "short_description": "A digital fan museum for Al Ahly: documented historic matches, legends, trophy vault, stories and quizzes in a red-and-black match-centre identity, Arabic and English. Complete and club-review ready — coming soon, not published yet pending the club's permission.",
+      "icon": "images/ahly-1907/icon.svg",
+      "order": 18,
+      "accent_color": "#C8102E",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "Firebase"
+        },
+        {
+          "tag": "Remote Config"
+        },
+        {
+          "tag": "Sentry"
+        },
+        {
+          "tag": "Arabic RTL"
+        },
+        {
+          "tag": "Offline-first"
+        }
+      ],
       "lastmod": "2026-12-11"
     }
   ]
