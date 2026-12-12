@@ -5,7 +5,7 @@ badge: Company Project
 period: Nov 2023 – Jul 2024
 short_description: On-demand consultation marketplace built at Valuerythm —
   advisors offer live sessions and digital products, seekers discover, book and
-  buy, with role-based accounts in Arabic and English.
+  buy — with role-based accounts in Arabic and English.
 icon: images/shurrly/icon.svg
 order: 15
 accent_color: "#EF4444"
