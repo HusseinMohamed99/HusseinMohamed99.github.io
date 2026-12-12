@@ -64,6 +64,7 @@ architecture_text: >
   profiles, favorites, notifications and swap requests, guarded by published
   owner-only security rules. Ad photos upload through Cloudinary, and releases
   ship through Fastlane and GitHub Actions with CI green before every merge.
+banner: images/baddilha/cover.svg
 challenges:
   - label: Rebuild
     title: A 2023 app rebuilt from scratch
