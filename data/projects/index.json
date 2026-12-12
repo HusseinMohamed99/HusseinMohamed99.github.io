@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T21:22:38.719Z",
+  "generated": "2026-12-12T21:28:39.255Z",
   "count": 17,
   "projects": [
     {
@@ -117,9 +117,9 @@
       "slug": "tripso",
       "name": "TRIPSO",
       "category": "Travel Planning · Full Redesign",
-      "badge": "Featured Project",
+      "badge": "Graduation Project",
       "period": "Nov 2024 – Present",
-      "short_description": "Travel companion rebuilt from the ground up: explore 72 cities and 549 real places with real ratings, plan trips day by day or follow one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase with real data throughout, no invented ratings.",
+      "short_description": "My university graduation project, later rebuilt and expanded: explore 72 cities and 549 real places with real ratings, plan trips day by day or follow one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase with real data throughout, no invented ratings.",
       "icon": "images/tripso/tripso-icon.png",
       "order": 3,
       "accent_color": "#2F5D8A",
