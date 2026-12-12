@@ -1,7 +1,7 @@
 ---
 name: Raff (رفّ)
 category: Free Books · Arabic & English
-period: Dec 2026 – Present
+period: Nov 2023
 short_description: "A free-books app built on the Google Books API: browse
   categories on wooden shelves, search with filters, read previews inside the
   app, and keep your own shelf with notes, personal ratings and reading

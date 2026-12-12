@@ -1,7 +1,7 @@
 ---
 name: BodyLab
 category: Health & Body Metrics · Offline-First
-period: Dec 2026 – Present
+period: May 2022
 short_description: "A private body-metrics app that turns height, age, weight,
   waist and activity level into a full picture: BMI with an animated gauge, BMR
   and daily calorie needs, ideal weight range, body-fat estimate, health score,

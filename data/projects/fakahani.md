@@ -1,7 +1,7 @@
 ---
 name: Fakahani (فاكهاني)
 category: Fruit E-Commerce · Cash on Delivery
-period: Dec 2026 – Present
+period: Dec 2024
 short_description: "A fruit shop in your pocket, redesigned: smart and voice
   search, daily deals, buy-again, weekly subscription, loyalty tiers, courier tracking and a full admin dashboard — Arabic and English, light-only, cash on delivery, no
   card needed. Version 2.1.0 with a signed Android release."

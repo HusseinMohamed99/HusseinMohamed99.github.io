@@ -2,7 +2,7 @@
 name: TRIPSO
 category: Travel Planning · Full Redesign
 badge: Graduation Project
-period: Nov 2024 – Present
+period: Nov 2022 – Jul 2023
 short_description: "My university graduation project, later rebuilt and expanded: explore 72
   cities and 549 real places with real ratings, plan trips day by day or follow
   one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase
