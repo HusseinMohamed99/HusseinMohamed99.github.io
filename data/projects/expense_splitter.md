@@ -7,7 +7,7 @@ short_description: An offline-first, guest-first expense-splitting app for
   travel friends, roommates, and work teams — record who paid, split equally or
   custom, and get a deterministic settlement engine that works out the minimum
   number of payments needed to settle the whole group.
-icon: images/splitly-قسمة/logo.svg
+icon: images/qisma/logo.svg
 order: 4
 accent_color: "#10b981"
 overview: >
@@ -77,29 +77,29 @@ challenges:
   - label: Offline-First Ledger
     title: Append-Only Revisions & Guest State
     body: Designed an append-only expense revision ledger stored locally in Drift/SQLite. Users can manage complex group ledgers completely offline without account friction, with seamless idempotent migration when connecting an optional cloud account.
-banner: images/splitly-قسمة/splitly_00_cover.png
+banner: images/qisma/cover.svg
 mockups:
-  - image: images/splitly-قسمة/splitly_13_splash.png
+  - image: images/qisma/13_splash.svg
     caption: Splash Screen
-  - image: images/splitly-قسمة/splitly_02_create_group.png
+  - image: images/qisma/02_create_group.svg
     caption: Create Group
-  - image: images/splitly-قسمة/splitly_01_groups_list.png
+  - image: images/qisma/01_groups_list.svg
     caption: Groups
-  - image: images/splitly-قسمة/splitly_03_members.png
+  - image: images/qisma/03_members.svg
     caption: Members
-  - image: images/splitly-قسمة/splitly_04_expense_form.png
+  - image: images/qisma/04_expense_form.svg
     caption: Itemized Expense
-  - image: images/splitly-قسمة/splitly_05_expense_detail.png
+  - image: images/qisma/05_expense_detail.svg
     caption: Each Person Share
-  - image: images/splitly-قسمة/splitly_06_balances.png
+  - image: images/qisma/06_balances.svg
     caption: Balances
-  - image: images/splitly-قسمة/splitly_07_settlements.png
+  - image: images/qisma/07_settlements.svg
     caption: Settlements
-  - image: images/splitly-قسمة/splitly_08_bill_split.png
+  - image: images/qisma/08_bill_split.svg
     caption: Bill Split
-  - image: images/splitly-قسمة/splitly_09_no_account.png
+  - image: images/qisma/09_no_account.svg
     caption: Account Choice
-  - image: images/splitly-قسمة/splitly_12_archived.png
+  - image: images/qisma/12_archived.svg
     caption: Archived
 tech_tags:
   - tag: Flutter
