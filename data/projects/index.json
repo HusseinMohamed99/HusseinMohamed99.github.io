@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T16:51:56.382Z",
+  "generated": "2026-12-12T16:52:36.908Z",
   "count": 17,
   "projects": [
     {
@@ -168,7 +168,7 @@
       "badge": "Personal Project",
       "period": "Aug 2026",
       "short_description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group.",
-      "icon": "images/splitly-قسمة/logo.svg",
+      "icon": "images/qisma/logo.svg",
       "order": 4,
       "accent_color": "#10b981",
       "tech_tags": [
@@ -201,7 +201,7 @@
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly",
         "live_url": "https://husseinmohamed99.github.io/apps/qisma/"
       },
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "studyflow",
