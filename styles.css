@@ -2757,3 +2757,149 @@ select:focus-visible,
   .proj-x-card.is-featured,
   .proj-x-card[data-slug="fakahani"]{min-height:513px}
 }
+
+/* "See all projects" count card — the dark, glowing closer of the grid.
+   Same footprint as the project cards; one accent dot per remaining app. */
+.proj-x-more {
+  text-decoration: none;
+  color: #fff;
+  min-height: 453px;
+  padding: 1.6rem 1.7rem 1.7rem;
+  border: 1px solid rgba(120, 180, 255, .35);
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, .14) 1px, transparent 1px),
+    linear-gradient(155deg, #081a42 0%, #0a3d91 52%, var(--hsm-blue) 115%);
+  background-size: 16px 16px, 100% 100%;
+  box-shadow: 0 18px 44px -14px rgba(10, 110, 245, .55);
+}
+.proj-x-more:hover {
+  box-shadow: 0 28px 56px -14px rgba(10, 110, 245, .7);
+}
+.proj-x-more-glow {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  right: -110px;
+  top: -120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(125, 211, 252, .55), transparent 65%);
+  pointer-events: none;
+  transition: transform .5s ease;
+}
+.proj-x-more:hover .proj-x-more-glow { transform: scale(1.25); }
+.proj-x-more-top {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.proj-x-more-kicker {
+  font-family: 'Geist Mono', monospace;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .75);
+}
+.proj-x-more-idx {
+  font-family: 'Geist Mono', monospace;
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1;
+  color: rgba(255, 255, 255, .16);
+  user-select: none;
+}
+.proj-x-more-num {
+  position: relative;
+  font-family: 'Fraunces', serif;
+  font-size: 6.2rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 1.4rem;
+  text-shadow: 0 10px 34px rgba(0, 0, 0, .35);
+}
+.proj-x-more-plus { color: #7dd3fc; }
+.proj-x-more-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .55rem;
+  font-family: 'Fraunces', serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-top: .35rem;
+}
+.proj-x-more-soon {
+  font-family: 'Geist Mono', monospace;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  color: #dbeafe;
+  background: rgba(255, 255, 255, .16);
+  border: 1px solid rgba(255, 255, 255, .35);
+  padding: .28rem .65rem;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+.proj-x-more-dots {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-top: 1.5rem;
+}
+.proj-x-more-dots span {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, .85);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .3);
+  transition: transform .25s ease;
+}
+.proj-x-more:hover .proj-x-more-dots span { transform: translateY(-3px); }
+.proj-x-more-cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 1.6rem;
+  font-family: 'Fraunces', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+.proj-x-more-arrow {
+  flex: 0 0 auto;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  color: #0a3d91;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .3);
+  transition: transform .3s ease, background .3s ease;
+}
+.proj-x-more:hover .proj-x-more-arrow {
+  transform: translateX(6px);
+  background: #7dd3fc;
+}
+.proj-x-more-sub {
+  position: relative;
+  font-size: .82rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, .78);
+  margin-top: .45rem;
+}
+@media (max-width: 380px) {
+  .proj-x-more { min-height: 479px; }
+  .proj-x-more-num { font-size: 5.2rem; }
+}
+@media (max-width: 340px) {
+  .proj-x-more { min-height: 513px; }
+}
