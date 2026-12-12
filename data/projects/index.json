@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T22:46:20.532Z",
+  "generated": "2026-12-12T22:53:01.659Z",
   "count": 18,
   "projects": [
     {
@@ -734,7 +734,7 @@
       "category": "Consultation Marketplace · Valuerythm",
       "badge": "Company Project",
       "period": "Nov 2023 – Jul 2024",
-      "short_description": "On-demand consultation marketplace built at Valuerythm — advisors offer live sessions and digital products, seekers discover, book and buy — with role-based accounts in Arabic and English.",
+      "short_description": "On-demand consultation marketplace built at Valuerythm as two apps — a Client app to discover, book and buy, and an Advisor app to manage sessions, materials and earnings — in Arabic and English.",
       "icon": "images/shurrly/icon.svg",
       "order": 15,
       "accent_color": "#EF4444",
@@ -782,7 +782,9 @@
           "tag": "Fastlane + GitHub Actions"
         }
       ],
-      "links": {},
+      "links": {
+        "live_url": "https://husseinmohamed99.github.io/apps/shurrly/"
+      },
       "lastmod": "2026-12-13"
     },
     {
