@@ -3,46 +3,53 @@ name: Shurrly
 category: Consultation Marketplace · Valuerythm
 badge: Company Project
 period: Nov 2023 – Jul 2024
-short_description: On-demand consultation marketplace built at Valuerythm —
-  advisors offer live sessions and digital products, seekers discover, book and
-  buy — with role-based accounts in Arabic and English.
+short_description: On-demand consultation marketplace built at Valuerythm as
+  two apps — a Client app to discover, book and buy, and an Advisor app to
+  manage sessions, materials and earnings — in Arabic and English.
 icon: images/shurrly/icon.svg
 order: 15
 accent_color: "#EF4444"
 overview: >
   Shurrly (branded Esteshary in the app) is a bilingual consultation
-  marketplace built in Flutter at Valuerythm. Advisors publish services and
-  digital products — PDF, DOC and video content — while seekers discover
-  advisors, book live consultation sessions, and buy premium content across
-  fields such as medical, legal, career and tech. The app is built around two
-  roles with separate flows, advanced filtering and smart search, favorites,
-  light/dark theming, and full Arabic/English localization, distributed to
-  testers through Firebase App Distribution with a GitHub Actions + Fastlane
-  pipeline.
+  marketplace built in Flutter at Valuerythm over nine months, delivered as
+  two apps: a Client app and an Advisor app. In the Client app, seekers
+  discover advisors, book live consultation sessions, and buy digital
+  products — PDF, DOC and video content. In the Advisor app, advisors manage
+  upcoming sessions and booking approvals, publish materials, and track
+  earnings and balance. Both apps share advanced filtering and smart search,
+  favorites, chat, live video sessions, light/dark theming, and full
+  Arabic/English localization, and were distributed to testers through
+  Firebase App Distribution with a GitHub Actions + Fastlane pipeline.
 stats:
   - number: "2"
-    label: "Roles with separate flows: advisor and seeker"
+    label: "Apps delivered: Client and Advisor"
+  - number: 9 months
+    label: Built at Valuerythm (Nov 2023 – Jul 2024)
   - number: AR / EN
     label: Bilingual with light and dark themes
   - number: CI/CD
     label: GitHub Actions + Fastlane + Firebase App Distribution
 capabilities:
   - icon: 🔐
-    title: Role-Based Authentication
-    description: Separate sign-up and login flows for seekers and advisors,
-      each landing in its own experience after authentication.
+    title: Two Apps — Client & Advisor
+    description: A Client app for discovering, booking and buying, and a
+      separate Advisor app for sessions, materials, earnings and balance.
   - icon: 🗓️
     title: Live Consultation Booking
-    description: Seekers browse advisor availability and book scheduled live
-      sessions; advisors manage their sessions and calendar.
+    description: Clients browse advisor availability and book scheduled live
+      sessions; advisors approve requests and manage upcoming sessions.
   - icon: 📄
     title: Digital Products
-    description: Advisors publish PDF, DOC and video products that seekers can
-      buy and open in-app, including a built-in PDF viewer.
+    description: Advisors publish PDF, DOC and video materials from the Advisor
+      app; clients buy and open them in-app, including a built-in PDF viewer.
   - icon: 🔍
     title: Smart Search & Filtering
     description: Search with recent history, plus advanced filtering by
       category, rating and availability to find the right advisor.
+  - icon: 💰
+    title: Advisor Earnings & Balance
+    description: The Advisor app surfaces total earnings, available balance
+      and personal balance alongside upcoming sessions and published materials.
   - icon: ❤️
     title: Favorites
     description: Save and manage favorite advisors and products for quick
@@ -61,19 +68,20 @@ capabilities:
       to internal testers via Firebase App Distribution, with development and
       production flavors.
 architecture_text: >
-  Clean Architecture with feature modules for authentication, seeker, advisor,
-  sessions, products, profile, favorites and settings, each split into data,
-  domain and presentation layers. State management is Bloc/Cubit with
-  HydratedBloc for persisted state, dependencies are wired with get_it, and
-  networking runs on Dio with a Retrofit-generated API client and Freezed
-  models. Secrets are loaded from a .env file, tokens live in secure storage,
-  and builds ship in development/production flavors through Fastlane.
+  Two Flutter apps — Client and Advisor — share a Clean Architecture core
+  with feature modules for authentication, discovery, sessions, products,
+  chat, profile, favorites and settings, each split into data, domain and
+  presentation layers. State management is Bloc/Cubit with HydratedBloc for
+  persisted state, dependencies are wired with get_it, and networking runs
+  on Dio with a Retrofit-generated API client and Freezed models. Secrets
+  are loaded from a .env file, tokens live in secure storage, and builds
+  ship in development/production flavors through Fastlane.
 architecture_flow:
   - step: App initializes Firebase, localization, theming and secure storage,
-      then resolves the saved session and role before the first frame
+      then resolves the saved session before the first frame
   - step: Dependencies are registered in get_it and cubits are provided above
       the app
-  - step: A seeker or advisor action calls the feature's Cubit, which emits
+  - step: A client or advisor action calls the feature's Cubit, which emits
       a loading state
   - step: The Cubit calls its repository, which invokes the Retrofit API
       client over Dio with the auth header attached
@@ -83,30 +91,26 @@ architecture_flow:
       explicitly in both languages and themes
 banner: images/shurrly/cover.svg
 mockups:
-  - image: images/shurrly/home.svg
-    caption: Home — earnings and upcoming sessions (Design)
-  - image: images/shurrly/explore.svg
-    caption: Explore — categories and materials (Design)
-  - image: images/shurrly/product.svg
-    caption: Product page — digital material details (Design)
-  - image: images/shurrly/schedule.svg
-    caption: Schedule — booking a live session (Design)
-  - image: images/shurrly/session.svg
-    caption: Live video session (Design)
-  - image: images/shurrly/chat.svg
-    caption: Chat with advisors (Design)
-  - image: images/shurrly/profile.svg
-    caption: Profile and settings (Design)
   - image: images/shurrly/onboarding.svg
-    caption: Onboarding (Design)
+    caption: Client app — Onboarding (Design)
+  - image: images/shurrly/explore.svg
+    caption: Client app — Explore categories and materials (Design)
+  - image: images/shurrly/product.svg
+    caption: Client app — Digital material details (Design)
+  - image: images/shurrly/schedule.svg
+    caption: Client app — Booking a live session (Design)
+  - image: images/shurrly/session.svg
+    caption: Shared — Live video session (Design)
+  - image: images/shurrly/chat.svg
+    caption: Shared — Chat (Design)
+  - image: images/shurrly/home.svg
+    caption: Advisor app — Earnings, upcoming sessions and materials (Design)
+  - image: images/shurrly/profile.svg
+    caption: Advisor app — Profile, balance and settings (Design)
 challenges:
-  - label: Two Roles, One App
-    title: Advisor and seeker flows without duplicating the app
-    body: "Advisors and seekers share discovery, search and profiles, but
-      diverge on booking, publishing and session management. The app keeps one
-      codebase with role-based entry after authentication and feature modules
-      per role, so shared components are written once while each role only
-      sees its own flows."
+  - label: Two Apps, One Platform
+    title: Client and Advisor apps without duplicating the platform
+    body: "Clients and advisors share discovery, search, chat and live sessions, but diverge on booking versus approvals, buying versus publishing, and earnings. Shurrly ships as two apps — Client and Advisor — over a shared architecture and component core, so shared work is written once while each app only carries its own flows."
   - label: Honest Scope
     title: Company project, presented as delivered work
     body: "Shurrly was built over nine months at Valuerythm and distributed to
@@ -128,5 +132,6 @@ tech_tags:
   - tag: cached_network_image
   - tag: infinite_scroll_pagination
   - tag: Fastlane + GitHub Actions
-links: {}
+links:
+  live_url: https://husseinmohamed99.github.io/apps/shurrly/
 ---
