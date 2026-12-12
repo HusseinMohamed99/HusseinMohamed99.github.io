@@ -4,16 +4,19 @@ category: Fruit E-Commerce · Cash on Delivery
 period: Dec 2024
 short_description: "A fruit shop in your pocket, redesigned: smart and voice
   search, daily deals, buy-again, weekly subscription, loyalty tiers, courier tracking and a full admin dashboard — Arabic and English, light-only, cash on delivery, no
-  card needed. Version 2.1.0 with a signed Android release."
+  card needed. Version 2.1.1 with a signed Android release and Google/Facebook sign-in."
 icon: images/fakahani/icon.svg
 order: 5
 accent_color: "#A21CAF"
 overview: >
   Fakahani (فاكهاني) brings fresh fruit from the market to your door. Version
-  2.1.0 is a full creative redesign: smart and voice search, daily deals,
+  2.1.1 is a full creative redesign: smart and voice search, daily deals,
   buy-again, a weekly subscription basket, loyalty tiers with referral,
   recipes, a shared family cart and live courier tracking, in Arabic or
-  English with real language switching and a light-only theme.
+  English with real language switching and a light-only theme. Sign-in works
+  with email, Google, or Facebook. Version 2.1.1 fixes onboarding overlap,
+  home polish, the time-of-day greeting, a forgot-password crash, and phone
+  number validation.
 
 
   Payment is cash on delivery — no card needed. Delivery is 60 EGP and free
@@ -21,13 +24,13 @@ overview: >
   store from a strong in-app admin dashboard — banners, delivery zones and a
   gift mode included — so the catalog stays real and current.
 stats:
-  - number: 2.1.0
+  - number: 2.1.1
     label: Current version with a signed Android release
   - number: 74.8 MB
     label: Signed Android APK on GitHub Releases
   - number: ar/en
     label: Full bilingual UI, light-only theme
-  - number: "278"
+  - number: "313"
     label: Passing tests, emulator-verified release
   - number: "0"
     label: Cards needed — cash on delivery only
@@ -61,11 +64,17 @@ capabilities:
     description: Live courier tracking for the customer, with delivery zones,
       banners and fees (60 EGP, free from 1,500 EGP without a coupon)
       controlled by the owner in-app.
+  - icon: 🔐
+    title: Email, Google & Facebook sign-in
+    description: Firebase Auth with email/password, Google, and Facebook
+      sign-in enabled, plus a fixed forgot-password flow and phone validation.
 architecture_text: >
   Built with Flutter, Firebase Auth and Firestore on the free Spark plan, with
-  Remote Config gating versions and Sentry watching crashes. 278 tests pass and
+  Remote Config gating versions and Sentry watching crashes. 313 tests pass and
   the release was verified on an emulator; signed APKs ship through GitHub
-  Releases with CI green before merge. Not on any store yet.
+  Releases with CI green before merge (v2.1.1:
+  https://github.com/HusseinMohamed99/Fakahani/releases/tag/v2.1.1). Huawei
+  AppGallery submission is under review; no public store listing yet.
 architecture_flow:
   - step: Flutter UI (ar/en, RTL)
   - step: Firebase Auth
@@ -97,9 +106,10 @@ challenges:
       the landing says «لا توجد تقييمات بعد» until real ones exist.
   - label: Honest storefront
     title: No fake ratings, no card wall
-    body: The app is not on any store yet and says so plainly — «لا توجد
-      تقييمات بعد» instead of invented stars, cash on delivery instead of a
-      card form, and the signed APK ships through GitHub Releases until a
+    body: Huawei AppGallery submission is under review and there is no public
+      store listing yet, so the page says so plainly — «لا توجد تقييمات بعد»
+      instead of invented stars, cash on delivery instead of a card form, and
+      the signed v2.1.1 APK (74.8 MB) ships through GitHub Releases until a
       store listing is real.
 tech_tags:
   - tag: Flutter
