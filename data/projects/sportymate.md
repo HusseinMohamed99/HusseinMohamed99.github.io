@@ -12,7 +12,7 @@ short_description: Two-sided sports booking marketplace built at Octopus
   HydratedBloc over a Retrofit/Dio layer and shipped by an automated Fastlane
   pipeline.
 icon: images/sportymate/sporty_icon.png
-order: 6
+order: 13
 accent_color: "#202E94"
 overview: >
   SportyMate is a two-sided sports booking marketplace for Android and iOS,

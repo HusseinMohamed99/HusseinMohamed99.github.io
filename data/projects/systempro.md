@@ -8,7 +8,7 @@ short_description: Bilingual (Arabic/English) real estate marketplace built at
   advanced filters, bilingual location search, and direct agent contact via call
   or WhatsApp.
 icon: images/systempro/systempro_icon.png
-order: 7
+order: 14
 accent_color: "#4339F2"
 overview: >
   SystemPro is a bilingual (Arabic/English) real estate marketplace app for the

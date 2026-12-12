@@ -1,14 +1,13 @@
 ---
 name: StudyFlow (مذاكرتي)
 category: Education & Productivity · Offline-First · Bilingual Arabic/English
-badge: Personal Project
 period: Sep 2026 – Oct 2026
 short_description: An offline study planner and focus timer for students —
   subjects with weekly targets, focus sessions, tasks and exam countdowns,
   flashcards with spaced review, and weekly statistics. No account, no ads, and
   no internet permission at all.
 icon: images/study-flow/logo.png
-order: 5
+order: 15
 accent_color: "#155E75"
 overview: >
   StudyFlow turns study effort into measurable progress: subjects, tasks,
