@@ -78,9 +78,21 @@ table{width:100%;border-collapse:collapse;border:2px solid var(--line)}
 th,td{padding:.75rem 1.1rem;text-align:right;border-bottom:1px solid var(--line2)}
 th{color:var(--mut);font-weight:600;width:38%;border-inline-end:1px solid var(--line2);background:rgba(255,255,255,.03)}
 td{font-weight:700}
-.clarity{border:2px solid var(--amber);padding:1.5rem;position:relative;background:rgba(10,14,52,.5)}
-.clarity::before{content:"NOTE";position:absolute;top:-.85rem;right:1.2rem;background:var(--bp);padding:0 .6rem;font-family:'Space Mono',monospace;color:var(--amber);font-size:.8rem;letter-spacing:.2em}
-.clarity p+p{margin-top:.8rem}
+/* STATUS — professional transparency cards */
+.status-lead{font-size:1.08rem;max-width:44rem;margin-bottom:1.4rem}
+.status-lead b{color:var(--amber)}
+.status-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.status-card{border:1.5px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(10,14,52,.55));padding:1.25rem 1.3rem;position:relative}
+.status-card::before{content:attr(data-ref);position:absolute;top:.7rem;left:.9rem;font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.14em;color:var(--mut);direction:ltr}
+.badge{display:inline-flex;align-items:center;gap:.45rem;border:1.5px solid var(--amber);color:var(--amber);font-weight:700;font-size:.85rem;padding:.12rem .85rem;border-radius:999px;background:rgba(245,197,66,.08)}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--amber);flex:0 0 auto}
+.badge.blue{border-color:var(--line);color:var(--ink);background:rgba(190,200,255,.08)}
+.badge.blue .dot{background:#8fa2ff}
+.status-card h3{font-size:1.12rem;font-weight:700;margin:.85rem 0 .3rem}
+.status-card p{color:var(--mut);font-size:.98rem}
+.status-foot{margin-top:1.2rem;border:1px dashed var(--line);padding:.95rem 1.2rem;color:var(--mut);background:rgba(27,34,102,.45)}
+.status-foot b{color:var(--ink)}
+@media(max-width:640px){.status-grid{grid-template-columns:1fr}}
 footer{padding:2.8rem 1.4rem 2.6rem;text-align:center;color:var(--mut)}
 footer a{color:var(--amber);font-weight:700}
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.titleblock{grid-template-columns:1fr}.titleblock div+div{border-inline-start:none;border-top:1px solid var(--line2)}}
@@ -191,10 +203,30 @@ img,svg,video{max-width:100%}
 
 <section>
   <div class="sec-head"><div class="no">04</div><h2>بكل وضوح</h2></div>
-  <div class="clarity">
-    <p>SystemPro مشروع شركة طوّره حسين محمد أثناء شغله في Valuerythm، وملكية التطبيق وحقوق نشره عند الشركة، ووُزّع داخليًا على المختبرين عبر Firebase App Distribution، فمش متاح للتحميل العام من الصفحة دي — عشان كده زرار التحميل مكتوب عليه «قريبًا» ومفيش رابط تحميل.</p>
-    <p>الصفحة دي لعرض المشروع والمميزات وشاشات التصميم الحقيقية من ملف Figma، فاتح وغامق، وبلوجو SystemPro في شاشة الدخول، من غير أي أرقام تحميل أو تقييمات مخترعة: لا توجد تقييمات بعد.</p>
+  <p class="status-lead">SystemPro مشروع إنتاجي بناه <b>حسين محمد</b> لشركة <b>Valuerythm</b> على مدار تسعة شهور (أغسطس 2024 – أبريل 2025) للسوق العقاري السعودي. حالة المشروع وتوزيعه باختصار:</p>
+  <div class="status-grid">
+    <div class="status-card" data-ref="STATUS 01">
+      <span class="badge"><span class="dot"></span>مشروع شركة</span>
+      <h3>ملكية وحقوق نشر للشركة</h3>
+      <p>التطبيق مملوك لشركة Valuerythm، وقرارات النشر والإطلاق عندها — وده سبب عرضه هنا كدراسة حالة مهنية.</p>
+    </div>
+    <div class="status-card" data-ref="STATUS 02">
+      <span class="badge blue"><span class="dot"></span>توزيع داخلي</span>
+      <h3>Firebase App Distribution</h3>
+      <p>الإصدارات وصلت لفريق الاختبار والمراجعة داخليًا عبر Firebase App Distribution طوال فترة التطوير.</p>
+    </div>
+    <div class="status-card" data-ref="STATUS 03">
+      <span class="badge blue"><span class="dot"></span>لا يوجد إدراج عام</span>
+      <h3>غير منشور على المتاجر</h3>
+      <p>التطبيق غير مدرج علنًا على Google Play أو App Store، وزر التحميل في الأعلى بحالة «قريبًا» لحين قرار الشركة بالنشر.</p>
+    </div>
+    <div class="status-card" data-ref="STATUS 04">
+      <span class="badge"><span class="dot"></span>لا توجد تقييمات بعد</span>
+      <h3>أرقام موثّقة فقط</h3>
+      <p>من غير إدراج عام مفيش تقييمات أو أرقام تحميل — وكل ما هو معروض هنا شاشات تصميم حقيقية وبيانات موثّقة.</p>
+    </div>
   </div>
+  <p class="status-foot">للاطلاع على تفاصيل التنفيذ والقرارات التقنية: <a href="../../projects/systempro/"><b>دراسة حالة SystemPro</b></a> في البورتفوليو، أو تواصل مباشرة من <a href="../../#contact">صفحة التواصل</a>.</p>
 </section>
 
 <footer>
