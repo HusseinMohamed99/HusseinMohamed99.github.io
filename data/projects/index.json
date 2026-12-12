@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:28:39.255Z",
-  "count": 17,
+  "generated": "2026-12-12T21:48:59.294Z",
+  "count": 18,
   "projects": [
     {
       "slug": "tuwaiq-pay",
@@ -118,7 +118,7 @@
       "name": "TRIPSO",
       "category": "Travel Planning · Full Redesign",
       "badge": "Graduation Project",
-      "period": "Nov 2024 – Present",
+      "period": "Nov 2022 – Jul 2023",
       "short_description": "My university graduation project, later rebuilt and expanded: explore 72 cities and 549 real places with real ratings, plan trips day by day or follow one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase with real data throughout, no invented ratings.",
       "icon": "images/tripso/tripso-icon.png",
       "order": 3,
@@ -187,7 +187,7 @@
       "name": "5X Fitness",
       "category": "Fitness & Habit Tracking · Flutter · Firebase",
       "badge": "Featured Project",
-      "period": "Aug 2026 – Sep 2026",
+      "period": "Aug 2026 – Oct 2026",
       "short_description": "A bilingual (Arabic/English) fitness companion built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
       "icon": "images/5x-fitness/logo.png",
       "order": 4,
@@ -234,7 +234,7 @@
       "slug": "fakahani",
       "name": "Fakahani (فاكهاني)",
       "category": "Fruit E-Commerce · Cash on Delivery",
-      "period": "Dec 2026 – Present",
+      "period": "Dec 2024",
       "short_description": "A fruit shop in your pocket, redesigned: smart and voice search, daily deals, buy-again, weekly subscription, loyalty tiers, courier tracking and a full admin dashboard — Arabic and English, light-only, cash on delivery, no card needed. Version 2.1.0 with a signed Android release.",
       "icon": "images/fakahani/icon.svg",
       "order": 5,
@@ -269,7 +269,7 @@
       "slug": "raff",
       "name": "Raff (رفّ)",
       "category": "Free Books · Arabic & English",
-      "period": "Dec 2026 – Present",
+      "period": "Nov 2023",
       "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.7.1 (signed APK) with optional account and cloud sync, offline downloads of legally free books, ISBN scanning, Arabic shelves, reader highlights and notes, reviews, challenges and badges, Goodreads import, home-screen widget, daily quote and text-to-speech.",
       "icon": "images/raff/icon.svg",
       "order": 6,
@@ -313,7 +313,7 @@
       "slug": "expense_splitter",
       "name": "Qisma (قِسمة)",
       "category": "Shared Expenses · Offline-First · Bilingual Arabic/English",
-      "period": "Aug 2026",
+      "period": "Aug 2026 – Oct 2026",
       "short_description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group.",
       "icon": "images/qisma/logo.svg",
       "order": 7,
@@ -354,7 +354,7 @@
       "slug": "bodylab",
       "name": "BodyLab",
       "category": "Health & Body Metrics · Offline-First",
-      "period": "Dec 2026 – Present",
+      "period": "May 2022",
       "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and data never leaves the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI.",
       "icon": "images/bodylab/bodylab-icon.png",
       "order": 8,
@@ -431,7 +431,7 @@
       "slug": "baddilha",
       "name": "Baddilha (بدّلها)",
       "category": "Barter Marketplace · Arabic & English",
-      "period": "Dec 2026 – Present",
+      "period": "Feb – Mar 2023",
       "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests with accept, decline and cancel, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links.",
       "icon": "images/baddilha/icon.svg",
       "order": 10,
@@ -469,7 +469,7 @@
       "slug": "breaking-news-أخبار-دلوقتي",
       "name": "أخبار دلوقتي",
       "category": "Arabic News · Egypt-First",
-      "period": "2022 – Present",
+      "period": 2022,
       "short_description": "Arabic news app that starts with Egypt, then the Arab world and the world: story-circle sections, a live breaking ticker, ranked top stories, and every article opening with a two-line summary. Search, save and share — no ads and no account. Version 2.3.0 (61.1 MB) with «اهتماماتي» personal topics feed.",
       "icon": "images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png",
       "order": 11,
@@ -519,7 +519,7 @@
       "slug": "quran-kareem",
       "name": "Quran Kareem",
       "category": "Quran Reading & Listening · Arabic-First",
-      "period": "Oct 2023 – Present",
+      "period": "Oct 2023",
       "short_description": "Arabic-first Quran app, fully redesigned in version 2.1.0: mushaf reading with bookmarks and continue-reading, background recitation with lock-screen controls, reciters with saved favourites, Quran radio, audio tafsir, riwayat and videos, plus font-size and theme settings. No account and no ads.",
       "icon": "images/quran-kareem/quran-icon.png",
       "order": 12,
@@ -665,7 +665,7 @@
       "name": "SystemPro",
       "category": "Real Estate Marketplace · Valuerythm",
       "badge": "Company Project",
-      "period": "Nov 2023 – May 2025",
+      "period": "Aug 2024 – Apr 2025",
       "short_description": "Bilingual (Arabic/English) real estate marketplace built at Valuerythm for the Saudi market — listings for sale, rent and booking, advanced filters, bilingual location search, and direct agent contact via call or WhatsApp.",
       "icon": "images/systempro/systempro_icon.png",
       "order": 14,
@@ -729,13 +729,70 @@
       "lastmod": "2026-12-12"
     },
     {
+      "slug": "shurrly",
+      "name": "Shurrly",
+      "category": "Consultation Marketplace · Valuerythm",
+      "badge": "Company Project",
+      "period": "Nov 2023 – Jul 2024",
+      "short_description": "On-demand consultation marketplace built at Valuerythm — advisors offer live sessions and digital products, seekers discover, book and buy — with role-based accounts in Arabic and English.",
+      "icon": "images/shurrly/icon.svg",
+      "order": 15,
+      "accent_color": "#EF4444",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "Bloc / Cubit"
+        },
+        {
+          "tag": "HydratedBloc"
+        },
+        {
+          "tag": "Dio"
+        },
+        {
+          "tag": "Retrofit"
+        },
+        {
+          "tag": "Freezed"
+        },
+        {
+          "tag": "GetIt"
+        },
+        {
+          "tag": "Firebase Core"
+        },
+        {
+          "tag": "flutter_secure_storage"
+        },
+        {
+          "tag": "easy_localization"
+        },
+        {
+          "tag": "flutter_screenutil"
+        },
+        {
+          "tag": "cached_network_image"
+        },
+        {
+          "tag": "infinite_scroll_pagination"
+        },
+        {
+          "tag": "Fastlane + GitHub Actions"
+        }
+      ],
+      "links": {},
+      "lastmod": "2026-12-12"
+    },
+    {
       "slug": "studyflow",
       "name": "StudyFlow (مذاكرتي)",
       "category": "Education & Productivity · Offline-First · Bilingual Arabic/English",
       "period": "Sep 2026 – Oct 2026",
       "short_description": "An offline study planner and focus timer for students — subjects with weekly targets, focus sessions, tasks and exam countdowns, flashcards with spaced review, and weekly statistics. No account, no ads, and no internet permission at all.",
       "icon": "images/study-flow/logo.png",
-      "order": 15,
+      "order": 16,
       "accent_color": "#155E75",
       "tech_tags": [
         {
@@ -767,10 +824,10 @@
       "slug": "muslim-app",
       "name": "Muslim App",
       "category": "Islamic Lifestyle · Offline-First",
-      "period": "Sep 2024 – Aug 2025",
+      "period": "Dec 2022",
       "short_description": "All-in-one Islamic app with Quran, Hadith, Azkar, Zakat calculator, and prayer tools. Built with bilingual AR/EN support, light & dark themes, and the full Quran and Hadith bundled for offline use.",
       "icon": "images/muslim-app/muslim_icon.png",
-      "order": 16,
+      "order": 17,
       "accent_color": "#B7935F",
       "tech_tags": [
         {
@@ -827,7 +884,7 @@
       "period": "Dec 2026 – Present",
       "short_description": "A digital fan museum for Al Ahly: documented historic matches, legends, trophy vault, stories and quizzes in a red-and-black match-centre identity, Arabic and English. Complete and club-review ready — coming soon, not published yet pending the club's permission.",
       "icon": "images/ahly-1907/icon.svg",
-      "order": 17,
+      "order": 18,
       "accent_color": "#C8102E",
       "tech_tags": [
         {
