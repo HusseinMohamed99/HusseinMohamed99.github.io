@@ -7,7 +7,7 @@ short_description: An offline study planner and focus timer for students —
   flashcards with spaced review, and weekly statistics. No account, no ads, and
   no internet permission at all.
 icon: images/study-flow/logo.png
-order: 15
+order: 16
 accent_color: "#155E75"
 overview: >
   StudyFlow turns study effort into measurable progress: subjects, tasks,
