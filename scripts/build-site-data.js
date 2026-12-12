@@ -639,7 +639,7 @@ function main() {
   const withRtl = (v) => htmlEscape(v).replace(/[\u0600-\u06FF][\u0600-\u06FF\s]*[\u0600-\u06FF]|[\u0600-\u06FF]/g,
     (ar) => `<span dir="rtl" lang="ar">${ar}</span>`);
   const staticPages = [
-    { file: "index.html", caseBase: "projects/", limit: 4, allHref: "projects/all-projects.html" },
+    { file: "index.html", caseBase: "projects/", limit: 5, allHref: "projects/all-projects.html" },
     { file: path.join("projects", "all-projects.html"), caseBase: "", limit: 0 },
   ];
   const UNRELEASED = ["Coming Soon", "In Google Play Review"];
