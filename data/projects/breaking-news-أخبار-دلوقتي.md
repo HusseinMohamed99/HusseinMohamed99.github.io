@@ -1,7 +1,7 @@
 ---
 name: أخبار دلوقتي
 category: Arabic News · Egypt-First
-period: 2022 – Present
+period: 2022
 short_description: "Arabic news app that starts with Egypt, then the Arab world
   and the world: story-circle sections, a live breaking ticker, ranked top
   stories, and every article opening with a two-line summary. Search, save and

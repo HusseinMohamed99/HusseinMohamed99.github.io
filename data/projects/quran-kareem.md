@@ -1,7 +1,7 @@
 ---
 name: Quran Kareem
 category: Quran Reading & Listening · Arabic-First
-period: Oct 2023 – Present
+period: Oct 2023
 short_description: "Arabic-first Quran app, fully redesigned in version 2.1.0:
   mushaf reading with bookmarks and continue-reading, background recitation with
   lock-screen controls, reciters with saved favourites, Quran radio, audio

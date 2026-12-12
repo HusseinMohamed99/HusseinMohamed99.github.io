@@ -1,7 +1,7 @@
 ---
 name: Baddilha (بدّلها)
 category: Barter Marketplace · Arabic & English
-period: Dec 2026 – Present
+period: Feb – Mar 2023
 short_description: "A barter app for swapping what you have for what you need:
   post an ad with photos, browse categories, and send a swap request offering
   one of your own items. Real swap requests with accept, decline and cancel,
