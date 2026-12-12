@@ -1,14 +1,12 @@
 ---
 name: Fakahani (فاكهاني)
 category: Fruit E-Commerce · Cash on Delivery
-badge: Personal Project
 period: Dec 2026 – Present
 short_description: "A fruit shop in your pocket, redesigned: smart and voice
-  search, daily deals, buy-again, weekly subscription, loyalty tiers and
-  courier tracking — Arabic and English, light-only, cash on delivery, no
+  search, daily deals, buy-again, weekly subscription, loyalty tiers, courier tracking and a full admin dashboard — Arabic and English, light-only, cash on delivery, no
   card needed. Version 2.1.0 with a signed Android release."
 icon: images/fakahani/icon.svg
-order: 17
+order: 5
 accent_color: "#A21CAF"
 overview: >
   Fakahani (فاكهاني) brings fresh fruit from the market to your door. Version

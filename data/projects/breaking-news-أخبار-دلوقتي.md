@@ -1,14 +1,13 @@
 ---
 name: أخبار دلوقتي
 category: Arabic News · Egypt-First
-badge: Personal Project
 period: 2022 – Present
 short_description: "Arabic news app that starts with Egypt, then the Arab world
   and the world: story-circle sections, a live breaking ticker, ranked top
   stories, and every article opening with a two-line summary. Search, save and
   share — no ads and no account. Version 2.3.0 (61.1 MB) with «اهتماماتي» personal topics feed."
 icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
-order: 14
+order: 11
 accent_color: "#0B6B4F"
 overview: >
   أخبار دلوقتي is an Arabic news app that starts where its

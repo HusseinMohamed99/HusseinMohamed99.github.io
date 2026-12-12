@@ -1,14 +1,13 @@
 ---
 name: Qisma (قِسمة)
 category: Shared Expenses · Offline-First · Bilingual Arabic/English
-badge: Personal Project
 period: Aug 2026
 short_description: An offline-first, guest-first expense-splitting app for
   travel friends, roommates, and work teams — record who paid, split equally or
   custom, and get a deterministic settlement engine that works out the minimum
   number of payments needed to settle the whole group.
 icon: images/qisma/logo.svg
-order: 4
+order: 7
 accent_color: "#10b981"
 overview: >
   Qisma starts from a simple promise: every person should know exactly how

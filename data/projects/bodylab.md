@@ -1,7 +1,6 @@
 ---
 name: BodyLab
 category: Health & Body Metrics · Offline-First
-badge: Personal Project
 period: Dec 2026 – Present
 short_description: "A private body-metrics app that turns height, age, weight,
   waist and activity level into a full picture: BMI with an animated gauge, BMR
@@ -9,7 +8,7 @@ short_description: "A private body-metrics app that turns height, age, weight,
   macros and water targets — with saved history and a trend chart. No account,
   no ads, and data never leaves the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI."
 icon: images/bodylab/bodylab-icon.png
-order: 13
+order: 8
 accent_color: "#171724"
 overview: >
   BodyLab turns five inputs — height, age, weight, waist and activity level —

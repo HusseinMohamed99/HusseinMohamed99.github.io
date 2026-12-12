@@ -1,7 +1,6 @@
 ---
 name: Baddilha (بدّلها)
 category: Barter Marketplace · Arabic & English
-badge: Personal Project
 period: Dec 2026 – Present
 short_description: "A barter app for swapping what you have for what you need:
   post an ad with photos, browse categories, and send a swap request offering
@@ -9,7 +8,7 @@ short_description: "A barter app for swapping what you have for what you need:
   favorites, notifications with an unread counter, and full Arabic (RTL) and
   English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links."
 icon: images/baddilha/icon.svg
-order: 15
+order: 10
 accent_color: "#2B3A8F"
 overview: >
   Baddilha (بدّلها) is a barter marketplace: instead of buying and selling, you
