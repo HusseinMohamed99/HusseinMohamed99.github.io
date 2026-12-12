@@ -32,7 +32,7 @@
   // for performance, CSP compliance, and prevention of flash of unstyled content (FOUC).
 
   function renderCompactCard(p, i, color) {
-    const badgeLabel = p.badge || "Personal Project";
+    const badgeLabel = (p.badge && p.badge !== "Personal Project") ? p.badge : "";
     const badgeIcon = badgeIcons[badgeLabel] || "📱";
     const isBuilding = badgeLabel === "Currently building";
     const isComingSoon = UNRELEASED.includes(p.badge);
@@ -72,7 +72,7 @@
         <span class="proj-x-live">${liveLabel}</span>
       </div>
       <div class="proj-x-body">
-        <div class="proj-x-badge${isNeutralPill ? " is-soon" : ""}">${badgeIcon} ${escapeHtml(badgeLabel)}</div>
+        ${badgeLabel ? `<div class="proj-x-badge${isNeutralPill ? " is-soon" : ""}">${badgeIcon} ${escapeHtml(badgeLabel)}</div>` : ""}
         <div class="proj-x-nm">${escapeHtml(p.name || "")}</div>
         ${metaLine ? `<div class="proj-x-cat">${metaLine}</div>` : ""}
         <p class="proj-x-desc">${escapeHtml(p.short_description || "")}</p>

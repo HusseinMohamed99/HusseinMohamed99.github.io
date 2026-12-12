@@ -1,14 +1,13 @@
 ---
 name: Vaulta (فولتا)
 category: Personal Finance · Offline-First · Bilingual Arabic/English
-badge: Personal Project
 period: Sep 2026 – Present
 short_description: A money and receipt manager that works on the phone without
   an account — accounts and transactions, a receipt vault with on-device
   Arabic/English scanning you review before saving, warranties, bills,
   subscriptions, budgets, goals, debts and reports, in Arabic and English.
 icon: images/vaulta/logo.png
-order: 12
+order: 9
 accent_color: "#334F88"
 overview: >-
   Vaulta (فولتا) is a bilingual personal-finance app that keeps money and

@@ -1,7 +1,7 @@
 ---
 name: 5X Fitness
 category: Fitness & Habit Tracking · Flutter · Firebase
-badge: Personal Project
+badge: Featured Project
 period: Aug 2026 – Sep 2026
 short_description: A bilingual (Arabic/English) fitness companion built on
   Flutter and Firebase — gym attendance streaks, a daily plank habit, workout
@@ -9,7 +9,7 @@ short_description: A bilingual (Arabic/English) fitness companion built on
   InBody figures, and a plain-language privacy screen that exports everything
   the app holds about you.
 icon: images/5x-fitness/logo.png
-order: 3
+order: 4
 accent_color: "#00d4ff"
 overview: >
   5X Fitness is a fitness habit-tracker I'm building end to end on Flutter and
