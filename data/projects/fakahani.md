@@ -3,31 +3,32 @@ name: Fakahani (فاكهاني)
 category: Fruit E-Commerce · Cash on Delivery
 badge: Personal Project
 period: Dec 2026 – Present
-short_description: "A fruit shop in your pocket: a real catalog of fresh fruit
-  ready to order, weekly basket and seasonal offers, Arabic and English with
-  real switching, light and dark themes — and cash on delivery, no card
-  needed. Version 2.0.1 with a signed Android release."
+short_description: "A fruit shop in your pocket, redesigned: smart and voice
+  search, daily deals, buy-again, weekly subscription, loyalty tiers and
+  courier tracking — Arabic and English, light-only, cash on delivery, no
+  card needed. Version 2.1.0 with a signed Android release."
 icon: images/fakahani/icon.svg
 order: 17
 accent_color: "#A21CAF"
 overview: >
-  Fakahani (فاكهاني) brings fresh fruit from the market to your door. A real
-  catalog is ready to order, with the ready-made weekly basket, «قطفة النهاردة»
-  picks and seasonal offers, in Arabic or English with real language switching
-  and light/dark themes.
+  Fakahani (فاكهاني) brings fresh fruit from the market to your door. Version
+  2.1.0 is a full creative redesign: smart and voice search, daily deals,
+  buy-again, a weekly subscription basket, loyalty tiers with referral,
+  recipes, a shared family cart and live courier tracking, in Arabic or
+  English with real language switching and a light-only theme.
 
 
   Payment is cash on delivery — no card needed. Delivery is 60 EGP and free
-  on orders of 1,500 EGP or more unless a coupon is used. The store owner
-  manages products, prices and orders from an in-app admin screen, so the
-  catalog stays real and current.
+  on orders of 1,500 EGP or more unless a coupon is used. The owner runs the
+  store from a strong in-app admin dashboard — banners, delivery zones and a
+  gift mode included — so the catalog stays real and current.
 stats:
-  - number: 2.0.1
+  - number: 2.1.0
     label: Current version with a signed Android release
-  - number: 72.7 MB
+  - number: 74.8 MB
     label: Signed Android APK on GitHub Releases
   - number: ar/en
-    label: Full bilingual UI, light and dark themes
+    label: Full bilingual UI, light-only theme
   - number: "0"
     label: Cards needed — cash on delivery only
 capabilities:
@@ -36,25 +37,26 @@ capabilities:
     description: Fresh fruit with real products and prices, ready to order —
       no placeholder items.
   - icon: 🧺
-    title: Weekly basket & offers
-    description: A ready-made weekly basket, «قطفة النهاردة» daily picks and
-      seasonal offers.
+    title: Daily deals, buy-again & subscription
+    description: Daily deals, one-tap buy-again, a weekly subscription basket,
+      recipes and a shared family cart.
   - icon: 💵
     title: Cash on delivery
     description: Pay at your door, no card needed. Delivery 60 EGP, free on
       orders of 1,500 EGP or more unless a coupon is used.
   - icon: 🛠️
-    title: Owner admin screen
-    description: The store owner edits products, prices and orders inside the
-      app, keeping the catalog current.
-  - icon: 🌙
-    title: Arabic/English, light/dark
-    description: Real language switching with RTL, plus light and dark themes
-      in a magenta market identity.
+    title: Strong admin dashboard
+    description: Products, prices, orders, banners, delivery zones and gift
+      mode — managed in-app, plus live courier tracking for customers.
+  - icon: 🎙️
+    title: Smart & voice search, loyalty
+    description: Search by text or voice, loyalty tiers with referral, real
+      Arabic/English switching with RTL in a light-only magenta identity.
 architecture_text: >
   Built with Flutter, Firebase Auth and Firestore on the free Spark plan, with
-  Remote Config gating versions and Sentry watching crashes. Releases ship as
-  signed APKs through GitHub Releases with CI green before merge.
+  Remote Config gating versions and Sentry watching crashes. 278 tests pass and
+  the release was verified on an emulator; signed APKs ship through GitHub
+  Releases with CI green before merge. Not on any store yet.
 challenges:
   - label: Honesty
     title: A real catalog, no fake stock
