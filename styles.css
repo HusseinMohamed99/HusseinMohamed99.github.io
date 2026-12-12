@@ -2744,3 +2744,23 @@ select:focus-visible,
 .proj-x-icon img{width:100%;height:100%;object-fit:cover;display:block}
 .proj-x-visual{position:relative;overflow:hidden}
 .proj-x-card[data-slug="ahly-1907"] .proj-x-visual::after{content:"";position:absolute;right:-18px;bottom:-34px;width:190px;height:190px;background:url("images/ahly-1907/eagle.svg") center/contain no-repeat;opacity:.55;pointer-events:none}
+
+/* Uniform compact project cards: every card identical small size */
+#proj-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))!important;gap:1rem!important;grid-auto-rows:384px}
+#proj-grid>.proj-x-card{height:384px;min-height:384px}
+.proj-x-visual{height:84px;flex:0 0 84px;padding:.85rem 1rem}
+.proj-x-icon{width:44px;height:44px;border-radius:12px}
+.proj-x-idx{font-size:1.5rem}
+.proj-x-body{padding:1rem 1.05rem 1.05rem}
+.proj-x-badge{min-height:1.05rem;margin-bottom:.35rem}
+.proj-x-nm{font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.proj-x-cat{font-size:.72rem;margin-bottom:.55rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.05rem}
+.proj-x-desc{font-size:.8rem;line-height:1.5;height:calc(1.5em*3);max-height:calc(1.5em*3);flex:0 0 auto;margin-bottom:.7rem}
+.proj-x-tech{flex-wrap:nowrap;overflow:hidden;height:1.45rem;margin-bottom:.8rem}
+.proj-x-tech span{white-space:nowrap}
+.proj-x-links{margin-top:auto;align-content:flex-start}
+.proj-x-links .pl{font-size:.68rem;padding:.34rem .7rem}
+@media (max-width:560px){
+  #proj-grid{grid-template-columns:1fr!important;grid-auto-rows:372px}
+  #proj-grid>.proj-x-card{height:372px;min-height:372px}
+}

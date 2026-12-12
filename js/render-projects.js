@@ -43,7 +43,7 @@
       ? `<img src="${ICON_BASE}${escapeHtml(p.icon)}" alt="${escapeHtml(p.name || '')} icon" ${i < 6 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="width:100%;height:100%;object-fit:contain;border-radius:12px"/>`
       : `<span style="font-family:'Fraunces',serif;font-size:1.3rem;font-weight:700;color:${color}">${escapeHtml((p.name || "?").charAt(0))}</span>`;
 
-    const techTags = (p.tech_tags || []).slice(0, 5).map(t => `<span>${escapeHtml(t.tag || t)}</span>`).join("");
+    const techTags = (p.tech_tags || []).slice(0, 3).map(t => `<span>${escapeHtml(t.tag || t)}</span>`).join("");
 
     const links = p.links || {};
     const storeLinks = [
@@ -72,7 +72,7 @@
         <span class="proj-x-live">${liveLabel}</span>
       </div>
       <div class="proj-x-body">
-        ${badgeLabel ? `<div class="proj-x-badge${isNeutralPill ? " is-soon" : ""}">${badgeIcon} ${escapeHtml(badgeLabel)}</div>` : ""}
+        <div class="proj-x-badge${isNeutralPill ? " is-soon" : ""}">${badgeLabel ? `${badgeIcon} ${escapeHtml(badgeLabel)}` : "&nbsp;"}</div>
         <div class="proj-x-nm">${escapeHtml(p.name || "")}</div>
         ${metaLine ? `<div class="proj-x-cat">${metaLine}</div>` : ""}
         <p class="proj-x-desc">${escapeHtml(p.short_description || "")}</p>
@@ -160,9 +160,6 @@
 
     let html = projects.map((p, i) => {
       const color = p.accent_color || HSM_BLUE;
-      if (p.badge === "Featured Project") {
-        return renderHeroCard(p, p.accent_color || HSM_BLUE);
-      }
       return renderCompactCard(p, i, color);
     }).join("");
 
@@ -175,7 +172,7 @@
         ? `${shippedCount} shipped + ${soonCount} coming soon`
         : `${shippedCount} shipped and counting`;
       html += `
-        <a href="${CASE_BASE}all-projects.html" class="proj-x-card" style="align-items:center;justify-content:center;text-decoration:none;min-height:280px;border:2px dashed var(--border,rgba(0,0,0,.12));background:transparent;box-shadow:none">
+        <a href="${CASE_BASE}all-projects.html" class="proj-x-card" style="align-items:center;justify-content:center;text-decoration:none;border:2px dashed var(--border,rgba(0,0,0,.12));background:transparent;box-shadow:none">
           <div style="text-align:center;padding:2rem">
             <div style="font-size:1.9rem;margin-bottom:.6rem">＋${remaining}</div>
             <div style="font-family:'Fraunces',serif;font-size:1.15rem;font-weight:700;color:var(--text,#111);margin-bottom:.3rem">See all projects</div>
