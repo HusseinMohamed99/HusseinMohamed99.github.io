@@ -83,10 +83,22 @@ architecture_flow:
       explicitly in both languages and themes
 banner: images/shurrly/cover.svg
 mockups:
-  - image: images/shurrly/splash-dark.svg
-    caption: Esteshary splash — dark
-  - image: images/shurrly/splash-light.svg
-    caption: Esteshary splash — light
+  - image: images/shurrly/home.svg
+    caption: Home — earnings and upcoming sessions (Design)
+  - image: images/shurrly/explore.svg
+    caption: Explore — categories and materials (Design)
+  - image: images/shurrly/product.svg
+    caption: Product page — digital material details (Design)
+  - image: images/shurrly/schedule.svg
+    caption: Schedule — booking a live session (Design)
+  - image: images/shurrly/session.svg
+    caption: Live video session (Design)
+  - image: images/shurrly/chat.svg
+    caption: Chat with advisors (Design)
+  - image: images/shurrly/profile.svg
+    caption: Profile and settings (Design)
+  - image: images/shurrly/onboarding.svg
+    caption: Onboarding (Design)
 challenges:
   - label: Two Roles, One App
     title: Advisor and seeker flows without duplicating the app
