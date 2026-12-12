@@ -169,25 +169,25 @@
       const countedProjects = allProjects.filter(p => !EXCLUDED_FROM_COUNT.includes(p.badge));
       const soonCount = countedProjects.filter(p => UNRELEASED.includes(p.badge)).length;
       const shippedCount = countedProjects.length - soonCount;
-      const soonText = soonCount > 0 ? `+ ${soonCount} coming soon` : "and counting";
+      const soonText = soonCount > 0 ? `${shippedCount} shipped + ${soonCount} coming soon` : `${shippedCount} shipped`;
       // One dot per remaining project, in that app's own accent colour
       const dots = allProjects.slice(limit).map(p =>
         `<span style="background:${escapeHtml(p.accent_color || HSM_BLUE)}"></span>`).join("");
       html += `
-        <a href="${CASE_BASE}all-projects.html" class="proj-x-card proj-x-more" style="animation-delay:${limit * 0.05}s" aria-label="See all ${shippedCount} shipped projects">
+        <a href="${CASE_BASE}all-projects.html" class="proj-x-card proj-x-more" style="animation-delay:${limit * 0.05}s" aria-label="See all ${allProjects.length} projects — ${remaining} more">
           <span class="proj-x-more-glow" aria-hidden="true"></span>
           <span class="proj-x-more-top">
             <span class="proj-x-more-kicker">The full collection</span>
             <span class="proj-x-more-idx">${String(limit + 1).padStart(2, "0")}</span>
           </span>
-          <span class="proj-x-more-num">${shippedCount}<span class="proj-x-more-plus">+</span></span>
-          <span class="proj-x-more-label">shipped apps <span class="proj-x-more-soon">${soonText}</span></span>
+          <span class="proj-x-more-num">${remaining}</span>
+          <span class="proj-x-more-label">more projects <span class="proj-x-more-soon">${soonText}</span></span>
           <span class="proj-x-more-dots" aria-hidden="true">${dots}</span>
           <span class="proj-x-more-cta">
             <span>See all projects</span>
             <span class="proj-x-more-arrow" aria-hidden="true">→</span>
           </span>
-          <span class="proj-x-more-sub">${remaining} more to explore — case studies, landings &amp; store links</span>
+          <span class="proj-x-more-sub">${allProjects.length} in total — case studies, landings &amp; store links</span>
         </a>`;
     }
 
