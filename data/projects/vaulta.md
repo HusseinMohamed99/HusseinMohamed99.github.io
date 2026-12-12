@@ -76,6 +76,35 @@ architecture_flow:
   - step: Repositories
   - step: Drift / SQLite + Private File Store
 banner: images/vaulta-فولتا/vaulta-cover-v2.png
+mockups:
+  - image: images/vaulta/01-onboarding-welcome-dark.svg
+    caption: أهلًا بيك في فولتا — بداية بسيطة من غير حساب (ليلي)
+  - image: images/vaulta/02-home-dashboard-dark.svg
+    caption: فلوسك كلها في نظرة — أرصدة وحركات وميزانيات (ليلي)
+  - image: images/vaulta/03-accounts-list-dark.svg
+    caption: كل حساب في مكانه — نقدي وبنكي ومحافظ (ليلي)
+  - image: images/vaulta/04-add-transaction-dark.svg
+    caption: سجّل في ثواني — معاملة جديدة بسرعة (ليلي)
+  - image: images/vaulta/05-receipts-vault-dark.svg
+    caption: خزنة إيصالاتك — كل فاتورة محفوظة وقابلة للبحث (ليلي)
+  - image: images/vaulta/06-receipt-details-dark.svg
+    caption: تفاصيل كل إيصال — بنود وأسعار وضمان (ليلي)
+  - image: images/vaulta/07-budgets-dark.svg
+    caption: ميزانية تحت السيطرة — حدود شهرية وتنبيه (ليلي)
+  - image: images/vaulta/08-reports-dark.svg
+    caption: تقارير بتتكلم عربي — مصروفاتك وصافي فلوسك (ليلي)
+  - image: images/vaulta/01-onboarding-welcome-light.svg
+    caption: أهلًا بيك في فولتا — الوضع الفاتح
+  - image: images/vaulta/02-home-dashboard-light.svg
+    caption: الرئيسية — الوضع الفاتح
+  - image: images/vaulta/03-accounts-list-light.svg
+    caption: الحسابات — الوضع الفاتح
+  - image: images/vaulta/04-add-transaction-light.svg
+    caption: معاملة جديدة — الوضع الفاتح
+  - image: images/vaulta/05-receipts-vault-light.svg
+    caption: خزنة الإيصالات — الوضع الفاتح
+  - image: images/vaulta/06-receipt-details-light.svg
+    caption: تفاصيل الإيصال — الوضع الفاتح
 challenges:
   - label: Exact Money
     title: An amount is never a double
