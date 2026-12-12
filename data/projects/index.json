@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T16:47:41.005Z",
+  "generated": "2026-12-12T16:51:56.382Z",
   "count": 17,
   "projects": [
     {
@@ -754,7 +754,7 @@
       "category": "Free Books · Arabic & English",
       "badge": "Personal Project",
       "period": "Dec 2026 – Present",
-      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.5.2 with optional account and cloud sync, offline downloads of legally free books, and ISBN scanning.",
+      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.7.1 (signed APK) with optional account and cloud sync, offline downloads of legally free books, ISBN scanning, Arabic shelves, reader highlights and notes, reviews, challenges and badges, Goodreads import, home-screen widget, daily quote and text-to-speech.",
       "icon": "images/raff/icon.svg",
       "order": 16,
       "accent_color": "#100B20",
@@ -791,7 +791,7 @@
         "github": "https://github.com/HusseinMohamed99/Raff",
         "live_url": "https://husseinmohamed99.github.io/Raff/"
       },
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "fakahani",
