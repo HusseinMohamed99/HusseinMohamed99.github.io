@@ -1,16 +1,16 @@
 ---
 name: TRIPSO
 category: Travel Planning · Full Redesign
-badge: Featured Project
+badge: Graduation Project
 period: Nov 2024 – Present
-short_description: "Travel companion rebuilt from the ground up: explore 72
+short_description: "My university graduation project, later rebuilt and expanded: explore 72
   cities and 549 real places with real ratings, plan trips day by day or follow
   one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase
   with real data throughout, no invented ratings."
 icon: images/tripso/tripso-icon.png
 order: 3
 accent_color: "#2F5D8A"
-overview: "TRIPSO is a travel companion rebuilt from the ground up: explore 72
+overview: "TRIPSO began as my university graduation project and was later rebuilt and expanded into a full travel companion: explore 72
   cities and 549 real places with real ratings, open a city to see its sights,
   plan trips day by day or follow one of 59 ready plans, search across
   everything, and keep a wishlist for later. The data is real throughout — no
