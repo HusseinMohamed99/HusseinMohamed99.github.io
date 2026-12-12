@@ -280,6 +280,8 @@
   
     <div class="cs-stat"><span class="cs-stat-n">ar/en</span><span class="cs-stat-l">Full bilingual UI, light-only theme</span></div>
   
+    <div class="cs-stat"><span class="cs-stat-n">278</span><span class="cs-stat-l">Passing tests, emulator-verified release</span></div>
+  
     <div class="cs-stat"><span class="cs-stat-n">0</span><span class="cs-stat-l">Cards needed — cash on delivery only</span></div>
   </div>
     </div>
@@ -299,6 +301,10 @@
     <div class="cs-cap"><div class="cs-cap-ico">🛠️</div><div class="cs-cap-tx"><b>Strong admin dashboard</b><p>Products, prices, orders, banners, delivery zones and gift mode — managed in-app, plus live courier tracking for customers.</p></div></div>
   
     <div class="cs-cap"><div class="cs-cap-ico">🎙️</div><div class="cs-cap-tx"><b>Smart &amp; voice search, loyalty</b><p>Search by text or voice, loyalty tiers with referral, real Arabic/English switching with RTL in a light-only magenta identity.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🎁</div><div class="cs-cap-tx"><b>Loyalty tiers, referral &amp; gift mode</b><p>Loyalty tiers with referral rewards, and a gift mode so an order can be sent to someone else — managed from the admin dashboard.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">🚚</div><div class="cs-cap-tx"><b>Courier tracking &amp; delivery zones</b><p>Live courier tracking for the customer, with delivery zones, banners and fees (60 EGP, free from 1,500 EGP without a coupon) controlled by the owner in-app.</p></div></div>
   </div>
   </section>
 
@@ -309,12 +315,81 @@
       <h2 class="cs-h2" style="font-size:1.75rem">How it's built</h2>
       <p>Built with Flutter, Firebase Auth and Firestore on the free Spark plan, with Remote Config gating versions and Sentry watching crashes. 278 tests pass and the release was verified on an emulator; signed APKs ship through GitHub Releases with CI green before merge. Not on any store yet.
 </p>
-      
+      <div class="cs-flow"><span class="cs-flow-step">Flutter UI (ar/en, RTL)</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Firebase Auth</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Firestore catalog &amp; orders</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Admin dashboard &amp; courier tracking</span></div>
       
     </div>
   </div>
 
   
+  <div class="cs-walk">
+    <div class="cs-walk-in">
+      <div class="cs-walk-head">
+        <div>
+          <div class="sec-tag">Walkthrough</div>
+          <div class="cs-walk-title">
+            <h2 class="cs-h2" style="font-size:1.75rem">See it in action</h2>
+            
+          </div>
+        </div>
+        
+      </div>
+      
+      
+      <div class="cs-mockup-grid" data-walk-panel="mockups">
+    <div style="grid-column:1/-1">
+      <img src="../../images/fakahani/cover.svg" alt="Fakahani (فاكهاني) Screenshots Banner" fetchpriority="high" decoding="async" style="width:100%;border-radius:18px;display:block;">
+    </div>
+    <div class="cs-mockup" data-shot="0">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="الرئيسية — عروض اليوم وسلة الأسبوع" data-lightbox-src="../../images/fakahani/ar-home.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/fakahani/ar-home.svg" alt="الرئيسية — عروض اليوم وسلة الأسبوع" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">الرئيسية — عروض اليوم وسلة الأسبوع</span>
+    </div>
+    <div class="cs-mockup" data-shot="1">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="التصنيفات" data-lightbox-src="../../images/fakahani/ar-categories.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/fakahani/ar-categories.svg" alt="التصنيفات" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">التصنيفات</span>
+    </div>
+    <div class="cs-mockup" data-shot="2">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="البحث الذكي والصوتي" data-lightbox-src="../../images/fakahani/ar-search.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/fakahani/ar-search.svg" alt="البحث الذكي والصوتي" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">البحث الذكي والصوتي</span>
+    </div>
+    <div class="cs-mockup" data-shot="3">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="تفاصيل المنتج" data-lightbox-src="../../images/fakahani/ar-details.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/fakahani/ar-details.svg" alt="تفاصيل المنتج" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">تفاصيل المنتج</span>
+    </div>
+    <div class="cs-mockup" data-shot="4">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="سلة التسوق" data-lightbox-src="../../images/fakahani/ar-cart.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/fakahani/ar-cart.svg" alt="سلة التسوق" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">سلة التسوق</span>
+    </div>
+    <div class="cs-mockup" data-shot="5">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="إتمام الطلب — الدفع عند الاستلام" data-lightbox-src="../../images/fakahani/ar-checkout.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/fakahani/ar-checkout.svg" alt="إتمام الطلب — الدفع عند الاستلام" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">إتمام الطلب — الدفع عند الاستلام</span>
+    </div>
+    <div class="cs-mockup" data-shot="6">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="حسابي — الولاء والإحالة" data-lightbox-src="../../images/fakahani/ar-profile.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/fakahani/ar-profile.svg" alt="حسابي — الولاء والإحالة" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">حسابي — الولاء والإحالة</span>
+    </div>
+    <div class="cs-mockup" data-shot="7">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="English home (LTR)" data-lightbox-src="../../images/fakahani/en-home.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/fakahani/en-home.svg" alt="English home (LTR)" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">English home (LTR)</span>
+    </div></div>
+      
+    </div>
+  </div>
 
   
   <section class="cs-challenges">
@@ -322,6 +397,8 @@
     <h2 class="cs-h2" style="font-size:1.75rem;margin-bottom:2rem">Real engineering challenges</h2>
     
     <div class="cs-challenge"><div class="cs-ch-label">Honesty</div><div class="cs-ch-body"><b>A real catalog, no fake stock</b><p>Products and prices are managed by the owner in-app, delivery fees are stated plainly before ordering, and there are no invented ratings — the landing says «لا توجد تقييمات بعد» until real ones exist.</p></div></div>
+  
+    <div class="cs-challenge"><div class="cs-ch-label">Honest storefront</div><div class="cs-ch-body"><b>No fake ratings, no card wall</b><p>The app is not on any store yet and says so plainly — «لا توجد تقييمات بعد» instead of invented stars, cash on delivery instead of a card form, and the signed APK ships through GitHub Releases until a store listing is real.</p></div></div>
   
   </section>
 
@@ -372,7 +449,7 @@
 
 <script src="../../script.js"></script>
 <script src="../../js/hsm-mascot.js"></script>
-<script type="application/json" id="cs-mockups-data">[]</script>
+<script type="application/json" id="cs-mockups-data">[{"image":"images/fakahani/ar-home.svg","caption":"الرئيسية — عروض اليوم وسلة الأسبوع"},{"image":"images/fakahani/ar-categories.svg","caption":"التصنيفات"},{"image":"images/fakahani/ar-search.svg","caption":"البحث الذكي والصوتي"},{"image":"images/fakahani/ar-details.svg","caption":"تفاصيل المنتج"},{"image":"images/fakahani/ar-cart.svg","caption":"سلة التسوق"},{"image":"images/fakahani/ar-checkout.svg","caption":"إتمام الطلب — الدفع عند الاستلام"},{"image":"images/fakahani/ar-profile.svg","caption":"حسابي — الولاء والإحالة"},{"image":"images/fakahani/en-home.svg","caption":"English home (LTR)"}]</script>
 <script src="../../js/cs-interactive.js"></script>
 </body>
 </html>
