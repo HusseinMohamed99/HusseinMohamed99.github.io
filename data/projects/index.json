@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T19:54:39.296Z",
+  "generated": "2026-12-12T20:58:56.508Z",
   "count": 17,
   "projects": [
     {
@@ -162,44 +162,37 @@
       "lastmod": "2026-12-08"
     },
     {
-      "slug": "expense_splitter",
-      "name": "Qisma (قِسمة)",
-      "category": "Shared Expenses · Offline-First · Bilingual Arabic/English",
-      "badge": "Personal Project",
-      "period": "Aug 2026",
-      "short_description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group.",
-      "icon": "images/qisma/logo.svg",
-      "order": 4,
-      "accent_color": "#10b981",
+      "slug": "fakahani",
+      "name": "Fakahani (فاكهاني)",
+      "category": "Fruit E-Commerce · Cash on Delivery",
+      "period": "Dec 2026 – Present",
+      "short_description": "A fruit shop in your pocket, redesigned: smart and voice search, daily deals, buy-again, weekly subscription, loyalty tiers, courier tracking and a full admin dashboard — Arabic and English, light-only, cash on delivery, no card needed. Version 2.1.0 with a signed Android release.",
+      "icon": "images/fakahani/icon.svg",
+      "order": 5,
+      "accent_color": "#A21CAF",
       "tech_tags": [
         {
           "tag": "Flutter"
         },
         {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "GoRouter"
-        },
-        {
-          "tag": "Drift / SQLite"
-        },
-        {
           "tag": "Firebase Auth"
         },
         {
-          "tag": "Cloud Firestore"
+          "tag": "Firestore"
         },
         {
-          "tag": "Cloud Functions"
+          "tag": "Firebase Remote Config"
         },
         {
-          "tag": "gen-l10n"
+          "tag": "Sentry"
+        },
+        {
+          "tag": "GitHub Actions"
         }
       ],
       "links": {
-        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly",
-        "live_url": "https://husseinmohamed99.github.io/apps/qisma/"
+        "github": "https://github.com/HusseinMohamed99/Fakahani",
+        "live_url": "https://husseinmohamed99.github.io/Fakahani/"
       },
       "lastmod": "2026-12-12"
     },
@@ -317,6 +310,47 @@
       "lastmod": "2026-12-08"
     },
     {
+      "slug": "expense_splitter",
+      "name": "Qisma (قِسمة)",
+      "category": "Shared Expenses · Offline-First · Bilingual Arabic/English",
+      "period": "Aug 2026",
+      "short_description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group.",
+      "icon": "images/qisma/logo.svg",
+      "order": 7,
+      "accent_color": "#10b981",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "Riverpod"
+        },
+        {
+          "tag": "GoRouter"
+        },
+        {
+          "tag": "Drift / SQLite"
+        },
+        {
+          "tag": "Firebase Auth"
+        },
+        {
+          "tag": "Cloud Firestore"
+        },
+        {
+          "tag": "Cloud Functions"
+        },
+        {
+          "tag": "gen-l10n"
+        }
+      ],
+      "links": {
+        "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly",
+        "live_url": "https://husseinmohamed99.github.io/apps/qisma/"
+      },
+      "lastmod": "2026-12-12"
+    },
+    {
       "slug": "systempro",
       "name": "SystemPro",
       "category": "Real Estate Marketplace · Valuerythm",
@@ -383,6 +417,49 @@
         "live_url": "https://husseinmohamed99.github.io/apps/systempro/"
       },
       "lastmod": "2026-12-08"
+    },
+    {
+      "slug": "bodylab",
+      "name": "BodyLab",
+      "category": "Health & Body Metrics · Offline-First",
+      "period": "Dec 2026 – Present",
+      "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and data never leaves the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI.",
+      "icon": "images/bodylab/bodylab-icon.png",
+      "order": 8,
+      "accent_color": "#171724",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "flutter_bloc / Cubit"
+        },
+        {
+          "tag": "shared_preferences"
+        },
+        {
+          "tag": "Firebase Remote Config"
+        },
+        {
+          "tag": "Sentry"
+        },
+        {
+          "tag": "share_plus"
+        },
+        {
+          "tag": "flutter_screenutil"
+        },
+        {
+          "tag": "Fastlane"
+        },
+        {
+          "tag": "GitHub Actions"
+        }
+      ],
+      "links": {
+        "live_url": "https://husseinmohamed99.github.io/BodyLab/"
+      },
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "quran-kareem",
@@ -511,6 +588,44 @@
       "lastmod": "2026-12-08"
     },
     {
+      "slug": "baddilha",
+      "name": "Baddilha (بدّلها)",
+      "category": "Barter Marketplace · Arabic & English",
+      "period": "Dec 2026 – Present",
+      "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests with accept, decline and cancel, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links.",
+      "icon": "images/baddilha/icon.svg",
+      "order": 10,
+      "accent_color": "#2B3A8F",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "flutter_bloc / Cubit"
+        },
+        {
+          "tag": "Firebase Auth"
+        },
+        {
+          "tag": "Cloud Firestore"
+        },
+        {
+          "tag": "Cloudinary"
+        },
+        {
+          "tag": "Fastlane"
+        },
+        {
+          "tag": "GitHub Actions"
+        }
+      ],
+      "links": {
+        "github": "https://github.com/HusseinMohamed99/Baddilha",
+        "live_url": "https://husseinmohamed99.github.io/Baddilha/"
+      },
+      "lastmod": "2026-12-12"
+    },
+    {
       "slug": "tripso",
       "name": "TRIPSO",
       "category": "Travel Planning · Full Redesign",
@@ -580,93 +695,13 @@
       "lastmod": "2026-12-08"
     },
     {
-      "slug": "vaulta",
-      "name": "Vaulta (فولتا)",
-      "category": "Personal Finance · Offline-First · Bilingual Arabic/English",
-      "badge": "Personal Project",
-      "period": "Sep 2026 – Present",
-      "short_description": "A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
-      "icon": "images/vaulta/logo.png",
-      "order": 12,
-      "accent_color": "#334F88",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "GoRouter"
-        },
-        {
-          "tag": "Drift / SQLite"
-        },
-        {
-          "tag": "Tesseract OCR"
-        },
-        {
-          "tag": "gen-l10n"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/apps/vaulta/"
-      },
-      "lastmod": "2026-12-12"
-    },
-    {
-      "slug": "bodylab",
-      "name": "BodyLab",
-      "category": "Health & Body Metrics · Offline-First",
-      "badge": "Personal Project",
-      "period": "Dec 2026 – Present",
-      "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and data never leaves the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI.",
-      "icon": "images/bodylab/bodylab-icon.png",
-      "order": 13,
-      "accent_color": "#171724",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "flutter_bloc / Cubit"
-        },
-        {
-          "tag": "shared_preferences"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "share_plus"
-        },
-        {
-          "tag": "flutter_screenutil"
-        },
-        {
-          "tag": "Fastlane"
-        },
-        {
-          "tag": "GitHub Actions"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/BodyLab/"
-      },
-      "lastmod": "2026-12-11"
-    },
-    {
       "slug": "breaking-news-أخبار-دلوقتي",
       "name": "أخبار دلوقتي",
       "category": "Arabic News · Egypt-First",
-      "badge": "Personal Project",
       "period": "2022 – Present",
       "short_description": "Arabic news app that starts with Egypt, then the Arab world and the world: story-circle sections, a live breaking ticker, ranked top stories, and every article opening with a two-line summary. Search, save and share — no ads and no account. Version 2.3.0 (61.1 MB) with «اهتماماتي» personal topics feed.",
       "icon": "images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png",
-      "order": 14,
+      "order": 11,
       "accent_color": "#0B6B4F",
       "tech_tags": [
         {
@@ -707,44 +742,40 @@
         "github": "https://github.com/HusseinMohamed99/Akhbar-Dlwaqti",
         "live_url": "https://husseinmohamed99.github.io/Akhbar-Dlwaqti/"
       },
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
-      "slug": "baddilha",
-      "name": "Baddilha (بدّلها)",
-      "category": "Barter Marketplace · Arabic & English",
+      "slug": "vaulta",
+      "name": "Vaulta (فولتا)",
+      "category": "Personal Finance · Offline-First · Bilingual Arabic/English",
       "badge": "Personal Project",
-      "period": "Dec 2026 – Present",
-      "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests with accept, decline and cancel, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links.",
-      "icon": "images/baddilha/icon.svg",
-      "order": 15,
-      "accent_color": "#2B3A8F",
+      "period": "Sep 2026 – Present",
+      "short_description": "A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
+      "icon": "images/vaulta/logo.png",
+      "order": 12,
+      "accent_color": "#334F88",
       "tech_tags": [
         {
           "tag": "Flutter"
         },
         {
-          "tag": "flutter_bloc / Cubit"
+          "tag": "Riverpod"
         },
         {
-          "tag": "Firebase Auth"
+          "tag": "GoRouter"
         },
         {
-          "tag": "Cloud Firestore"
+          "tag": "Drift / SQLite"
         },
         {
-          "tag": "Cloudinary"
+          "tag": "Tesseract OCR"
         },
         {
-          "tag": "Fastlane"
-        },
-        {
-          "tag": "GitHub Actions"
+          "tag": "gen-l10n"
         }
       ],
       "links": {
-        "github": "https://github.com/HusseinMohamed99/Baddilha",
-        "live_url": "https://husseinmohamed99.github.io/Baddilha/"
+        "live_url": "https://husseinmohamed99.github.io/apps/vaulta/"
       },
       "lastmod": "2026-12-12"
     },
@@ -794,42 +825,6 @@
       "lastmod": "2026-12-12"
     },
     {
-      "slug": "fakahani",
-      "name": "Fakahani (فاكهاني)",
-      "category": "Fruit E-Commerce · Cash on Delivery",
-      "badge": "Personal Project",
-      "period": "Dec 2026 – Present",
-      "short_description": "A fruit shop in your pocket, redesigned: smart and voice search, daily deals, buy-again, weekly subscription, loyalty tiers and courier tracking — Arabic and English, light-only, cash on delivery, no card needed. Version 2.1.0 with a signed Android release.",
-      "icon": "images/fakahani/icon.svg",
-      "order": 17,
-      "accent_color": "#A21CAF",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Firebase Auth"
-        },
-        {
-          "tag": "Firestore"
-        },
-        {
-          "tag": "Firebase Remote Config"
-        },
-        {
-          "tag": "Sentry"
-        },
-        {
-          "tag": "GitHub Actions"
-        }
-      ],
-      "links": {
-        "github": "https://github.com/HusseinMohamed99/Fakahani",
-        "live_url": "https://husseinmohamed99.github.io/Fakahani/"
-      },
-      "lastmod": "2026-12-12"
-    },
-    {
       "slug": "ahly-1907",
       "name": "Ahly 1907 (١٩٠٧ — حكاية الأهلي)",
       "category": "Fan Museum · Club History Archive",
@@ -837,7 +832,7 @@
       "period": "Dec 2026 – Present",
       "short_description": "A digital fan museum for Al Ahly: documented historic matches, legends, trophy vault, stories and quizzes in a red-and-black match-centre identity, Arabic and English. Complete and club-review ready — coming soon, not published yet pending the club's permission.",
       "icon": "images/ahly-1907/icon.svg",
-      "order": 18,
+      "order": 17,
       "accent_color": "#C8102E",
       "tech_tags": [
         {
@@ -859,7 +854,7 @@
           "tag": "Offline-first"
         }
       ],
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     }
   ]
 }
