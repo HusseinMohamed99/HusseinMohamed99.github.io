@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T20:04:55.277Z",
+  "generated": "2026-12-12T15:27:11.399Z",
   "count": 17,
   "projects": [
     {
@@ -799,7 +799,7 @@
       "category": "Fruit E-Commerce · Cash on Delivery",
       "badge": "Personal Project",
       "period": "Dec 2026 – Present",
-      "short_description": "A fruit shop in your pocket: a real catalog of fresh fruit ready to order, weekly basket and seasonal offers, Arabic and English with real switching, light and dark themes — and cash on delivery, no card needed. Version 2.0.1 with a signed Android release.",
+      "short_description": "A fruit shop in your pocket, redesigned: smart and voice search, daily deals, buy-again, weekly subscription, loyalty tiers and courier tracking — Arabic and English, light-only, cash on delivery, no card needed. Version 2.1.0 with a signed Android release.",
       "icon": "images/fakahani/icon.svg",
       "order": 17,
       "accent_color": "#A21CAF",
@@ -827,7 +827,7 @@
         "github": "https://github.com/HusseinMohamed99/Fakahani",
         "live_url": "https://husseinmohamed99.github.io/Fakahani/"
       },
-      "lastmod": "2026-12-11"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "ahly-1907",
