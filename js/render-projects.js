@@ -65,7 +65,7 @@
     ].join("");
 
     return `
-    <div class="proj-x-card" data-slug="${escapeHtml(p.slug||"")}" style="--dot:${color};animation-delay:${i * 0.05}s">
+    <div class="proj-x-card${badgeLabel === "Featured Project" ? " is-featured" : ""}" data-slug="${escapeHtml(p.slug||"")}" style="--dot:${color};animation-delay:${i * 0.05}s">
       <div class="proj-x-visual" style="background:${color};background-image:radial-gradient(circle,rgba(255,255,255,.18) 1px,transparent 1px)">
         <span class="proj-x-idx">${String(i + 1).padStart(2, "0")}</span>
         <div class="proj-x-icon">${iconBox}</div>
@@ -158,11 +158,9 @@
     const showLimited = limit > 0 && allProjects.length > limit;
     const projects = showLimited ? allProjects.slice(0, limit) : allProjects;
 
+    // Every project uses the regular card size (featured ones keep their badge)
     let html = projects.map((p, i) => {
       const color = p.accent_color || HSM_BLUE;
-      if (p.badge === "Featured Project") {
-        return renderHeroCard(p, p.accent_color || HSM_BLUE);
-      }
       return renderCompactCard(p, i, color);
     }).join("");
 
