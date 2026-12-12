@@ -3,20 +3,20 @@ name: Shurrly
 category: Consultation Marketplace · Valuerythm
 badge: Company Project
 period: Nov 2023 – Jul 2024
-short_description: On-demand consultation marketplace built at Valuerythm as
+short_description: On-demand consultation marketplace built and delivered at Valuerythm (2023–2024) as
   two apps — a Client app to discover, book and buy, and an Advisor app to
   manage sessions, materials and earnings — in Arabic and English.
 icon: images/shurrly/icon.svg
 order: 15
 accent_color: "#EF4444"
 overview: >
-  Shurrly (branded Esteshary in the app) is a bilingual consultation
+  Shurrly (branded Esteshary in the app) was a bilingual consultation
   marketplace built in Flutter at Valuerythm over nine months, delivered as
   two apps: a Client app and an Advisor app. In the Client app, seekers
-  discover advisors, book live consultation sessions, and buy digital
-  products — PDF, DOC and video content. In the Advisor app, advisors manage
-  upcoming sessions and booking approvals, publish materials, and track
-  earnings and balance. Both apps share advanced filtering and smart search,
+  could discover advisors, book live consultation sessions, and buy digital
+  products — PDF, DOC and video content. In the Advisor app, advisors managed
+  upcoming sessions and booking approvals, published materials, and tracked
+  earnings and balance. Both apps shared advanced filtering and smart search,
   favorites, chat, live video sessions, light/dark theming, and full
   Arabic/English localization, and were distributed to testers through
   Firebase App Distribution with a GitHub Actions + Fastlane pipeline.
@@ -36,23 +36,23 @@ capabilities:
       separate Advisor app for sessions, materials, earnings and balance.
   - icon: 🗓️
     title: Live Consultation Booking
-    description: Clients browse advisor availability and book scheduled live
-      sessions; advisors approve requests and manage upcoming sessions.
+    description: Clients browsed advisor availability and booked scheduled live
+      sessions; advisors approved requests and managed upcoming sessions.
   - icon: 📄
     title: Digital Products
-    description: Advisors publish PDF, DOC and video materials from the Advisor
-      app; clients buy and open them in-app, including a built-in PDF viewer.
+    description: Advisors published PDF, DOC and video materials from the Advisor
+      app; clients bought and opened them in-app, including a built-in PDF viewer.
   - icon: 🔍
     title: Smart Search & Filtering
     description: Search with recent history, plus advanced filtering by
       category, rating and availability to find the right advisor.
   - icon: 💰
     title: Advisor Earnings & Balance
-    description: The Advisor app surfaces total earnings, available balance
+    description: The Advisor app surfaced total earnings, available balance
       and personal balance alongside upcoming sessions and published materials.
   - icon: ❤️
     title: Favorites
-    description: Save and manage favorite advisors and products for quick
+    description: Saved and managed favorite advisors and products for quick
       return visits.
   - icon: 🌓
     title: Theming & Localization
@@ -64,30 +64,30 @@ capabilities:
       lists stay fast and usable on weak connections.
   - icon: 🚀
     title: Automated Distribution
-    description: GitHub Actions and Fastlane build the app and distribute it
+    description: GitHub Actions and Fastlane built the apps and distributed them
       to internal testers via Firebase App Distribution, with development and
       production flavors.
 architecture_text: >
-  Two Flutter apps — Client and Advisor — share a Clean Architecture core
+  Two Flutter apps — Client and Advisor — shared a Clean Architecture core
   with feature modules for authentication, discovery, sessions, products,
   chat, profile, favorites and settings, each split into data, domain and
-  presentation layers. State management is Bloc/Cubit with HydratedBloc for
-  persisted state, dependencies are wired with get_it, and networking runs
+  presentation layers. State management was Bloc/Cubit with HydratedBloc for
+  persisted state, dependencies were wired with get_it, and networking runs
   on Dio with a Retrofit-generated API client and Freezed models. Secrets
-  are loaded from a .env file, tokens live in secure storage, and builds
+  are loaded from a .env file, tokens lived in secure storage, and builds
   ship in development/production flavors through Fastlane.
 architecture_flow:
-  - step: App initializes Firebase, localization, theming and secure storage,
-      then resolves the saved session before the first frame
-  - step: Dependencies are registered in get_it and cubits are provided above
+  - step: App initialized Firebase, localization, theming and secure storage,
+      then resolved the saved session before the first frame
+  - step: Dependencies were registered in get_it and cubits were provided above
       the app
-  - step: A client or advisor action calls the feature's Cubit, which emits
+  - step: A client or advisor action called the feature's Cubit, which emitted
       a loading state
-  - step: The Cubit calls its repository, which invokes the Retrofit API
+  - step: The Cubit called its repository, which invoked the Retrofit API
       client over Dio with the auth header attached
-  - step: Results map into typed states; paginated lists append pages and
-      cached data paints instantly on return visits
-  - step: BlocBuilder widgets render loading, empty, error and success states
+  - step: Results mapped into typed states; paginated lists appended pages and
+      cached data painted instantly on return visits
+  - step: BlocBuilder widgets rendered loading, empty, error and success states
       explicitly in both languages and themes
 banner: images/shurrly/cover.svg
 mockups:
@@ -110,13 +110,15 @@ mockups:
 challenges:
   - label: Two Apps, One Platform
     title: Client and Advisor apps without duplicating the platform
-    body: "Clients and advisors share discovery, search, chat and live sessions, but diverge on booking versus approvals, buying versus publishing, and earnings. Shurrly ships as two apps — Client and Advisor — over a shared architecture and component core, so shared work is written once while each app only carries its own flows."
+    body: "Clients and advisors shared discovery, search, chat and live sessions, but diverged on booking versus approvals, buying versus publishing, and earnings. Shurrly was delivered as two apps — Client and Advisor — over a shared architecture and component core, so shared work was written once while each app only carried its own flows."
   - label: Honest Scope
     title: Company project, presented as delivered work
-    body: "Shurrly was built over nine months at Valuerythm and distributed to
-      internal testers via Firebase App Distribution. No store listing, rating
-      or download numbers are claimed here — only the product and engineering
-      work that shipped to the company."
+    body: "Shurrly was built over nine months at Valuerythm (Nov 2023 – Jul 2024),
+      delivered to the company, and distributed to internal testers via
+      Firebase App Distribution during development. It was not published on a
+      public store during that period, so no store listing, rating or download
+      numbers are claimed here — only the product and engineering work that was
+      delivered."
 tech_tags:
   - tag: Flutter
   - tag: Bloc / Cubit
