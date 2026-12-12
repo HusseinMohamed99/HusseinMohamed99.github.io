@@ -7,7 +7,7 @@ short_description: "A free-books app built on the Google Books API: browse
   categories on wooden shelves, search with filters, read previews inside the
   app, and keep your own shelf with notes, personal ratings and reading
   progress. Reading goal, streak, book of the day, offline cache and a daily
-  reminder — in Arabic (RTL) and English. Version 2.5.2 with optional account and cloud sync, offline downloads of legally free books, and ISBN scanning."
+  reminder — in Arabic (RTL) and English. Version 2.7.1 (signed APK) with optional account and cloud sync, offline downloads of legally free books, ISBN scanning, Arabic shelves, reader highlights and notes, reviews, challenges and badges, Goodreads import, home-screen widget, daily quote and text-to-speech."
 icon: images/raff/icon.svg
 order: 16
 accent_color: "#100B20"
@@ -23,11 +23,11 @@ overview: >
   goal, a day streak, book of the day, recommendations from your own shelf,
   author books, JSON backup of your shelf, and a daily reading reminder make
   it a complete reading companion — in Arabic RTL or English, with an embedded
-  Google Books preview reader so you never leave the app to sample a book. Version 2.5.2 cleans up search into one filter row with a bottom-sheet for all filters; optional account syncs your shelf across devices (the app works fully without one), legally free books download for offline reading, and ISBN scanning works by camera or manual entry.
+  Google Books preview reader so you never leave the app to sample a book. Optional account syncs your shelf across devices (the app works fully without one), legally free books download for offline reading, and ISBN scanning works by camera or manual entry. Later releases added curated Arabic shelves with Arabic-first results, reader highlights and notes, real reviews, reading challenges, badges and stats, Goodreads import, a home-screen widget, a daily quote and text-to-speech. Version 2.7.1 is the current signed download; a dark-only redesign with a rebuilt Settings screen is merged and pending its signed publish — it is not the download yet.
 stats:
-  - number: 2.5.2
-    label: Current version — cloud sync, offline downloads, ISBN scan
-  - number: "57"
+  - number: 2.7.1
+    label: Current signed version — Arabic shelves, highlights, reviews, TTS
+  - number: "120"
     label: Passing tests across the feature set
   - number: ar/en
     label: Full bilingual UI with real RTL switching
@@ -65,6 +65,18 @@ architecture_text: >
   shimmer placeholders, and nothing is invented where the API returns nothing.
   Firebase Remote Config gates versions, Sentry watches crashes, and releases
   ship through Fastlane and GitHub Actions with CI green before every merge.
+banner: images/raff/cover.svg
+mockups:
+  - image: images/raff/ar-search.svg
+    caption: البحث — كتب جوجل المجانية مع الفلاتر ومسح الرقم الدولي
+  - image: images/raff/ar-details.svg
+    caption: تفاصيل الكتاب — تقييم ومراجعات وقراءة داخل التطبيق
+  - image: images/raff/ar-my-shelf.svg
+    caption: رفّي — رفوفك وملاحظاتك وتقدم القراءة
+  - image: images/raff/en-search.svg
+    caption: Search — English interface with filters
+  - image: images/raff/en-details.svg
+    caption: Book details — English interface
 challenges:
   - label: Honesty
     title: No invented book data
