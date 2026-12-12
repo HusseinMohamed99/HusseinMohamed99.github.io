@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T23:03:20.452Z",
+  "generated": "2026-12-12T23:24:24.009Z",
   "count": 18,
   "projects": [
     {
@@ -666,7 +666,7 @@
       "category": "Real Estate Marketplace · Valuerythm",
       "badge": "Company Project",
       "period": "Aug 2024 – Apr 2025",
-      "short_description": "Bilingual (Arabic/English) real estate marketplace built at Valuerythm for the Saudi market — listings for sale, rent and booking, advanced filters, bilingual location search, and direct agent contact via call or WhatsApp.",
+      "short_description": "Bilingual (Arabic/English) real estate marketplace built and delivered at Valuerythm (2024–2025) for the Saudi market — listings for sale, rent and booking, advanced filters, bilingual location search, and direct agent contact via call or WhatsApp.",
       "icon": "images/systempro/systempro_icon.png",
       "order": 14,
       "accent_color": "#4339F2",
@@ -734,7 +734,7 @@
       "category": "Consultation Marketplace · Valuerythm",
       "badge": "Company Project",
       "period": "Nov 2023 – Jul 2024",
-      "short_description": "On-demand consultation marketplace built at Valuerythm as two apps — a Client app to discover, book and buy, and an Advisor app to manage sessions, materials and earnings — in Arabic and English.",
+      "short_description": "On-demand consultation marketplace built and delivered at Valuerythm (2023–2024) as two apps — a Client app to discover, book and buy, and an Advisor app to manage sessions, materials and earnings — in Arabic and English.",
       "icon": "images/shurrly/icon.svg",
       "order": 15,
       "accent_color": "#EF4444",
