@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T21:01:06.004Z",
+  "generated": "2026-12-12T21:01:49.137Z",
   "count": 17,
   "projects": [
     {
@@ -186,11 +186,11 @@
       "slug": "x_5_fitness",
       "name": "5X Fitness",
       "category": "Fitness & Habit Tracking · Flutter · Firebase",
-      "badge": "Personal Project",
+      "badge": "Featured Project",
       "period": "Aug 2026 – Sep 2026",
       "short_description": "A bilingual (Arabic/English) fitness companion built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
       "icon": "images/5x-fitness/logo.png",
-      "order": 3,
+      "order": 4,
       "accent_color": "#00d4ff",
       "tech_tags": [
         {
@@ -228,7 +228,7 @@
         "live_url": "https://husseinmohamed99.github.io/apps/5x-fitness/",
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness"
       },
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "fakahani",
@@ -394,6 +394,40 @@
       "lastmod": "2026-12-12"
     },
     {
+      "slug": "vaulta",
+      "name": "Vaulta (فولتا)",
+      "category": "Personal Finance · Offline-First · Bilingual Arabic/English",
+      "period": "Sep 2026 – Present",
+      "short_description": "A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
+      "icon": "images/vaulta/logo.png",
+      "order": 9,
+      "accent_color": "#334F88",
+      "tech_tags": [
+        {
+          "tag": "Flutter"
+        },
+        {
+          "tag": "Riverpod"
+        },
+        {
+          "tag": "GoRouter"
+        },
+        {
+          "tag": "Drift / SQLite"
+        },
+        {
+          "tag": "Tesseract OCR"
+        },
+        {
+          "tag": "gen-l10n"
+        }
+      ],
+      "links": {
+        "live_url": "https://husseinmohamed99.github.io/apps/vaulta/"
+      },
+      "lastmod": "2026-12-12"
+    },
+    {
       "slug": "baddilha",
       "name": "Baddilha (بدّلها)",
       "category": "Barter Marketplace · Arabic & English",
@@ -546,41 +580,6 @@
       "links": {
         "github": "https://github.com/HusseinMohamed99/Quran_Kareem",
         "live_url": "https://husseinmohamed99.github.io/Quran_Kareem/"
-      },
-      "lastmod": "2026-12-12"
-    },
-    {
-      "slug": "vaulta",
-      "name": "Vaulta (فولتا)",
-      "category": "Personal Finance · Offline-First · Bilingual Arabic/English",
-      "badge": "Personal Project",
-      "period": "Sep 2026 – Present",
-      "short_description": "A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
-      "icon": "images/vaulta/logo.png",
-      "order": 12,
-      "accent_color": "#334F88",
-      "tech_tags": [
-        {
-          "tag": "Flutter"
-        },
-        {
-          "tag": "Riverpod"
-        },
-        {
-          "tag": "GoRouter"
-        },
-        {
-          "tag": "Drift / SQLite"
-        },
-        {
-          "tag": "Tesseract OCR"
-        },
-        {
-          "tag": "gen-l10n"
-        }
-      ],
-      "links": {
-        "live_url": "https://husseinmohamed99.github.io/apps/vaulta/"
       },
       "lastmod": "2026-12-12"
     },
