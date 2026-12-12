@@ -110,20 +110,28 @@ architecture_flow:
       state; the marketplace cubit also writes its listings to hydrated storage
   - step: BlocBuilder/BlocConsumer widgets rebuild against the state union,
       rendering loading, error, empty, and success cases explicitly
-banner: images/systempro/systempro-cover-v2.png
+banner: images/systempro/systempro-cover-v3.svg
 mockups:
-  - image: images/uploads/real-estate-home.png
-    caption: RealEstate Home
-  - image: images/uploads/favorites.png
-    caption: Favorites
-  - image: images/uploads/filter.png
-    caption: Filter
-  - image: images/uploads/details.png
-    caption: RealEstate Details
-  - image: images/uploads/company-profile.png
-    caption: Company Profile
-  - image: images/uploads/profile.png
-    caption: User Profile
+  - image: images/systempro/design-login-light.svg
+    caption: Log in — Light (Design)
+  - image: images/systempro/design-home-dark.svg
+    caption: Home — Dark (Design)
+  - image: images/systempro/design-results-light.svg
+    caption: Search Results — Light (Design)
+  - image: images/systempro/design-details-dark.svg
+    caption: Property Details — Dark (Design)
+  - image: images/systempro/design-company-light.svg
+    caption: Company Profile — Light (Design)
+  - image: images/systempro/design-favorites-dark.svg
+    caption: Favorites — Dark (Design)
+  - image: images/systempro/design-search-light.svg
+    caption: Search — Light (Design)
+  - image: images/systempro/design-profile-dark.svg
+    caption: Profile — Dark (Design)
+  - image: images/systempro/design-login-dark.svg
+    caption: Log in — Dark (Design)
+  - image: images/systempro/design-home-light.svg
+    caption: Home — Light (Design)
 challenges:
   - label: Pagination
     title: Sorting a cursor-paginated list correctly
