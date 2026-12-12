@@ -444,7 +444,7 @@ ${JSON.stringify(jsonLd, null, 2)}
   <div class="cs-hero">
     ${p.icon ? `<div class="cs-icon"><img src="../../${htmlEscape(p.icon)}" alt="${htmlEscape(p.name)} icon" fetchpriority="high" decoding="async"/></div>` : ""}
     <div>
-      <div class="cs-tag">${htmlEscape(p.badge || "Project")}${p.category ? " · " + htmlEscape(p.category) : ""}${p.period ? " · " + htmlEscape(p.period) : ""}</div>
+      <div class="cs-tag">${[p.badge && p.badge !== "Personal Project" ? p.badge : "", p.category].filter(Boolean).map(htmlEscape).join(" · ")}${p.period ? " · " + htmlEscape(p.period) : ""}</div>
       <h1 class="cs-title">${htmlEscape(p.name || "")}</h1>
     </div>
     <div class="cs-links">${linkButtons}</div>
