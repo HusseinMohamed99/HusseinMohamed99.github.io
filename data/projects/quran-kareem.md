@@ -1,7 +1,6 @@
 ---
 name: Quran Kareem
 category: Quran Reading & Listening · Arabic-First
-badge: Personal Project
 period: Oct 2023 – Present
 short_description: "Arabic-first Quran app, fully redesigned in version 2.1.0:
   mushaf reading with bookmarks and continue-reading, background recitation with
@@ -9,7 +8,7 @@ short_description: "Arabic-first Quran app, fully redesigned in version 2.1.0:
   tafsir, riwayat and videos, plus font-size and theme settings. No account and
   no ads."
 icon: images/quran-kareem/quran-icon.png
-order: 8
+order: 12
 accent_color: "#1E7A5A"
 overview: "Quran Kareem is an Arabic-first Quran companion, fully redesigned in
   version 2.1.0: read the mushaf with bookmarks and continue-reading, listen to

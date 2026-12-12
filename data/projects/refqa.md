@@ -1,9 +1,9 @@
 ---
 name: Refqa (رِفقة)
 category: Islamic Lifestyle · Offline-First · Arabic/English
-badge: Personal Project
+badge: Featured Project
 period: Jul 2026 – Present
-short_description: "Islamic companion with dual-mode Quran reading (604-page
+short_description: "Islamic companion on Google Play with 500+ downloads and a 5.0 rating: dual-mode Quran reading (604-page
   Madani Mushaf), live Qur'an radio, on-device recitation checking, and a
   native Kotlin adhan that fires without launching the app — plus Seerah, the
   99 Names, Hadith and khatm tracking. Bilingual, offline-first, privacy-first."

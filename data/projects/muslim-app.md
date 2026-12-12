@@ -1,13 +1,12 @@
 ---
 name: Muslim App
 category: Islamic Lifestyle · Offline-First
-badge: Personal Project
 period: Sep 2024 – Aug 2025
 short_description: All-in-one Islamic app with Quran, Hadith, Azkar, Zakat
   calculator, and prayer tools. Built with bilingual AR/EN support, light & dark
   themes, and the full Quran and Hadith bundled for offline use.
 icon: images/muslim-app/muslim_icon.png
-order: 9
+order: 16
 accent_color: "#B7935F"
 overview: >
   Muslim App is a cross-platform Flutter app (Android, iOS, plus desktop/web

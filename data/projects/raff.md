@@ -1,7 +1,6 @@
 ---
 name: Raff (رفّ)
 category: Free Books · Arabic & English
-badge: Personal Project
 period: Dec 2026 – Present
 short_description: "A free-books app built on the Google Books API: browse
   categories on wooden shelves, search with filters, read previews inside the
@@ -9,7 +8,7 @@ short_description: "A free-books app built on the Google Books API: browse
   progress. Reading goal, streak, book of the day, offline cache and a daily
   reminder — in Arabic (RTL) and English. Version 2.7.1 (signed APK) with optional account and cloud sync, offline downloads of legally free books, ISBN scanning, Arabic shelves, reader highlights and notes, reviews, challenges and badges, Goodreads import, home-screen widget, daily quote and text-to-speech."
 icon: images/raff/icon.svg
-order: 16
+order: 6
 accent_color: "#100B20"
 overview: >
   Raff (رفّ) is a free-books app powered by the Google Books API. Featured and
