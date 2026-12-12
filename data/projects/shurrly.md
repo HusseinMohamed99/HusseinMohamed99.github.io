@@ -92,21 +92,21 @@ architecture_flow:
 banner: images/shurrly/cover.svg
 mockups:
   - image: images/shurrly/onboarding.svg
-    caption: Client app — Onboarding (Design)
+    caption: Client flow 1/4 — Onboarding (Design)
   - image: images/shurrly/explore.svg
-    caption: Client app — Explore categories and materials (Design)
+    caption: Client flow 2/4 — Explore categories and materials (Design)
   - image: images/shurrly/product.svg
-    caption: Client app — Digital material details (Design)
+    caption: Client flow 3/4 — Digital material details (Design)
   - image: images/shurrly/schedule.svg
-    caption: Client app — Booking a live session (Design)
+    caption: Client flow 4/4 — Booking a live session (Design)
   - image: images/shurrly/session.svg
-    caption: Shared — Live video session (Design)
+    caption: Shared 1/2 — Live video session (Design)
   - image: images/shurrly/chat.svg
-    caption: Shared — Chat (Design)
+    caption: Shared 2/2 — Chat (Design)
   - image: images/shurrly/home.svg
-    caption: Advisor app — Earnings, upcoming sessions and materials (Design)
+    caption: Advisor flow 1/2 — Earnings, upcoming sessions and materials (Design)
   - image: images/shurrly/profile.svg
-    caption: Advisor app — Profile, balance and settings (Design)
+    caption: Advisor flow 2/2 — Profile, balance and settings (Design)
 challenges:
   - label: Two Apps, One Platform
     title: Client and Advisor apps without duplicating the platform

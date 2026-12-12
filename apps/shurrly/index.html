@@ -1,27 +1,168 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shurrly — Esteshary | تطبيق العميل وتطبيق المستشار</title><meta name="description" content="منصة استشارات عند الطلب بتطبيقين: تطبيق للعميل يحجز ويشتري، وتطبيق للمستشار يدير جلساته ومواده وأرباحه.">
-<link rel="icon" type="image/png" href="data:image/png;base64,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"><style>*{box-sizing:border-box}html,body{margin:0;overflow-x:hidden}body{font-family:system-ui,'Segoe UI',Tahoma,sans-serif}img{max-width:100%}.wrap{max-width:1100px;margin:auto;padding:0 20px}.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}.shots figure{margin:0;text-align:center}.shots img{width:100%;border-radius:22px}.btn{display:inline-block;padding:14px 30px;border-radius:14px;font-weight:800;text-decoration:none}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{padding:22px;border-radius:18px}h1{font-size:clamp(38px,7vw,72px);margin:.2em 0}h2{font-size:clamp(26px,4vw,40px)}@media(max-width:480px){.shots{grid-template-columns:repeat(2,1fr);gap:10px}}
-body{background:#0b1026;color:#fff5f5}.hero{padding:70px 0 36px;text-align:center;background:radial-gradient(700px 380px at 50% -60px,rgba(239,68,68,.55),transparent)}
-.hero img.logo{width:104px;height:104px;border-radius:26px}.tag{color:#fca5a5;font-weight:700}.btn{background:#EF4444;color:#fff}.btn.soon{background:#1a1030;border:1px dashed #EF4444}
-.card{background:#141a38;border:1px solid rgba(239,68,68,.35)}section{padding:36px 0}figcaption{color:#fecaca;margin-top:8px;font-size:14px}
-.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.tabs a{padding:10px 22px;border-radius:999px;border:1px solid #EF4444;color:#fff;text-decoration:none;font-weight:800}
-.note{background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.45);border-radius:16px;padding:18px}a{color:#fca5a5}</style></head><body>
-<header class="hero wrap"><img class="logo" src="../../images/shurrly/icon.svg" alt="Shurrly">
-<p class="tag">مشروع شركة · Valuerythm · نوفمبر 2023 – يوليو 2024 · 9 شهور</p><h1>Shurrly · Esteshary</h1>
-<p>منصة استشارات عند الطلب في <strong>تطبيقين</strong>: تطبيق للعميل يكتشف المستشارين ويحجز الجلسات ويشتري المواد الرقمية، وتطبيق للمستشار يدير جلساته ومواده وأرباحه.</p>
-<p><span class="btn soon">التحميل قريبًا</span> <a class="btn" href="../../projects/shurrly/">دراسة الحالة</a></p>
-<p>لا توجد تقييمات بعد — التطبيقان وُزّعا داخليًا على المختبرين عبر Firebase App Distribution.</p>
-<nav class="tabs"><a href="#client">تطبيق العميل</a><a href="#advisor">تطبيق المستشار</a><a href="#shared">الجلسات والمحادثات</a></nav></header>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Shurrly — Esteshary | تطبيق العميل وتطبيق المستشار</title>
+<meta name="description" content="Shurrly (Esteshary): منصة استشارات عند الطلب في تطبيقين — تطبيق للعميل وتطبيق للمستشار. مشروع شركة في Valuerythm."/>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--red:#EF4444;--red2:#F87171;--bg:#0B0F1E;--card:#131A30;--line:#26304F;--txt:#F3F5FB;--mut:#A7B0C6}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--txt);overflow-x:hidden}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+a{color:inherit}
+.hero{position:relative;padding:64px 0 40px;background:radial-gradient(720px 420px at 85% -10%,rgba(239,68,68,.35),transparent 60%),radial-gradient(600px 400px at 5% 0%,rgba(239,68,68,.16),transparent 60%)}
+.badge{display:inline-block;border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:999px;padding:7px 16px;font-size:13px;color:var(--mut)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;margin-top:26px}
+.logo-row{display:flex;align-items:center;gap:16px}
+.logo-row img{width:76px;height:76px;border-radius:20px}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.05;letter-spacing:-.5px}
+h1 .r{color:var(--red)}
+.lead{color:var(--mut);font-size:18px;line-height:1.9;margin-top:16px;max-width:560px}
+.lead b{color:var(--txt)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{border-radius:14px;padding:14px 26px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.soon{background:var(--red);color:#fff;cursor:default}
+.btn.ghost{border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.rate{margin-top:16px;color:var(--mut);font-size:14px}
+.rate .stars{color:#FBBF24;letter-spacing:3px}
+.hero-phones{display:flex;justify-content:center;gap:0}
+.phone{width:min(210px,42vw);border-radius:30px;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.5);background:#000}
+.phone.a{transform:rotate(4deg) translateY(14px);z-index:1}
+.phone.b{transform:rotate(-4deg);margin-inline-start:-34px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:34px 0 6px}
+.app-card{background:linear-gradient(160deg,var(--card),#0E1428);border:1px solid var(--line);border-radius:22px;padding:24px}
+.app-card .tag{color:var(--red2);font-weight:800;font-size:13px;letter-spacing:1px}
+.app-card h3{font-size:24px;margin:8px 0}
+.app-card p{color:var(--mut);line-height:1.85;font-size:15px}
+.tabs{position:sticky;top:12px;z-index:5;display:flex;gap:8px;justify-content:center;margin:38px auto 8px;background:rgba(11,15,30,.85);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;padding:6px;width:fit-content;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{border:0;background:transparent;color:var(--mut);font:inherit;font-weight:700;font-size:15px;padding:10px 22px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.tab.on{background:var(--red);color:#fff}
+section.flow{padding:44px 0 8px}
+.flow-head{text-align:center;max-width:680px;margin:auto}
+.flow-head .k{color:var(--red2);font-weight:800;letter-spacing:1px;font-size:13px}
+.flow-head h2{font-size:clamp(28px,4.5vw,40px);margin:8px 0}
+.flow-head p{color:var(--mut);line-height:1.9}
+.steps{position:relative;max-width:860px;margin:44px auto 0;padding-inline-start:0}
+.steps:before{content:"";position:absolute;top:8px;bottom:8px;inset-inline-start:27px;width:3px;border-radius:3px;background:linear-gradient(var(--red),rgba(239,68,68,.08))}
+.step{position:relative;display:grid;grid-template-columns:56px 1fr 190px;gap:20px;align-items:center;padding:20px 0}
+.num{width:56px;height:56px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;font-size:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px rgba(239,68,68,.18);z-index:1}
+.step .tx h3{font-size:21px;margin-bottom:6px}
+.step .tx p{color:var(--mut);line-height:1.85;font-size:15px}
+.step .tx .who{display:inline-block;margin-top:8px;font-size:12px;font-weight:800;color:var(--red2);border:1px solid rgba(239,68,68,.45);padding:3px 12px;border-radius:999px}
+.step img{width:190px;max-width:100%;border-radius:24px;border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px 0}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.feat .ic{font-size:28px}
+.feat h3{margin:10px 0 6px;font-size:18px}
+.feat p{color:var(--mut);line-height:1.85;font-size:14.5px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;margin:26px 0 54px}
+.info h2{font-size:26px;margin-bottom:16px}
+.info table{width:100%;border-collapse:collapse;font-size:15px}
+.info th,.info td{padding:11px 6px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.info th{color:var(--mut);font-weight:600;width:34%}
+.honest{margin-top:18px;color:var(--mut);line-height:1.95;font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px;text-align:center}
+footer a{color:var(--red2);text-decoration:none;font-weight:700}
+.hide{display:none}
+@media(max-width:820px){
+ .hero-grid{grid-template-columns:1fr}
+ .hero-phones{order:-1}
+ .two,.feats{grid-template-columns:1fr}
+ .step{grid-template-columns:48px 1fr;gap:14px}
+ .num{width:48px;height:48px;font-size:19px}
+ .steps:before{inset-inline-start:23px}
+ .step img{grid-column:2;width:min(230px,72vw)}
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <span class="badge">مشروع شركة · Valuerythm · نوفمبر 2023 – يوليو 2024 · 9 شهور</span>
+ <div class="hero-grid">
+  <div>
+   <div class="logo-row"><img src="../../images/shurrly/icon.svg" alt="أيقونة Shurrly"/><h1>Shurrly<br/><span class="r">Esteshary</span></h1></div>
+   <p class="lead">منصة استشارات عند الطلب في <b>تطبيقين</b>: تطبيق للعميل يكتشف المستشارين ويحجز الجلسات ويشتري المواد الرقمية، وتطبيق للمستشار يدير جلساته ومواده وأرباحه.</p>
+   <div class="cta"><span class="btn soon">التحميل قريبًا</span><a class="btn ghost" href="../../projects/shurrly/">دراسة الحالة</a></div>
+   <p class="rate"><span class="stars">☆☆☆☆☆</span> لا توجد تقييمات بعد — وُزّع التطبيقان داخليًا على المختبرين عبر Firebase App Distribution.</p>
+  </div>
+  <div class="hero-phones">
+   <img class="phone a" src="../../images/shurrly/explore.svg" alt="استكشاف المستشارين — تطبيق العميل"/>
+   <img class="phone b" src="../../images/shurrly/home.svg" alt="رئيسية المستشار والأرباح — تطبيق المستشار"/>
+  </div>
+ </div>
+ <div class="two">
+  <div class="app-card"><div class="tag">CLIENT APP</div><h3>👤 تطبيق العميل</h3><p>يكتشف المستشارين والمواد الرقمية، يحجز جلسة حية في الموعد المناسب، ويشتري مواد PDF وDOC وفيديو من داخل التطبيق.</p></div>
+  <div class="app-card"><div class="tag">ADVISOR APP</div><h3>🎓 تطبيق المستشار</h3><p>يدير طلبات الجلسات ويقبلها، ينشر مواده الرقمية ويبيعها، ويتابع أرباحه ورصيده وملفه من مكان واحد.</p></div>
+ </div>
+</div></header>
+
+<nav class="tabs" aria-label="رحلات التطبيقين">
+ <button class="tab on" data-t="client">رحلة العميل</button>
+ <button class="tab" data-t="advisor">رحلة المستشار</button>
+ <button class="tab" data-t="shared">المشترك</button>
+</nav>
+
 <main class="wrap">
-<section id="client"><h2>تطبيق العميل — Client</h2><p>رحلة العميل بالترتيب: البداية، الاستكشاف، المادة الرقمية، ثم حجز الجلسة.</p>
-<div class="cards"><div class="card"><h3>🔍 اكتشاف وبحث ذكي</h3><p>تصنيفات وفلاتر وبحث للوصول للمستشار المناسب.</p></div>
-<div class="card"><h3>📄 مواد رقمية</h3><p>شراء وفتح مواد PDF وDOC وفيديو داخل التطبيق.</p></div>
-<div class="card"><h3>🗓️ حجز جلسات حية</h3><p>اختيار الموعد المتاح وحجز جلسة مباشرة مع المستشار.</p></div></div><div class="shots"><figure><img loading="lazy" src="../../images/shurrly/onboarding.svg" alt="البداية — تطبيق العميل"><figcaption>البداية — تطبيق العميل</figcaption></figure><figure><img loading="lazy" src="../../images/shurrly/explore.svg" alt="الاستكشاف والمواد — العميل"><figcaption>الاستكشاف والمواد — العميل</figcaption></figure><figure><img loading="lazy" src="../../images/shurrly/product.svg" alt="صفحة المادة الرقمية — العميل"><figcaption>صفحة المادة الرقمية — العميل</figcaption></figure><figure><img loading="lazy" src="../../images/shurrly/schedule.svg" alt="حجز جلسة — العميل"><figcaption>حجز جلسة — العميل</figcaption></figure></div></section>
-<section id="shared"><h2>الجلسات والمحادثات — مشتركة بين التطبيقين</h2><div class="shots"><figure><img loading="lazy" src="../../images/shurrly/session.svg" alt="الجلسة المرئية المباشرة — مشتركة"><figcaption>الجلسة المرئية المباشرة — مشتركة</figcaption></figure><figure><img loading="lazy" src="../../images/shurrly/chat.svg" alt="المحادثات — مشتركة"><figcaption>المحادثات — مشتركة</figcaption></figure></div></section>
-<section id="advisor"><h2>تطبيق المستشار — Advisor</h2><p>لوحة المستشار: الأرباح والرصيد، الجلسات القادمة وقبولها، المواد المنشورة، والملف والإعدادات.</p>
-<div class="cards"><div class="card"><h3>💰 الأرباح والرصيد</h3><p>متابعة إجمالي الأرباح والرصيد المتاح والشخصي.</p></div>
-<div class="card"><h3>✅ إدارة الجلسات</h3><p>قبول طلبات الجلسات القادمة أو رفضها ومتابعتها.</p></div>
-<div class="card"><h3>📚 نشر المواد</h3><p>نشر مواد رقمية وبيعها للعملاء داخل المنصة.</p></div></div><div class="shots"><figure><img loading="lazy" src="../../images/shurrly/home.svg" alt="الرئيسية والأرباح والجلسات القادمة — المستشار"><figcaption>الرئيسية والأرباح والجلسات القادمة — المستشار</figcaption></figure><figure><img loading="lazy" src="../../images/shurrly/profile.svg" alt="الملف والرصيد والإعدادات — المستشار"><figcaption>الملف والرصيد والإعدادات — المستشار</figcaption></figure></div></section>
-<section><h2>بيانات التطبيق — بكل وضوح</h2><div class="note"><p>الشركة: Valuerythm · المدة: 9 شهور (نوفمبر 2023 – يوليو 2024) · تطبيقان: عميل ومستشار · اللغات: العربية والإنجليزية · الثيم: فاتح وغامق.</p>
-<p>شاشات التصميم مأخوذة من ملف Figma ومسماة Design في دراسة الحالة. لا يوجد رابط متجر عام ولا تقييمات أو أرقام تحميل معلنة، وزر التحميل «قريبًا» لهذا السبب.</p></div></section></main>
-<footer class="wrap" style="padding:30px 20px"><a href="../../">كل المشاريع</a> · <a href="../../projects/shurrly/">دراسة حالة Shurrly</a></footer></body></html>
+<section class="flow" id="flow-client">
+ <div class="flow-head"><div class="k">CLIENT FLOW</div><h2>رحلة العميل خطوة بخطوة</h2><p>من أول فتح للتطبيق لحد الجلسة الحية — أربع خطوات واضحة في تطبيق العميل.</p></div>
+ <div class="steps">
+  <div class="step"><div class="num">1</div><div class="tx"><h3>البداية والتعريف</h3><p>شاشات بداية تعرّف العميل بالمنصة وفكرة الاستشارات عند الطلب قبل ما يبدأ.</p><span class="who">تطبيق العميل</span></div><img src="../../images/shurrly/onboarding.svg" alt="البداية — تطبيق العميل" loading="lazy"/></div>
+  <div class="step"><div class="num">2</div><div class="tx"><h3>الاستكشاف والبحث الذكي</h3><p>تصنيفات وفلاتر وبحث للوصول للمستشار أو المادة المناسبة بسرعة.</p><span class="who">تطبيق العميل</span></div><img src="../../images/shurrly/explore.svg" alt="الاستكشاف والمواد — تطبيق العميل" loading="lazy"/></div>
+  <div class="step"><div class="num">3</div><div class="tx"><h3>صفحة المادة الرقمية</h3><p>تفاصيل المادة قبل الشراء، وفتح مواد PDF وDOC وفيديو داخل التطبيق بعد الشراء.</p><span class="who">تطبيق العميل</span></div><img src="../../images/shurrly/product.svg" alt="صفحة المادة الرقمية — تطبيق العميل" loading="lazy"/></div>
+  <div class="step"><div class="num">4</div><div class="tx"><h3>حجز جلسة حية</h3><p>اختيار الموعد المتاح من جدول المستشار وحجز جلسة مباشرة معه.</p><span class="who">تطبيق العميل</span></div><img src="../../images/shurrly/schedule.svg" alt="حجز جلسة — تطبيق العميل" loading="lazy"/></div>
+ </div>
+</section>
+
+<section class="flow hide" id="flow-advisor">
+ <div class="flow-head"><div class="k">ADVISOR FLOW</div><h2>رحلة المستشار خطوة بخطوة</h2><p>لوحة المستشار من الأرباح والجلسات القادمة لحد الرصيد والإعدادات.</p></div>
+ <div class="steps">
+  <div class="step"><div class="num">1</div><div class="tx"><h3>الرئيسية والأرباح</h3><p>إجمالي الأرباح والجلسات القادمة والمواد المنشورة في نظرة واحدة، مع قبول طلبات الجلسات أو رفضها.</p><span class="who">تطبيق المستشار</span></div><img src="../../images/shurrly/home.svg" alt="الرئيسية والأرباح والجلسات القادمة — تطبيق المستشار" loading="lazy"/></div>
+  <div class="step"><div class="num">2</div><div class="tx"><h3>نشر المواد وبيعها</h3><p>المستشار ينشر مواد رقمية — PDF وDOC وفيديو — ويبيعها للعملاء داخل المنصة.</p><span class="who">تطبيق المستشار</span></div><img src="../../images/shurrly/product.svg" alt="المادة الرقمية المنشورة — تطبيق المستشار" loading="lazy"/></div>
+  <div class="step"><div class="num">3</div><div class="tx"><h3>الملف والرصيد والإعدادات</h3><p>الرصيد المتاح والشخصي، بيانات الملف، وإعدادات الحساب في مكان واحد.</p><span class="who">تطبيق المستشار</span></div><img src="../../images/shurrly/profile.svg" alt="الملف والرصيد والإعدادات — تطبيق المستشار" loading="lazy"/></div>
+ </div>
+</section>
+
+<section class="flow hide" id="flow-shared">
+ <div class="flow-head"><div class="k">SHARED</div><h2>المشترك بين التطبيقين</h2><p>الجلسة والمحادثة بتربط العميل بالمستشار بعد الحجز.</p></div>
+ <div class="steps">
+  <div class="step"><div class="num">1</div><div class="tx"><h3>الجلسة المرئية المباشرة</h3><p>الجلسة الحية بين العميل والمستشار في الموعد المحجوز.</p><span class="who">مشترك</span></div><img src="../../images/shurrly/session.svg" alt="الجلسة المرئية المباشرة — مشتركة" loading="lazy"/></div>
+  <div class="step"><div class="num">2</div><div class="tx"><h3>المحادثات</h3><p>تواصل مباشر بين العميل والمستشار قبل الجلسة وبعدها.</p><span class="who">مشترك</span></div><img src="../../images/shurrly/chat.svg" alt="المحادثات — مشتركة" loading="lazy"/></div>
+ </div>
+</section>
+
+<div class="feats">
+ <div class="feat"><div class="ic">🔍</div><h3>اكتشاف وبحث ذكي</h3><p>تصنيفات وفلاتر وبحث يوصل العميل للمستشار المناسب.</p></div>
+ <div class="feat"><div class="ic">🗓️</div><h3>حجز جلسات حية</h3><p>مواعيد متاحة وحجز مباشر، والمستشار يقبل أو يرفض من تطبيقه.</p></div>
+ <div class="feat"><div class="ic">💰</div><h3>أرباح ورصيد</h3><p>المستشار يتابع أرباحه ورصيده المتاح والشخصي أول بأول.</p></div>
+ <div class="feat"><div class="ic">📚</div><h3>مواد رقمية</h3><p>شراء وفتح مواد PDF وDOC وفيديو داخل التطبيق.</p></div>
+ <div class="feat"><div class="ic">🌍</div><h3>عربي / English</h3><p>ثنائي اللغة مع دعم RTL، وثيم فاتح وغامق.</p></div>
+ <div class="feat"><div class="ic">👥</div><h3>حسابات حسب الدور</h3><p>تجربة مختلفة تمامًا للعميل والمستشار، كل واحد في تطبيقه.</p></div>
+</div>
+
+<section class="info">
+ <h2>بيانات التطبيق — بكل وضوح</h2>
+ <table>
+  <tr><th>الشركة</th><td>Valuerythm — مشروع شركة</td></tr>
+  <tr><th>فترة التطوير</th><td>نوفمبر 2023 – يوليو 2024 (9 شهور)</td></tr>
+  <tr><th>التطبيقات</th><td>تطبيقان: العميل Client والمستشار Advisor</td></tr>
+  <tr><th>اللغات والثيم</th><td>العربية والإنجليزية · فاتح وغامق</td></tr>
+  <tr><th>التقييمات</th><td>لا توجد تقييمات بعد</td></tr>
+  <tr><th>التحميل</th><td>قريبًا — لا يوجد رابط متجر عام</td></tr>
+ </table>
+ <p class="honest">Shurrly مشروع شركة طوّره حسين محمد أثناء شغله في Valuerythm، ووُزّع التطبيقان داخليًا على المختبرين عبر Firebase App Distribution، فمفيش رابط تحميل عام ولا أرقام تحميل أو تقييمات معلنة. الشاشات المعروضة من ملف تصميم Figma ومسماة Design في دراسة الحالة.</p>
+</section>
+</main>
+<footer><div class="wrap">Shurrly — مشروع طوّره حسين محمد · <a href="../../">كل المشاريع</a> · <a href="../../projects/shurrly/">دراسة حالة Shurrly</a></div></footer>
+<script>
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+ ['client','advisor','shared'].forEach(function(k){document.getElementById('flow-'+k).classList.toggle('hide',k!==b.dataset.t)});
+ document.getElementById('flow-'+b.dataset.t).scrollIntoView({behavior:'smooth',block:'start'});
+})});
+</script>
+</body>
+</html>
