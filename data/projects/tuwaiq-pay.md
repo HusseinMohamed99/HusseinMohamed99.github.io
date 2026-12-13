@@ -14,8 +14,9 @@ accent_color: "#1D5CFF"
 overview: >
   Tuwaiq Pay is a production fintech app used by real merchants across Saudi
   Arabia to manage invoicing, accept in-person and card payments, and track
-  transactions. I owned the mobile stack end to end — from the Clean Architecture
-  foundation to the pipeline that ships builds to the App Store and Google Play.
+  transactions. From September 2025 to September 2026 I owned the mobile stack end to end —
+  from the Clean Architecture foundation to the pipeline that shipped builds
+  to the App Store and Google Play.
 
 
   The app integrates three payment providers (NearPay NFC tap-to-pay, HyperPay, and Geidea) behind a single interface, so merchants can accept payments however their customers pay, without the app ever feeling like three different apps stitched together.
@@ -23,7 +24,7 @@ stats:
   - number: "3"
     label: Payment providers unified behind one interface
   - number: Live
-    label: Shipping on both App Store & Google Play
+    label: Live on the App Store & Google Play
   - number: AR / EN
     label: Full bilingual merchant experience
 capabilities:
@@ -50,8 +51,9 @@ capabilities:
       with easy_localization.
   - icon: 🚀
     title: CI/CD to both stores
-    description: GitHub Actions + Fastlane build, sign, and ship Dev/UAT/Prod
-      flavors to Firebase App Distribution and TestFlight automatically.
+    description: I set up GitHub Actions + Fastlane to build, sign, and ship
+      Dev/UAT/Prod flavors to Firebase App Distribution and TestFlight
+      automatically.
 challenges:
   - label: Strategy Pattern
     title: Adding a third payment provider without a third UI
@@ -108,20 +110,20 @@ architecture_flow:
   - step: Data (Dio + DTOs)
   - step: NearPay / HyperPay / Geidea SDKs
 mockups:
+  - image: images/tuwaiq-pay/24.jpg
+    caption: Business Registration
   - image: images/tuwaiq-pay/18.jpg
     caption: Select Payment Methods
   - image: images/tuwaiq-pay/19.jpg
     caption: Payment Links & Invoices
+  - image: images/tuwaiq-pay/23.jpg
+    caption: Transactions
+  - image: images/tuwaiq-pay/22.jpg
+    caption: Refunds
   - image: images/tuwaiq-pay/20.jpg
     caption: Manage Sub-Accounts
   - image: images/tuwaiq-pay/21.jpg
     caption: Manage Bank Accounts
-  - image: images/tuwaiq-pay/22.jpg
-    caption: Refunds
-  - image: images/tuwaiq-pay/23.jpg
-    caption: Transactions
-  - image: images/tuwaiq-pay/24.jpg
-    caption: Business Registration
 links:
   app_store: https://apps.apple.com/sa/app/tuwaiq-pay/id6745802564
   google_play: https://play.google.com/store/apps/details?id=com.tuwaiq.tuwaiq_pay

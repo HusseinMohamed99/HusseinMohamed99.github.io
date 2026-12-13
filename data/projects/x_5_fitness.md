@@ -3,8 +3,8 @@ name: 5X Fitness
 category: Fitness & Habit Tracking · Flutter · Firebase
 badge: Featured Project
 period: Aug 2026 – Oct 2026
-short_description: A bilingual (Arabic/English) fitness companion built on
-  Flutter and Firebase — gym attendance streaks, a daily plank habit, workout
+short_description: A bilingual (Arabic/English) fitness companion on Google Play,
+  built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout
   logging against a 42-exercise reference library, body progress charted against
   InBody figures, and a plain-language privacy screen that exports everything
   the app holds about you.
@@ -12,8 +12,8 @@ icon: images/5x-fitness/logo.png
 order: 4
 accent_color: "#00d4ff"
 overview: >
-  5X Fitness is a fitness habit-tracker I'm building end to end on Flutter and
-  Firebase — gym attendance, a daily plank habit, workout logging, and body
+  5X Fitness is a fitness habit-tracker I built end to end on Flutter and
+  Firebase, live on Google Play — gym attendance, a daily plank habit, workout logging, and body
   progress, all bilingual from day one. It's not a workout-video app; it's built
   around the boring, high-leverage habits that actually compound: did you show
   up, did you log the set, is the plank target still climbing.

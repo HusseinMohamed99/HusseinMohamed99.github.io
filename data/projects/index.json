@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T23:39:32.124Z",
+  "generated": "2026-12-12T23:46:10.559Z",
   "count": 18,
   "projects": [
     {
@@ -54,7 +54,7 @@
         "app_store": "https://apps.apple.com/sa/app/tuwaiq-pay/id6745802564",
         "google_play": "https://play.google.com/store/apps/details?id=com.tuwaiq.tuwaiq_pay"
       },
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "refqa",
@@ -62,7 +62,7 @@
       "category": "Islamic Lifestyle · Offline-First · Arabic/English",
       "badge": "Featured Project",
       "period": "Jul 2026 – Present",
-      "short_description": "Islamic companion on Google Play with 500+ downloads and a 5.0 rating: dual-mode Quran reading (604-page Madani Mushaf), live Qur'an radio, on-device recitation checking, and a native Kotlin adhan that fires without launching the app — plus Seerah, the 99 Names, Hadith and khatm tracking. Bilingual, offline-first, privacy-first.",
+      "short_description": "Islamic companion on Google Play (v1.0.8) with 500+ downloads and a 5.0 rating from 11 reviews: dual-mode Quran reading (604-page Madani Mushaf), live Qur'an radio, on-device recitation checking, and a native Kotlin adhan that fires without launching the app — plus Seerah, the 99 Names, Hadith and khatm tracking. Bilingual, offline-first, privacy-first.",
       "icon": "images/refqa-رِفقة/play_store_icon_512.png",
       "order": 2,
       "accent_color": "#2d6e96",
@@ -188,7 +188,7 @@
       "category": "Fitness & Habit Tracking · Flutter · Firebase",
       "badge": "Featured Project",
       "period": "Aug 2026 – Oct 2026",
-      "short_description": "A bilingual (Arabic/English) fitness companion built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
+      "short_description": "A bilingual (Arabic/English) fitness companion on Google Play, built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
       "icon": "images/5x-fitness/logo.png",
       "order": 4,
       "accent_color": "#00d4ff",

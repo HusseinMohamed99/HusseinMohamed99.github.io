@@ -10,11 +10,18 @@ short_description: "My university graduation project, later rebuilt and expanded
 icon: images/tripso/tripso-icon.png
 order: 3
 accent_color: "#2F5D8A"
-overview: "TRIPSO began as my university graduation project and was later rebuilt and expanded into a full travel companion: explore 72
+overview: "TRIPSO began as my university graduation project (Nov 2022 – Jul 2023)
+  and was later rebuilt and expanded into a full travel companion: explore 72
   cities and 549 real places with real ratings, open a city to see its sights,
   plan trips day by day or follow one of 59 ready plans, search across
   everything, and keep a wishlist for later. The data is real throughout — no
-  invented ratings or prices."
+  invented ratings or prices. The downloadable Android build is v2.1.0,
+  distributed directly via GitHub Releases and signed with a debug key rather
+  than a release keystore — stated plainly on the landing page. A further
+  expansion (Arabic/English bilingual UI with full RTL, local notifications,
+  global search with share and offline support, a guided tour, on-device photo
+  identification, plan ideas, and a digital passport) is merged in the
+  repository and ships with the next signed release."
 stats:
   - number: "72"
     label: Cities to explore
@@ -98,7 +105,7 @@ challenges:
   - label: Dependency Migration
     title: Carrying a 2022 codebase onto a modern Dart / Firebase toolchain
     body: "The app was originally written against an older Dart and Firebase
-      toolchain and sat untouched for most of 2024. A major migration commit
+      toolchain and sat untouched after graduation. A major migration commit
       moved the SDK constraint forward and jumped every Firebase package,
       flutter_bloc, http, image_picker and image_cropper to their current major
       versions. The real work was in the fallout: 13 \"if not mounted, return\"

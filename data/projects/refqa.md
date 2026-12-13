@@ -3,7 +3,7 @@ name: Refqa (رِفقة)
 category: Islamic Lifestyle · Offline-First · Arabic/English
 badge: Featured Project
 period: Jul 2026 – Present
-short_description: "Islamic companion on Google Play with 500+ downloads and a 5.0 rating: dual-mode Quran reading (604-page
+short_description: "Islamic companion on Google Play (v1.0.8) with 500+ downloads and a 5.0 rating from 11 reviews: dual-mode Quran reading (604-page
   Madani Mushaf), live Qur'an radio, on-device recitation checking, and a
   native Kotlin adhan that fires without launching the app — plus Seerah, the
   99 Names, Hadith and khatm tracking. Bilingual, offline-first, privacy-first."
@@ -19,7 +19,7 @@ overview: >
   UI, and a user's location and recitation audio can never leave their device.
 
 
-  I own the full stack: the Flutter/Riverpod app layer, a custom native Kotlin pipeline for unattended background adhan playback, and every architectural decision around privacy, offline resilience, and real-device verification. Since the first release, the app has grown to cover the Prophet's ﷺ Seerah and lineage, the Ten Promised Paradise, the 99 Names of Allah, live Qur'an radio, and per-prayer alert styles — each shipped with the same bar: real-device verification, not just code review.
+  I built and own the full stack: the Flutter/Riverpod app layer, a custom native Kotlin pipeline for unattended background adhan playback, and every architectural decision around privacy, offline resilience, and real-device verification. Since the first release, the app has grown to cover the Prophet's ﷺ Seerah and lineage, the Ten Promised Paradise, the 99 Names of Allah, live Qur'an radio, and per-prayer alert styles — each shipped with the same bar: real-device verification, not just code review.
 stats:
   - number: "604"
     label: Page Mushaf renderer with authentic RTL page-turn
@@ -105,34 +105,34 @@ banner: images/refqa-رِفقة/refqa_cover.png
 mockups:
   - image: images/refqa-رِفقة/rifqa_01_home.png
     caption: الصفحة الرئيسية
+  - image: images/refqa-رِفقة/rifqa_06_quran.png
+    caption: القرآن الكريم
+  - image: images/refqa-رِفقة/rifqa_07_tafsir.png
+    caption: تفسير القرآن
   - image: images/refqa-رِفقة/rifqa_02_tasmee.png
     caption: تسميع
   - image: images/refqa-رِفقة/rifqa_05_qibla_times.png
-    caption: القبلة
-  - image: images/refqa-رِفقة/rifqa_10_tasbih.png
-    caption: تسبيح
-  - image: images/refqa-رِفقة/rifqa_15_achievements.png
-    caption: الإنجازات
-  - image: images/refqa-رِفقة/rifqa_07_tafsir.png
-    caption: تفسير القرآن
-  - image: images/refqa-رِفقة/rifqa_11_hadith.png
-    caption: الأحاديث النبوية
-  - image: images/refqa-رِفقة/rifqa_06_quran.png
-    caption: القرآن الكريم
-  - image: images/refqa-رِفقة/rifqa_09_radio.png
-    caption: الراديو
+    caption: القبلة ومواقيت الصلاة
   - image: images/refqa-رِفقة/rifqa_04_azkar.png
     caption: الأذكار
-  - image: images/refqa-رِفقة/rifqa_03_more.png
-    caption: المزيد
+  - image: images/refqa-رِفقة/rifqa_10_tasbih.png
+    caption: تسبيح
+  - image: images/refqa-رِفقة/rifqa_11_hadith.png
+    caption: الأحاديث النبوية
+  - image: images/refqa-رِفقة/rifqa_09_radio.png
+    caption: راديو القرآن
+  - image: images/refqa-رِفقة/rifqa_08_qurra.png
+    caption: القرّاء
   - image: images/refqa-رِفقة/rifqa_12_seerah.png
     caption: السيرة النبوية
-  - image: images/refqa-رِفقة/rifqa_08_qurra.png
-    caption: القرأ
   - image: images/refqa-رِفقة/rifqa_13_asharah.png
     caption: العشرة المبشرون بالجنة
   - image: images/refqa-رِفقة/rifqa_14_asmaa.png
-    caption: أسماء الله الحسني
+    caption: أسماء الله الحسنى
+  - image: images/refqa-رِفقة/rifqa_15_achievements.png
+    caption: الإنجازات
+  - image: images/refqa-رِفقة/rifqa_03_more.png
+    caption: المزيد
 challenges:
   - label: Android Resource Shrinking
     title: Notification sounds worked in debug, went silent in release
