@@ -5,7 +5,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title id="page-title">Vaulta (فولتا) — Case Study | Hussein Mohamed</title>
-<meta name="description" content="A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
+<meta name="description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN/biometric lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
 <link rel="canonical" href="https://husseinmohamed99.github.io/projects/vaulta/"/>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg"/>
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png"/>
@@ -13,7 +13,7 @@
 
 <meta property="og:type" content="article"/>
 <meta property="og:title" content="Vaulta (فولتا) — Case Study | Hussein Mohamed"/>
-<meta property="og:description" content="A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
+<meta property="og:description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN/biometric lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
 <meta property="og:url" content="https://husseinmohamed99.github.io/projects/vaulta/"/>
 <meta property="og:image" content="https://husseinmohamed99.github.io/images/og/vaulta.png"/>
 <meta property="og:image:width" content="1200"/>
@@ -22,7 +22,7 @@
 
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Vaulta (فولتا) — Case Study | Hussein Mohamed"/>
-<meta name="twitter:description" content="A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
+<meta name="twitter:description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN/biometric lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
 <meta name="twitter:image" content="https://husseinmohamed99.github.io/images/og/vaulta.png"/>
 
 <script type="application/ld+json">
@@ -30,7 +30,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Vaulta (فولتا)",
-  "description": "A money and receipt manager that works on the phone without an account — accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranties, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
+  "description": "Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN/biometric lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "iOS, Android",
   "author": {
@@ -270,14 +270,14 @@
     <div class="cs-overview">
       <div>
         <div class="cs-h2">Overview</div>
-        <p>Vaulta (فولتا) is a bilingual personal-finance app that keeps money and receipts together on the phone. Accounts and transactions, budgets, savings goals, debts and subscriptions sit beside a receipt vault with on-device Arabic and English scanning, itemized splits, and warranty and bill tracking with reminders. Reports cover spending, net worth and cash flow, and the whole app mirrors between Arabic RTL and English LTR.<br><br>The app works without an account: there is no server behind it, cloud sync is switched off, and backups and exports are files you save and restore yourself. Vaulta is built offline-first, so your money data never leaves your phone.</p>
+        <p>Vaulta (فولتا) is a bilingual personal-finance app that keeps money and receipts together on the phone. Accounts and transactions, budgets, savings goals, debts and subscriptions sit beside a receipt vault with on-device Arabic and English scanning, itemized splits, and warranty and bill tracking with reminders. Reports cover spending, net worth and cash flow, and the whole app mirrors between Arabic RTL and English LTR.<br><br>Version 2.0.0 encrypts the whole database (AES-256) with the key held in secure storage, and adds an app lock (PIN or biometrics), a step-by-step warranty-claim assistant with reminders 30, 7 and 1 day before expiry, a subscription audit that flags duplicate or forgotten subscriptions, and price memory that shows how an item's price moved across your old receipts.<br><br>The app works without an account: there is no server behind it, cloud sync is switched off, and backups and exports are files you save and restore yourself. Vaulta is built offline-first, so your money data never leaves your phone.</p>
       </div>
       <div class="cs-stats">
     <div class="cs-stat"><span class="cs-stat-n">0</span><span class="cs-stat-l">Floating-point numbers in money math — every amount is checked integer minor units</span></div>
   
-    <div class="cs-stat"><span class="cs-stat-n">16</span><span class="cs-stat-l">Local database schema versions so far, each migrated in place, never silently recreated</span></div>
+    <div class="cs-stat"><span class="cs-stat-n">v23</span><span class="cs-stat-l">Current encrypted database schema, migrated in place at every step, never silently recreated</span></div>
   
-    <div class="cs-stat"><span class="cs-stat-n">AR / EN</span><span class="cs-stat-l">The whole app in both languages, RTL and LTR, captured light and dark on Android and iOS</span></div>
+    <div class="cs-stat"><span class="cs-stat-n">AR / EN</span><span class="cs-stat-l">The whole app in both languages, RTL and LTR, in light and dark themes</span></div>
   </div>
     </div>
   </div>
@@ -287,15 +287,19 @@
     <div class="sec-tag">Core Capabilities</div>
     <h2 class="cs-h2" style="font-size:1.75rem;margin-bottom:2rem">What the app does</h2>
     <div class="cs-cap-grid">
+    <div class="cs-cap"><div class="cs-cap-ico">🔐</div><div class="cs-cap-tx"><b>Encrypted database &amp; app lock</b><p>The full database is encrypted with AES-256 and its key lives in secure storage; the app itself locks behind a PIN or your fingerprint.</p></div></div>
+  
     <div class="cs-cap"><div class="cs-cap-ico">🧾</div><div class="cs-cap-tx"><b>Receipt vault</b><p>Receipts with merchant, date, total and reference, plus photos from the camera or gallery, image files or PDFs kept in private storage, each one linkable to the transaction it paid for.</p></div></div>
   
     <div class="cs-cap"><div class="cs-cap-ico">🔍</div><div class="cs-cap-tx"><b>Scan receipts on the device</b><p>Tesseract reads Arabic and English receipts on the phone itself. Every value lands in a review screen and stays editable; nothing is saved until you confirm it, and manual entry is always available.</p></div></div>
   
     <div class="cs-cap"><div class="cs-cap-ico">🧮</div><div class="cs-cap-tx"><b>Itemize and split</b><p>Line items, tax, service and discount are reconciled against the printed total, and a mismatch has to be reviewed before saving. A receipt can then be split between people.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">🛡️</div><div class="cs-cap-tx"><b>Warranties, bills and subscriptions</b><p>Warranties linked to their receipt, bills with due dates and subscriptions with renewals, with reminders delivered as local notifications on the phone.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">🛡️</div><div class="cs-cap-tx"><b>Warranty claims, bills and subscriptions</b><p>Warranties linked to their receipt with a step-by-step claim assistant and reminders 30, 7 and 1 day before expiry; bills with due dates; and a subscription audit that flags duplicates and forgotten subscriptions you still pay for.</p></div></div>
   
     <div class="cs-cap"><div class="cs-cap-ico">💰</div><div class="cs-cap-tx"><b>Accounts, budgets, goals and debts</b><p>Expenses, income and transfers — including between currencies at a rate you enter — with balances derived from the ledger, plus budgets, savings goals, money borrowed or lent, reports and global search.</p></div></div>
+  
+    <div class="cs-cap"><div class="cs-cap-ico">📈</div><div class="cs-cap-tx"><b>Price memory</b><p>Every receipt feeds a price history, so you can see whether an item got more expensive, cheaper, or stayed the same across your old invoices.</p></div></div>
   
     <div class="cs-cap"><div class="cs-cap-ico">💾</div><div class="cs-cap-tx"><b>Backup and export, no account</b><p>Save a full backup file or CSV exports wherever you choose, and restore a backup yourself. Android cloud backup and device transfer are switched off for the app&#39;s data.</p></div></div>
   </div>
@@ -306,7 +310,7 @@
     <div class="cs-arch-in">
       <div class="sec-tag">Architecture</div>
       <h2 class="cs-h2" style="font-size:1.75rem">How it's built</h2>
-      <p>Vaulta is feature-first: each feature is split into domain, data, application and presentation layers, with money rules in plain Dart. Riverpod composes the app, GoRouter handles routes, and Drift (SQLite) opens the private database on a background isolate before the first screen, now at schema v16 with versioned migrations.<br><br>Receipt files go through a managed store: picked files are staged first, signatures and checksums are verified, and every start-up reconciles the store against the database before any screen appears, keeping every referenced file and removing only orphaned staging copies. Restoring a backup commits in one step, without swapping the live database file.
+      <p>Vaulta is feature-first: each feature is split into domain, data, application and presentation layers, with money rules in plain Dart. Riverpod composes the app, GoRouter handles routes, and Drift (SQLite) opens the private database on a background isolate before the first screen, now at schema v23 with versioned migrations, encrypted at rest (AES-256 via SQLite3MultipleCiphers) with the key in secure storage.<br><br>Receipt files go through a managed store: picked files are staged first, signatures and checksums are verified, and every start-up reconciles the store against the database before any screen appears, keeping every referenced file and removing only orphaned staging copies. Restoring a backup commits in one step, without swapping the live database file.
 </p>
       <div class="cs-flow"><span class="cs-flow-step">Riverpod (Presentation)</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Application Services</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Repositories</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Drift / SQLite + Private File Store</span></div>
       

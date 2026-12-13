@@ -17,10 +17,10 @@ overview: >
   happened before you commit to reading it.
 
 
-  Version 2.3.0 adds «اهتماماتي» — pick your topics or keywords for a personal feed — real notifications with quiet hours, a full settings screen, reading history and stats, and an offline cache, on the Arabic-first light/dark identity. Where the news source has no direct Egypt feed, Egypt coverage is aggregated by keyword and presented honestly as such.
+  Version 2.3.0 adds «اهتماماتي» — pick your topics or keywords for a personal feed — local notifications with quiet hours (no server push, stated plainly in the app), a full settings screen, reading history and stats, and an offline cache, on the Arabic-first light/dark identity. Where the news source has no direct Egypt feed, Egypt coverage is aggregated by keyword and presented honestly as such.
 stats:
   - number: 2.3.0
-    label: Current version — 61.1 MB signed Android APK
+    label: Current version — 61.1 MB Android APK, direct download
   - number: "3"
     label: Sections — Egypt, the Arab world and the world
   - number: 2-line
@@ -55,6 +55,15 @@ capabilities:
     title: Save & share
     description: Save articles to read later, stored on the device, and share any
       story to other apps.
+  - icon: ⭐
+    title: «اهتماماتي» personal feed
+    description: Pick topics or your own keywords and get a feed built around
+      them, with reading history and stats kept on the device.
+  - icon: 🔔
+    title: Local notifications, quiet hours
+    description: Breaking, sports and health alerts generated on the device
+      with 23:00–07:00 quiet hours and an unread inbox — no server push, and
+      the app says so plainly.
   - icon: 🌙
     title: Arabic-first, light & dark
     description: Full RTL Arabic interface with light and dark themes designed for

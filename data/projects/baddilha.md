@@ -4,9 +4,10 @@ category: Barter Marketplace · Arabic & English
 period: Feb – Mar 2023
 short_description: "A barter app for swapping what you have for what you need:
   post an ad with photos, browse categories, and send a swap request offering
-  one of your own items. Real swap requests with accept, decline and cancel,
-  favorites, notifications with an unread counter, and full Arabic (RTL) and
-  English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links."
+  one of your own items. Real swap requests, three-way swaps, chat and ratings,
+  smart Arabic search, favorites, notifications with an unread counter, and
+  full Arabic (RTL) and English support. Version 2.2.0 (65.8 MB signed APK)
+  with ad deep links."
 icon: images/baddilha/icon.svg
 order: 10
 accent_color: "#2B3A8F"
@@ -21,8 +22,15 @@ overview: >
   Swap requests are real, not decorative: you pick one of your own ads, add a
   message, and the other side gets a notification and can accept, decline or
   cancel. Accepting marks both ads as swapped and closes other requests on
-  them. Favorites, an editable profile, and notifications with an unread
-  counter round out the experience, in Arabic RTL or English.
+  them. When no direct pair matches, a three-way swap chain connects three
+  people; after acceptance a chat opens and both sides rate each other once
+  the swap is confirmed done.
+
+
+  Version 2.2.0 adds smart Arabic search that understands spelling variants
+  ("ايفون 15" finds "آيفون ١٥"), a 30-day ad lifetime with one-tap renewal,
+  recently-viewed ads, saved searches with match alerts, reports and blocking,
+  and full account deletion — in Arabic RTL or English, light or dark.
 stats:
   - number: 2.2.0
     label: Current version — 65.8 MB signed Android APK
@@ -42,6 +50,16 @@ capabilities:
     title: Categories & search
     description: Eight categories and twenty-seven subcategories in Arabic and
       English, with search and filtering across live ads.
+  - icon: 🔍
+    title: Smart Arabic search
+    description: Search understands Arabic spelling variants — hamzas, ta
+      marbuta and Arabic-Indic digits — with sorting, a local search history,
+      recently-viewed ads and saved searches that alert you to new matches.
+  - icon: 🔺
+    title: Three-way swaps, chat & ratings
+    description: When two people do not match directly, a three-person chain
+      does; accepted swaps open a chat, and both sides rate each other after
+      confirming completion.
   - icon: ❤️
     title: Favorites
     description: Save ads you like and come back to them from your profile.
@@ -53,6 +71,11 @@ capabilities:
     title: Arabic & English
     description: A fully bilingual interface with proper RTL layout in Arabic
       and LTR in English.
+  - icon: 🛡️
+    title: Reports, blocking & account deletion
+    description: Report or block abusive users so their ads and requests
+      disappear for you, and delete your account and data permanently from
+      your profile.
   - icon: 🔒
     title: Owner-only data rules
     description: Firestore security rules keep ads, profiles, favorites and

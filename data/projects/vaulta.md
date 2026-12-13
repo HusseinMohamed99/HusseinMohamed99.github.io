@@ -2,10 +2,11 @@
 name: Vaulta (فولتا)
 category: Personal Finance · Offline-First · Bilingual Arabic/English
 period: Sep 2026 – Present
-short_description: A money and receipt manager that works on the phone without
-  an account — accounts and transactions, a receipt vault with on-device
-  Arabic/English scanning you review before saving, warranties, bills,
-  subscriptions, budgets, goals, debts and reports, in Arabic and English.
+short_description: Version 2.0.0 of a money and receipt manager that works on the phone
+  without an account — an encrypted database with PIN/biometric lock, accounts
+  and transactions, a receipt vault with on-device Arabic/English scanning you
+  review before saving, warranty claims, bills, subscriptions, budgets, goals,
+  debts and reports, in Arabic and English.
 icon: images/vaulta/logo.png
 order: 9
 accent_color: "#334F88"
@@ -18,18 +19,24 @@ overview: >-
   app mirrors between Arabic RTL and English LTR.
 
 
+  Version 2.0.0 encrypts the whole database (AES-256) with the key held in secure storage, and adds an app lock (PIN or biometrics), a step-by-step warranty-claim assistant with reminders 30, 7 and 1 day before expiry, a subscription audit that flags duplicate or forgotten subscriptions, and price memory that shows how an item's price moved across your old receipts.
+
+
   The app works without an account: there is no server behind it, cloud sync is switched off, and backups and exports are files you save and restore yourself. Vaulta is built offline-first, so your money data never leaves your phone.
 stats:
   - number: "0"
     label: Floating-point numbers in money math — every amount is checked integer
       minor units
-  - number: "16"
-    label: Local database schema versions so far, each migrated in place, never
-      silently recreated
+  - number: "v23"
+    label: Current encrypted database schema, migrated in place at every step,
+      never silently recreated
   - number: AR / EN
-    label: The whole app in both languages, RTL and LTR, captured light and dark on
-      Android and iOS
+    label: The whole app in both languages, RTL and LTR, in light and dark themes
 capabilities:
+  - icon: 🔐
+    title: Encrypted database & app lock
+    description: The full database is encrypted with AES-256 and its key lives in
+      secure storage; the app itself locks behind a PIN or your fingerprint.
   - icon: 🧾
     title: Receipt vault
     description: Receipts with merchant, date, total and reference, plus photos from
@@ -46,15 +53,21 @@ capabilities:
       printed total, and a mismatch has to be reviewed before saving. A receipt
       can then be split between people.
   - icon: 🛡️
-    title: Warranties, bills and subscriptions
-    description: Warranties linked to their receipt, bills with due dates and
-      subscriptions with renewals, with reminders delivered as local
-      notifications on the phone.
+    title: Warranty claims, bills and subscriptions
+    description: Warranties linked to their receipt with a step-by-step claim
+      assistant and reminders 30, 7 and 1 day before expiry; bills with due
+      dates; and a subscription audit that flags duplicates and forgotten
+      subscriptions you still pay for.
   - icon: 💰
     title: Accounts, budgets, goals and debts
     description: Expenses, income and transfers — including between currencies at a
       rate you enter — with balances derived from the ledger, plus budgets,
       savings goals, money borrowed or lent, reports and global search.
+  - icon: 📈
+    title: Price memory
+    description: Every receipt feeds a price history, so you can see whether an
+      item got more expensive, cheaper, or stayed the same across your old
+      invoices.
   - icon: 💾
     title: Backup and export, no account
     description: Save a full backup file or CSV exports wherever you choose, and
@@ -64,8 +77,9 @@ architecture_text: >
   Vaulta is feature-first: each feature is split into domain, data, application
   and presentation layers, with money rules in plain Dart. Riverpod composes the
   app, GoRouter handles routes, and Drift (SQLite) opens the private database on
-  a background isolate before the first screen, now at schema v16 with versioned
-  migrations.
+  a background isolate before the first screen, now at schema v23 with versioned
+  migrations, encrypted at rest (AES-256 via SQLite3MultipleCiphers) with the
+  key in secure storage.
 
 
   Receipt files go through a managed store: picked files are staged first, signatures and checksums are verified, and every start-up reconciles the store against the database before any screen appears, keeping every referenced file and removing only orphaned staging copies. Restoring a backup commits in one step, without swapping the live database file.
