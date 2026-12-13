@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:20:26.328Z",
+  "generated": "2026-12-13T21:46:44.560Z",
   "count": 18,
   "projects": [
     {
@@ -472,7 +472,7 @@
       "name": "أخبار دلوقتي",
       "category": "Arabic News · Egypt-First",
       "period": 2022,
-      "short_description": "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.8, no ads and no account.",
+      "short_description": "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.9, no ads and no account.",
       "icon": "images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png",
       "order": 11,
       "accent_color": "#0B6B4F",
