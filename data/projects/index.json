@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T04:31:54.046Z",
+  "generated": "2026-12-13T04:44:18.932Z",
   "count": 18,
   "projects": [
     {
@@ -431,6 +431,7 @@
       "slug": "baddilha",
       "name": "Baddilha (بدّلها)",
       "category": "Barter Marketplace · Arabic & English",
+      "badge": "Freelance Project",
       "period": "Feb – Mar 2023",
       "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests, three-way swaps, chat and ratings, smart Arabic search, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links.",
       "icon": "images/baddilha/icon.svg",
@@ -824,11 +825,11 @@
     },
     {
       "slug": "muslim-app",
-      "name": "Muslim App",
+      "name": "Muslim",
       "category": "Islamic Lifestyle · Offline-First",
       "period": "Dec 2022",
       "short_description": "All-in-one Islamic app built in December 2022 with Quran, Hadith, Azkar, Zakat calculator, and prayer tools — bilingual AR/EN, light & dark themes, and the full Quran and Hadith bundled for offline use.",
-      "icon": "images/muslim-app/muslim_icon.png",
+      "icon": "images/muslim-app/icon.svg",
       "order": 17,
       "accent_color": "#B7935F",
       "tech_tags": [
