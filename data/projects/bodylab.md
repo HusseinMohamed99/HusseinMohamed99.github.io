@@ -6,7 +6,7 @@ short_description: "A private body-metrics app that turns height, age, weight,
   waist and activity level into a full picture: BMI with an animated gauge, BMR
   and daily calorie needs, ideal weight range, body-fat estimate, health score,
   macros and water targets — with saved history and a trend chart. No account,
-  no ads, and measurements never leave the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI."
+  no ads, and measurements never leave the phone. Version 2.5.3 with daily/weekly reminders, backup import and full Arabic UI."
 icon: images/bodylab/bodylab-icon.png
 order: 8
 accent_color: "#171724"
@@ -19,12 +19,12 @@ overview: >
   you are today.
 
 
-  It is private by design: no account, no ads — measurements never leave the phone. Version 2.5.2 adds daily water and weekly weight reminders (Arabic or English), backup import with full validation, and a first-launch privacy prompt — on top of the water tracker, macros donut, BMI scale bar, goal ETA, kg/lb units, history statistics with CSV export, and body-fat classification, all in the Neon Lab design.
+  It is private by design: no account, no ads — measurements never leave the phone. Version 2.5.3 keeps daily water and weekly weight reminders (Arabic or English), backup import with full validation, and a first-launch privacy prompt — on top of the water tracker, macros donut, BMI scale bar, goal ETA, kg/lb units, history statistics with CSV export, and body-fat classification, all in the Neon Lab design.
 stats:
-  - number: 2.5.2
+  - number: 2.5.3
     label: Current version — reminders, backup import, Arabic UI
   - number: 63.2 MB
-    label: Signed Android APK; Huawei AppGallery carries 2.2.0, with the 2.5.2 upgrade under review there
+    label: Signed Android APK on GitHub Releases; Huawei AppGallery carries 2.2.0, with the 2.5.2 upgrade under review there
   - number: "0"
     label: Accounts or ads — measurements stay on the device
   - number: "95"
@@ -70,8 +70,10 @@ architecture_text: >
   lives in local storage only; Firebase Remote Config drives the version gate
   and Sentry watches for crashes. Releases are signed and shipped through
   Fastlane and GitHub Actions. BodyLab is published on Huawei AppGallery
-  (2.2.0) with the 2.5.2 upgrade under review there; the signed 2.5.2 APK is
-  available now through the landing page.
+  (2.2.0) with the 2.5.2 upgrade under review there; the signed 2.5.3 APK (63.2 MB) is
+  available now through the landing page and GitHub Releases. Version 2.5.3 was
+  verified on an Android emulator; it has not yet been verified on a real
+  device, and the screenshots below are emulator captures.
 architecture_flow:
   - step: Inputs
   - step: Validation
@@ -80,16 +82,22 @@ architecture_flow:
   - step: History
 banner: images/bodylab/bodylab-cover-v2.png
 mockups:
-  - caption: Onboarding
-    image: images/bodylab/05-onboarding.png
-  - caption: Check
-    image: images/bodylab/01-check.png
-  - caption: Result
-    image: images/bodylab/bodylab-result.png
-  - caption: Result numbers
-    image: images/bodylab/03-result-numbers.png
-  - caption: History
-    image: images/bodylab/04-history.png
+  - caption: Onboarding (emulator)
+    image: ../BodyLab/screenshots/05-onboarding.png
+  - caption: Check (emulator)
+    image: ../BodyLab/screenshots/01-check.png
+  - caption: Check in Arabic (emulator)
+    image: ../BodyLab/screenshots/06-check-ar.png
+  - caption: Result (emulator)
+    image: ../BodyLab/screenshots/02-result.png
+  - caption: Result numbers (emulator)
+    image: ../BodyLab/screenshots/03-result-numbers.png
+  - caption: Water tracker (emulator)
+    image: ../BodyLab/screenshots/07-water.png
+  - caption: History (emulator)
+    image: ../BodyLab/screenshots/04-history.png
+  - caption: Settings (emulator)
+    image: ../BodyLab/screenshots/08-settings.png
 challenges:
   - label: Health Math
     title: Numbers people act on have to be right
@@ -119,5 +127,6 @@ tech_tags:
   - tag: Fastlane
   - tag: GitHub Actions
 links:
+  github: https://github.com/HusseinMohamed99/BodyLab
   live_url: https://husseinmohamed99.github.io/BodyLab/
 ---
