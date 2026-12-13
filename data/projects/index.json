@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T23:47:40.676Z",
+  "generated": "2026-12-13T04:28:39.370Z",
   "count": 18,
   "projects": [
     {
@@ -54,7 +54,7 @@
         "app_store": "https://apps.apple.com/sa/app/tuwaiq-pay/id6745802564",
         "google_play": "https://play.google.com/store/apps/details?id=com.tuwaiq.tuwaiq_pay"
       },
-      "lastmod": "2026-12-08"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "refqa",
@@ -62,7 +62,7 @@
       "category": "Islamic Lifestyle · Offline-First · Arabic/English",
       "badge": "Featured Project",
       "period": "Jul 2026 – Present",
-      "short_description": "Islamic companion on Google Play with 500+ downloads and a 5.0 rating: dual-mode Quran reading (604-page Madani Mushaf), live Qur'an radio, on-device recitation checking, and a native Kotlin adhan that fires without launching the app — plus Seerah, the 99 Names, Hadith and khatm tracking. Bilingual, offline-first, privacy-first.",
+      "short_description": "Islamic companion on Google Play (v1.0.8) with 500+ downloads and a 5.0 rating from 11 reviews: dual-mode Quran reading (604-page Madani Mushaf), live Qur'an radio, on-device recitation checking, and a native Kotlin adhan that fires without launching the app — plus Seerah, the 99 Names, Hadith and khatm tracking. Bilingual, offline-first, privacy-first.",
       "icon": "images/refqa-رِفقة/play_store_icon_512.png",
       "order": 2,
       "accent_color": "#2d6e96",
@@ -111,7 +111,7 @@
         "live_url": "https://husseinmohamed99.github.io/apps/refqa/",
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.refqa&hl=ar"
       },
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "tripso",
@@ -180,7 +180,7 @@
         "github": "https://github.com/HusseinMohamed99/Tripso",
         "live_url": "https://husseinmohamed99.github.io/TRIPSO/"
       },
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "x_5_fitness",
@@ -188,7 +188,7 @@
       "category": "Fitness & Habit Tracking · Flutter · Firebase",
       "badge": "Featured Project",
       "period": "Aug 2026 – Oct 2026",
-      "short_description": "A bilingual (Arabic/English) fitness companion built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
+      "short_description": "A bilingual (Arabic/English) fitness companion on Google Play, built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
       "icon": "images/5x-fitness/logo.png",
       "order": 4,
       "accent_color": "#00d4ff",
@@ -228,7 +228,7 @@
         "live_url": "https://husseinmohamed99.github.io/apps/5x-fitness/",
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness"
       },
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "fakahani",
@@ -314,7 +314,7 @@
       "name": "Qisma (قِسمة)",
       "category": "Shared Expenses · Offline-First · Bilingual Arabic/English",
       "period": "Aug 2026 – Oct 2026",
-      "short_description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group.",
+      "short_description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group. Live on Google Play.",
       "icon": "images/qisma/logo.svg",
       "order": 7,
       "accent_color": "#10b981",
@@ -348,14 +348,14 @@
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly",
         "live_url": "https://husseinmohamed99.github.io/apps/qisma/"
       },
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "bodylab",
       "name": "BodyLab",
       "category": "Health & Body Metrics · Offline-First",
       "period": "May 2022",
-      "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and data never leaves the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI.",
+      "short_description": "A private body-metrics app that turns height, age, weight, waist and activity level into a full picture: BMI with an animated gauge, BMR and daily calorie needs, ideal weight range, body-fat estimate, health score, macros and water targets — with saved history and a trend chart. No account, no ads, and measurements never leave the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI.",
       "icon": "images/bodylab/bodylab-icon.png",
       "order": 8,
       "accent_color": "#171724",
@@ -391,7 +391,7 @@
       "links": {
         "live_url": "https://husseinmohamed99.github.io/BodyLab/"
       },
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "vaulta",
@@ -589,7 +589,7 @@
       "category": "Sports Booking Marketplace · Android & iOS · Arabic/English · Octopus Software Solutions",
       "badge": "Company Project",
       "period": "Jun 2025 – Aug 2025",
-      "short_description": "Two-sided sports booking marketplace built at Octopus Software Solutions, connecting players with trainers and clubs. Players book sessions and pay through Paymob; trainers publish their own schedule, approve requests, verify attendance by QR scan, and track earnings — one Flutter binary serving both roles, bilingual Arabic/English, built on Cubit + HydratedBloc over a Retrofit/Dio layer and shipped by an automated Fastlane pipeline.",
+      "short_description": "Two-sided sports booking marketplace built and delivered at Octopus Software Solutions (2025), connecting players with trainers and clubs. Players booked sessions and paid through Paymob; trainers published their own schedule, approved requests, verified attendance by QR scan, and tracked earnings — one Flutter binary serving both roles, bilingual Arabic/English, built on Cubit + HydratedBloc over a Retrofit/Dio layer and shipped by an automated Fastlane pipeline.",
       "icon": "images/sportymate/sporty_icon.png",
       "order": 13,
       "accent_color": "#202E94",
@@ -658,7 +658,7 @@
       "links": {
         "live_url": "https://husseinmohamed99.github.io/apps/sportymate/"
       },
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "systempro",
@@ -827,7 +827,7 @@
       "name": "Muslim App",
       "category": "Islamic Lifestyle · Offline-First",
       "period": "Dec 2022",
-      "short_description": "All-in-one Islamic app with Quran, Hadith, Azkar, Zakat calculator, and prayer tools. Built with bilingual AR/EN support, light & dark themes, and the full Quran and Hadith bundled for offline use.",
+      "short_description": "All-in-one Islamic app built in December 2022 with Quran, Hadith, Azkar, Zakat calculator, and prayer tools — bilingual AR/EN, light & dark themes, and the full Quran and Hadith bundled for offline use.",
       "icon": "images/muslim-app/muslim_icon.png",
       "order": 17,
       "accent_color": "#B7935F",
@@ -876,7 +876,7 @@
         "github": "https://github.com/HusseinMohamed99/Muslim",
         "live_url": "https://husseinmohamed99.github.io/apps/muslim/"
       },
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "ahly-1907",
@@ -908,7 +908,7 @@
           "tag": "Offline-first"
         }
       ],
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-13"
     }
   ]
 }
