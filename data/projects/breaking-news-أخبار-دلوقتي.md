@@ -2,10 +2,7 @@
 name: أخبار دلوقتي
 category: Arabic News · Egypt-First
 period: 2022
-short_description: "Arabic news app that starts with Egypt, then the Arab world
-  and the world: story-circle sections, a live breaking ticker, ranked top
-  stories, and every article opening with a two-line summary. Search, save and
-  share — no ads and no account. Version 2.3.0 (61.1 MB) with «اهتماماتي» personal topics feed."
+short_description: "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.0 (61.6 MB), no ads and no account."
 icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
 order: 11
 accent_color: "#0B6B4F"
@@ -17,12 +14,23 @@ overview: >
   happened before you commit to reading it.
 
 
-  Version 2.3.0 adds «اهتماماتي» — pick your topics or keywords for a personal feed — local notifications with quiet hours (no server push, stated plainly in the app), a full settings screen, reading history and stats, and an offline cache, on the Arabic-first light/dark identity. Where the news source has no direct Egypt feed, Egypt coverage is aggregated by keyword and presented honestly as such.
+  Version 2.5.0 moves the app onto direct official sources — المصري اليوم and
+  اليوم السابع for Egypt, and Sky News Arabia, Al Jazeera Net and BBC Arabic
+  for the Arab world. Every story carries a confirmation badge («أكدته N مصادر»
+  or «مصدر واحد — لسه مش مؤكد»), breaking news is flagged only when confirmed
+  by more than one source, and «اتأكد بنفسك» lets readers verify a story
+  themselves. A live strip shows weather, the USD rate, gold prices and
+  matches, «صباحك في دقيقة» summarises the morning in a minute, and readers
+  can search the archive, mute sources or keywords, reorder sections, and open
+  the «مصادرنا» page and published privacy policy. Huawei AppGallery review of
+  2.5.0 is in progress; there is no store link yet.
+
+
 stats:
-  - number: 2.3.0
-    label: Current version — 61.1 MB Android APK, direct download
-  - number: "3"
-    label: Sections — Egypt, the Arab world and the world
+  - number: 2.5.0
+    label: Current version — 61.6 MB Android APK, direct download (debug-key signing, disclosed)
+  - number: "5"
+    label: Direct official sources — 2 Egyptian, 3 Arab-world
   - number: 2-line
     label: Summary opening every single article
   - number: "0"
@@ -64,19 +72,46 @@ capabilities:
     description: Breaking, sports and health alerts generated on the device
       with 23:00–07:00 quiet hours and an unread inbox — no server push, and
       the app says so plainly.
+  - icon: ✅
+    title: Cross-source confirmation badges
+    description: Every story shows whether multiple sources confirmed it
+      («أكدته N مصادر») or it is still single-source («مصدر واحد — لسه مش مؤكد»),
+      and breaking is flagged only for confirmed stories.
+  - icon: 🕵️
+    title: «اتأكد بنفسك»
+    description: A verify-it-yourself view so readers can check a story
+      against its sources instead of trusting a headline.
+  - icon: 📊
+    title: Live strip
+    description: Weather, USD rate, gold prices and match scores in one
+      live strip above the feed.
+  - icon: ☀️
+    title: «صباحك في دقيقة»
+    description: The morning headlines summarised in one minute.
+  - icon: 🗄️
+    title: Archive search & muting
+    description: Search the archive, mute sources or keywords, and reorder
+      sections to match your reading.
+  - icon: 📰
+    title: «مصادرنا» & privacy
+    description: A published sources page naming every official feed, plus a
+      published privacy policy.
   - icon: 🌙
     title: Arabic-first, light & dark
     description: Full RTL Arabic interface with light and dark themes designed for
       long reading sessions.
 architecture_text: >
-  Built with Flutter and BLoC, with a Dio client for the news API whose key is
-  injected at build time, never committed. Egypt coverage is aggregated by
-  keyword because the source has no direct Egypt feed; results are ranked and
-  de-duplicated before they reach the feed. Saved articles live in local
-  storage, images are cached, Firebase Remote Config drives the version gate and
-  Sentry watches for crashes. Releases ship through Fastlane and GitHub Actions.
+  Built with Flutter and BLoC. Version 2.5.0 reads direct official RSS feeds —
+  المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and
+  BBC Arabic for the Arab world — then ranks, de-duplicates and cross-checks
+  stories across sources to drive the confirmation badges and confirmed-only
+  breaking flag. Saved articles and preferences live in local storage, images
+  are cached, Firebase Remote Config drives the version gate and Sentry watches
+  for crashes. Releases ship through Fastlane and GitHub Actions; the current
+  direct-download APK is signed with a debug key, disclosed on the landing page,
+  and Huawei AppGallery review is in progress.
 architecture_flow:
-  - step: News API
+  - step: Official RSS sources
   - step: Dio client
   - step: Repository
   - step: BLoC
@@ -101,11 +136,12 @@ mockups:
     image: images/breaking-news-أخبار-دلوقتي/07-saved.png
 challenges:
   - label: Data Source
-    title: No Egypt feed exists — so build one honestly
-    body: The news API has no direct Egypt source, the exact coverage the app
-      promises first. The solution aggregates Egyptian outlets by keyword, ranks
-      and de-duplicates the results, and the app says plainly how the Egypt
-      section is built instead of pretending it is a wire feed.
+    title: Trust layer on direct official sources
+    body: Earlier versions aggregated Egypt coverage by keyword because the API
+      had no direct Egypt feed. Version 2.5.0 connects the official feeds of
+      المصري اليوم and اليوم السابع directly, cross-checks every story across
+      sources, and labels single-source stories as unconfirmed instead of
+      presenting them as fact.
   - label: Revival
     title: Bringing a 2022 codebase back to life
     body: The original app carried a hardcoded API key, an inverted theme and
@@ -122,7 +158,7 @@ tech_tags:
   - tag: Flutter
   - tag: flutter_bloc / BLoC
   - tag: Dio
-  - tag: NewsAPI
+  - tag: Official RSS feeds
   - tag: cached_network_image
   - tag: shared_preferences
   - tag: Firebase Remote Config
