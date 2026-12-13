@@ -2,7 +2,7 @@
 name: أخبار دلوقتي
 category: Arabic News · Egypt-First
 period: 2022
-short_description: "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.1, no ads and no account."
+short_description: "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.2, no ads and no account."
 icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
 order: 11
 accent_color: "#0B6B4F"
@@ -14,7 +14,7 @@ overview: >
   happened before you commit to reading it.
 
 
-  Version 2.5.1 builds on the move onto direct official sources — المصري اليوم and
+  Version 2.5.2 builds on the move onto direct official sources — المصري اليوم and
   اليوم السابع for Egypt, and Sky News Arabia, Al Jazeera Net and BBC Arabic
   for the Arab world. Every story carries a confirmation badge («أكدته N مصادر»
   or «مصدر واحد — لسه مش مؤكد»), breaking news is flagged only when confirmed
@@ -22,13 +22,13 @@ overview: >
   themselves. A live strip shows weather, the USD rate, gold prices and
   matches, «صباحك في دقيقة» summarises the morning in a minute, and readers
   can search the archive, mute sources or keywords, reorder sections, and open
-  the «مصادرنا» page and published privacy policy. Version 2.5.1 fixes the live strip visibility on the home screen, the app name
-  under the icon, and the identity icons. Huawei AppGallery review of 2.5.0 is
-  still in progress; there is no store link yet.
+  the «مصادرنا» page and published privacy policy. Version 2.5.2 fixes the live strip update time, adds a health and sports
+  relevance filter, and improves section icon contrast. Huawei AppGallery
+  review of 2.5.1 is still in progress; there is no store link yet.
 
 
 stats:
-  - number: 2.5.1
+  - number: 2.5.2
     label: Current version — Android APK, direct download (debug-key signing, disclosed)
   - number: "5"
     label: Direct official sources — 2 Egyptian, 3 Arab-world
@@ -102,7 +102,7 @@ capabilities:
     description: Full RTL Arabic interface with light and dark themes designed for
       long reading sessions.
 architecture_text: >
-  Built with Flutter and BLoC. Version 2.5.1 reads direct official RSS feeds —
+  Built with Flutter and BLoC. Version 2.5.2 reads direct official RSS feeds —
   المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and
   BBC Arabic for the Arab world — then ranks, de-duplicates and cross-checks
   stories across sources to drive the confirmation badges and confirmed-only
@@ -110,7 +110,7 @@ architecture_text: >
   are cached, Firebase Remote Config drives the version gate and Sentry watches
   for crashes. Releases ship through Fastlane and GitHub Actions; the current
   direct-download APK is signed with a debug key, disclosed on the landing page,
-  and Huawei AppGallery review of 2.5.0 is still in progress.
+  and Huawei AppGallery review of 2.5.1 is still in progress.
 architecture_flow:
   - step: Official RSS sources
   - step: Dio client
