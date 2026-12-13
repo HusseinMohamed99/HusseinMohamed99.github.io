@@ -288,41 +288,6 @@ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: red
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.08});
 els.forEach(function(e){io.observe(e)})})();
 </script>
-
-<script>
-/* gallery autoplay: advance one screenshot every 3s, loop, pause on interaction */
-(function(){
-var g=document.querySelector('.gallery');
-if(!g||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var cards=g.querySelectorAll('.phone-card');
-if(cards.length<2)return;
-var rtl=getComputedStyle(g).direction==='rtl';
-var timer=null,resumeTimer=null,visible=false,interacting=false;
-function step(){var c=cards[0];var gap=parseFloat(getComputedStyle(g).gap)||20;return c.getBoundingClientRect().width+gap}
-function maxScroll(){return g.scrollWidth-g.clientWidth}
-function advance(){
-  if(document.hidden||!visible||interacting)return;
-  var pos=Math.abs(g.scrollLeft);
-  if(pos>=maxScroll()-4){g.scrollTo({left:0,behavior:'smooth'});return}
-  g.scrollBy({left:(rtl?-1:1)*step(),behavior:'smooth'});
-}
-function start(){if(!timer)timer=setInterval(advance,3000)}
-function pause(){interacting=true;clearTimeout(resumeTimer)}
-function resumeSoon(){clearTimeout(resumeTimer);resumeTimer=setTimeout(function(){interacting=false},4000)}
-g.addEventListener('pointerenter',pause);
-g.addEventListener('pointerleave',resumeSoon);
-g.addEventListener('pointerdown',pause);
-g.addEventListener('touchstart',pause,{passive:true});
-g.addEventListener('touchend',resumeSoon,{passive:true});
-window.addEventListener('pointerup',function(){if(interacting)resumeSoon()});
-g.addEventListener('focusin',pause);
-g.addEventListener('focusout',resumeSoon);
-g.addEventListener('wheel',function(){pause();resumeSoon()},{passive:true});
-if('IntersectionObserver' in window){
-  new IntersectionObserver(function(es){visible=es[0].isIntersecting},{threshold:.25}).observe(g);
-}else{visible=true}
-start();
-})();
-</script>
+<script src="../../js/gallery-autoplay.js" defer></script>
 </body>
 </html>

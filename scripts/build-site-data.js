@@ -565,6 +565,7 @@ ${JSON.stringify(jsonLd, null, 2)}
 <script src="../../js/hsm-mascot.js"></script>
 <script type="application/json" id="cs-mockups-data">${JSON.stringify(p.mockups || [])}</script>
 <script src="../../js/cs-interactive.js"></script>
+<script src="../../js/gallery-autoplay.js" defer></script>
 </body>
 </html>`;
 }
