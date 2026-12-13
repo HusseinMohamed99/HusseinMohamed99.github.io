@@ -2,7 +2,7 @@
 name: أخبار دلوقتي
 category: Arabic News · Egypt-First
 period: 2022
-short_description: "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.6, no ads and no account."
+short_description: "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.7, no ads and no account."
 icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
 order: 11
 accent_color: "#0B6B4F"
@@ -14,7 +14,7 @@ overview: >
   happened before you commit to reading it.
 
 
-  Version 2.5.6 builds on the move onto direct official sources — المصري اليوم and
+  Version 2.5.7 builds on the move onto direct official sources — المصري اليوم and
   اليوم السابع for Egypt, and Sky News Arabia, Al Jazeera Net and BBC Arabic
   for the Arab world. Every story carries a confirmation badge («أكدته N مصادر»
   or «مصدر واحد — لسه مش مؤكد»), breaking news is flagged only when confirmed
@@ -30,14 +30,16 @@ overview: >
   from اليوم السابع's dedicated صحة وطب and أخبار الرياضة feeds, so those
   sections come from their own official source instead of keyword filtering.
   Version 2.5.6 keeps those health and sports sections fresh, so their
-  dedicated feeds stay current instead of going stale between visits.
+  dedicated feeds stay current instead of going stale between visits, and
+  version 2.5.7 also feeds sports from Sky News Arabia's sports feed and
+  removes old news so sections stay current.
   Huawei AppGallery
   review of 2.5.1 is still in progress; there is no store link yet.
 
 
 stats:
-  - number: 2.5.6
-    label: Current version — Android APK 61.6 MB, direct download from GitHub Releases v2.5.6 (debug-key signing, disclosed)
+  - number: 2.5.7
+    label: Current version — Android APK 61.6 MB, direct download from GitHub Releases v2.5.7 (debug-key signing, disclosed)
   - number: "5"
     label: Direct official sources — 2 Egyptian, 3 Arab-world
   - number: 2-line
@@ -109,14 +111,14 @@ capabilities:
     title: Health & sports from dedicated feeds
     description: Since 2.5.5 the health and sports sections are fed directly
       from اليوم السابع's صحة وطب and أخبار الرياضة feeds — their own official
-      source, not keyword filtering of the general feed — and 2.5.6 keeps
-      those sections fresh so they stay current between visits.
+      source, not keyword filtering of the general feed — 2.5.6 keeps those sections fresh, and since 2.5.7 sports also comes
+      from Sky News Arabia's sports feed, with old news removed.
   - icon: 🌙
     title: Arabic-first, light & dark
     description: Full RTL Arabic interface with light and dark themes designed for
       long reading sessions.
 architecture_text: >
-  Built with Flutter and BLoC. Version 2.5.6 reads direct official RSS feeds —
+  Built with Flutter and BLoC. Version 2.5.7 reads direct official RSS feeds —
   المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and
   BBC Arabic for the Arab world — then ranks, de-duplicates and cross-checks
   stories across sources to drive the confirmation badges and confirmed-only
