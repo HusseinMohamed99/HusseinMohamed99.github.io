@@ -135,22 +135,22 @@ architecture_flow:
   - step: Feed & article
 banner: images/breaking-news-أخبار-دلوقتي/breaking-cover-v2.png
 mockups:
-  - caption: Onboarding
-    image: images/breaking-news-أخبار-دلوقتي/08-onboarding.png
-  - caption: Home
-    image: images/breaking-news-أخبار-دلوقتي/breaking-news-home.png
-  - caption: Home dark
-    image: images/breaking-news-أخبار-دلوقتي/02-home-dark.png
-  - caption: Arab world
-    image: images/breaking-news-أخبار-دلوقتي/03-arab-world.png
-  - caption: World
-    image: images/breaking-news-أخبار-دلوقتي/04-world.png
-  - caption: Article
-    image: images/breaking-news-أخبار-دلوقتي/05-article-arabic.png
-  - caption: Search
-    image: images/breaking-news-أخبار-دلوقتي/06-search.png
-  - caption: Saved
-    image: images/breaking-news-أخبار-دلوقتي/07-saved.png
+  - caption: Onboarding — البداية
+    image: images/breaking-news-أخبار-دلوقتي/257-onboarding.svg
+  - caption: Home — الرئيسية (فاتح)
+    image: images/breaking-news-أخبار-دلوقتي/257-home-light.svg
+  - caption: Home dark — الرئيسية (ليلي)
+    image: images/breaking-news-أخبار-دلوقتي/257-home-dark.svg
+  - caption: Health — الصحة
+    image: images/breaking-news-أخبار-دلوقتي/257-health.svg
+  - caption: Sports — الرياضة
+    image: images/breaking-news-أخبار-دلوقتي/257-sports.svg
+  - caption: Live strip & gold — الشريط الحي والذهب
+    image: images/breaking-news-أخبار-دلوقتي/257-gold.svg
+  - caption: Settings — الإعدادات
+    image: images/breaking-news-أخبار-دلوقتي/257-settings.svg
+  - caption: Save & share — الحفظ والمشاركة
+    image: images/breaking-news-أخبار-دلوقتي/257-save-share.svg
 challenges:
   - label: Data Source
     title: Trust layer on direct official sources
