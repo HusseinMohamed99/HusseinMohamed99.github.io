@@ -5,7 +5,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title id="page-title">Qisma (قِسمة) — Case Study | Hussein Mohamed</title>
-<meta name="description" content="An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group."/>
+<meta name="description" content="An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group. Live on Google Play."/>
 <link rel="canonical" href="https://husseinmohamed99.github.io/projects/expense_splitter/"/>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg"/>
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png"/>
@@ -13,7 +13,7 @@
 
 <meta property="og:type" content="article"/>
 <meta property="og:title" content="Qisma (قِسمة) — Case Study | Hussein Mohamed"/>
-<meta property="og:description" content="An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group."/>
+<meta property="og:description" content="An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group. Live on Google Play."/>
 <meta property="og:url" content="https://husseinmohamed99.github.io/projects/expense_splitter/"/>
 <meta property="og:image" content="https://husseinmohamed99.github.io/images/og/expense_splitter.png"/>
 <meta property="og:image:width" content="1200"/>
@@ -22,7 +22,7 @@
 
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Qisma (قِسمة) — Case Study | Hussein Mohamed"/>
-<meta name="twitter:description" content="An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group."/>
+<meta name="twitter:description" content="An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group. Live on Google Play."/>
 <meta name="twitter:image" content="https://husseinmohamed99.github.io/images/og/expense_splitter.png"/>
 
 <script type="application/ld+json">
@@ -30,7 +30,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Qisma (قِسمة)",
-  "description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group.",
+  "description": "An offline-first, guest-first expense-splitting app for travel friends, roommates, and work teams — record who paid, split equally or custom, and get a deterministic settlement engine that works out the minimum number of payments needed to settle the whole group. Live on Google Play.",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "iOS, Android",
   "author": {
@@ -271,7 +271,7 @@
     <div class="cs-overview">
       <div>
         <div class="cs-h2">Overview</div>
-        <p>Qisma starts from a simple promise: every person should know exactly how much they paid, how much they owe, and who they need to pay — without spreadsheets and without an account wall. A user can create a group, add members and expenses, and see balances and settlement suggestions as a guest, before ever signing in.<br><br>Money is modeled as integer minor units end to end — never floating-point — so a settlement is exactly reproducible, not "close enough." The settlement engine matches debtors against creditors to minimize the number of transfers needed to zero out a group, while an append-only expense-revision model keeps full history even as expenses are edited or deleted.
+        <p>Qisma starts from a simple promise: every person should know exactly how much they paid, how much they owe, and who they need to pay — without spreadsheets and without an account wall. A user can create a group, add members and expenses, and see balances and settlement suggestions as a guest, before ever signing in. Qisma is live on Google Play.<br><br>Money is modeled as integer minor units end to end — never floating-point — so a settlement is exactly reproducible, not "close enough." The settlement engine matches debtors against creditors to minimize the number of transfers needed to zero out a group, while an append-only expense-revision model keeps full history even as expenses are edited or deleted.
 </p>
       </div>
       <div class="cs-stats">
@@ -308,7 +308,7 @@
     <div class="cs-arch-in">
       <div class="sec-tag">Architecture</div>
       <h2 class="cs-h2" style="font-size:1.75rem">How it's built</h2>
-      <p>Qisma follows a feature-first Flutter architecture with strict layer boundaries: domain services own the financial rules (splitting, balance calculation, settlement matching) and stay independent of Flutter, Firebase, and the storage layer entirely, so the same rules are testable in isolation from the UI. Drift/SQLite is the offline-first local store, with stable IDs and versioned, tested migrations. A later V1 layer adds Firebase Authentication, idempotent guest-to-account migration, and cloud synchronization behind a trusted backend — accepted mutations get a server-assigned financial sequence and idempotency key, so a retried sync can never double-apply a settlement.</p>
+      <p>Qisma follows a feature-first Flutter architecture with strict layer boundaries: domain services own the financial rules (splitting, balance calculation, settlement matching) and stay independent of Flutter, Firebase, and the storage layer entirely, so the same rules are testable in isolation from the UI. Drift/SQLite is the offline-first local store, with stable IDs and versioned, tested migrations. The account layer adds Firebase Authentication, idempotent guest-to-account migration, and cloud synchronization behind a trusted backend — accepted mutations get a server-assigned financial sequence and idempotency key, so a retried sync can never double-apply a settlement.</p>
       <div class="cs-flow"><span class="cs-flow-step">Guest UI (Drift / SQLite local store)</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Financial Domain Rules (Minor Units Math)</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Deterministic Settlement Engine</span><span class="cs-flow-arrow">→</span><span class="cs-flow-step">Optional Cloud Sync (Firebase Auth + Firestore)</span></div>
       
     </div>
@@ -340,16 +340,16 @@
       <span class="cs-mockup-cap">Splash Screen</span>
     </div>
     <div class="cs-mockup" data-shot="1">
-      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Create Group" data-lightbox-src="../../images/qisma/02_create_group.svg">
-        <div class="cs-phone-mini-inner"><img src="../../images/qisma/02_create_group.svg" alt="Create Group" loading="lazy" decoding="async"/></div>
-      </div>
-      <span class="cs-mockup-cap">Create Group</span>
-    </div>
-    <div class="cs-mockup" data-shot="2">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Groups" data-lightbox-src="../../images/qisma/01_groups_list.svg">
         <div class="cs-phone-mini-inner"><img src="../../images/qisma/01_groups_list.svg" alt="Groups" loading="lazy" decoding="async"/></div>
       </div>
       <span class="cs-mockup-cap">Groups</span>
+    </div>
+    <div class="cs-mockup" data-shot="2">
+      <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Create Group" data-lightbox-src="../../images/qisma/02_create_group.svg">
+        <div class="cs-phone-mini-inner"><img src="../../images/qisma/02_create_group.svg" alt="Create Group" loading="lazy" decoding="async"/></div>
+      </div>
+      <span class="cs-mockup-cap">Create Group</span>
     </div>
     <div class="cs-mockup" data-shot="3">
       <div class="cs-phone-mini" role="button" tabindex="0" aria-label="Members" data-lightbox-src="../../images/qisma/03_members.svg">
@@ -429,7 +429,7 @@
     <div class="ct-wrap">
       <span class="ct-tag">Get In Touch</span>
       <h2 class="ct-h cs-cta-h">Let's work <em>together</em></h2>
-      <p class="ct-sub cs-cta-sub">Open to full-time Mobile Developer roles — remote, on-site, or hybrid — and freelance projects. Whether you need a Flutter expert to join your team, integrate a payment SDK, or build a production app from scratch — I'm ready to ship.</p>
+      <p class="ct-sub cs-cta-sub">Open to full-time Mobile Developer roles — remote, on-site, or hybrid — and freelance projects. Whether you need a Mobile Developer to join your team, integrate a payment SDK, or build a production app from scratch — I'm ready to ship.</p>
       <div class="ct-btns cs-cta-btns">
         <a href="/#contact" class="cs-cta-primary">Send a Message →</a>
         <a href="https://wa.me/201034442174" target="_blank" rel="noopener noreferrer" class="cs-cta-wa">WhatsApp ↗</a>

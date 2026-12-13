@@ -64,6 +64,9 @@ architecture_text: >
   shimmer placeholders, and nothing is invented where the API returns nothing.
   Firebase Remote Config gates versions, Sentry watches crashes, and releases
   ship through Fastlane and GitHub Actions with CI green before every merge.
+  Raff is not on Google Play or the App Store yet; the Huawei AppGallery
+  version is under review, and the signed GitHub release is the official
+  download today.
 banner: images/raff/cover.svg
 mockups:
   - image: images/raff/ar-home.svg
@@ -83,7 +86,9 @@ challenges:
     title: No invented book data
     body: Ratings, prices and page counts only appear when the API actually
       returns them. Where a preview is unavailable, the app says so plainly
-      instead of faking a reader.
+      instead of faking a reader. Store status is stated the same way:
+      Huawei AppGallery is under review, with the signed GitHub release as
+      today's official download.
   - label: Quota
     title: Living within a free API quota
     body: Categories load lazily and cache locally, search debounces, and

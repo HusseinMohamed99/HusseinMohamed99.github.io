@@ -72,9 +72,8 @@ architecture_text: >
   Built with Flutter, Firebase Auth and Firestore on the free Spark plan, with
   Remote Config gating versions and Sentry watching crashes. 313 tests pass and
   the release was verified on an emulator; signed APKs ship through GitHub
-  Releases with CI green before merge (v2.1.1:
-  https://github.com/HusseinMohamed99/Fakahani/releases/tag/v2.1.1). Huawei
-  AppGallery submission is under review; no public store listing yet.
+  Releases with CI green before merge. The Huawei AppGallery submission is
+  under review, so the signed GitHub release is the official download today.
 architecture_flow:
   - step: Flutter UI (ar/en, RTL)
   - step: Firebase Auth

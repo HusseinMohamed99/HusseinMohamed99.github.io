@@ -5,7 +5,7 @@ period: Aug 2026 – Oct 2026
 short_description: An offline-first, guest-first expense-splitting app for
   travel friends, roommates, and work teams — record who paid, split equally or
   custom, and get a deterministic settlement engine that works out the minimum
-  number of payments needed to settle the whole group.
+  number of payments needed to settle the whole group. Live on Google Play.
 icon: images/qisma/logo.svg
 order: 7
 accent_color: "#10b981"
@@ -14,7 +14,7 @@ overview: >
   much they paid, how much they owe, and who they need to pay — without
   spreadsheets and without an account wall. A user can create a group, add
   members and expenses, and see balances and settlement suggestions as a guest,
-  before ever signing in.
+  before ever signing in. Qisma is live on Google Play.
 
 
   Money is modeled as integer minor units end to end — never floating-point — so a settlement is exactly reproducible, not "close enough." The settlement engine matches debtors against creditors to minimize the number of transfers needed to zero out a group, while an append-only expense-revision model keeps full history even as expenses are edited or deleted.
@@ -56,7 +56,7 @@ architecture_text: "Qisma follows a feature-first Flutter architecture with
   balance calculation, settlement matching) and stay independent of Flutter,
   Firebase, and the storage layer entirely, so the same rules are testable in
   isolation from the UI. Drift/SQLite is the offline-first local store, with
-  stable IDs and versioned, tested migrations. A later V1 layer adds Firebase
+  stable IDs and versioned, tested migrations. The account layer adds Firebase
   Authentication, idempotent guest-to-account migration, and cloud
   synchronization behind a trusted backend — accepted mutations get a
   server-assigned financial sequence and idempotency key, so a retried sync can
@@ -80,10 +80,10 @@ banner: images/qisma/cover.svg
 mockups:
   - image: images/qisma/13_splash.svg
     caption: Splash Screen
-  - image: images/qisma/02_create_group.svg
-    caption: Create Group
   - image: images/qisma/01_groups_list.svg
     caption: Groups
+  - image: images/qisma/02_create_group.svg
+    caption: Create Group
   - image: images/qisma/03_members.svg
     caption: Members
   - image: images/qisma/04_expense_form.svg

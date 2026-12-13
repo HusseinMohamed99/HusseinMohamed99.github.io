@@ -6,7 +6,7 @@ short_description: "A private body-metrics app that turns height, age, weight,
   waist and activity level into a full picture: BMI with an animated gauge, BMR
   and daily calorie needs, ideal weight range, body-fat estimate, health score,
   macros and water targets — with saved history and a trend chart. No account,
-  no ads, and data never leaves the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI."
+  no ads, and measurements never leave the phone. Version 2.5.2 with daily/weekly reminders, backup import and full Arabic UI."
 icon: images/bodylab/bodylab-icon.png
 order: 8
 accent_color: "#171724"
@@ -19,15 +19,15 @@ overview: >
   you are today.
 
 
-  It is private by design: no account, no ads, no server — measurements never leave the phone. Version 2.5.2 adds daily water and weekly weight reminders (Arabic or English), backup import with full validation, and a first-launch privacy prompt — on top of the water tracker, macros donut, BMI scale bar, goal ETA, kg/lb units, history statistics with CSV export, and body-fat classification, all in the Neon Lab design.
+  It is private by design: no account, no ads — measurements never leave the phone. Version 2.5.2 adds daily water and weekly weight reminders (Arabic or English), backup import with full validation, and a first-launch privacy prompt — on top of the water tracker, macros donut, BMI scale bar, goal ETA, kg/lb units, history statistics with CSV export, and body-fat classification, all in the Neon Lab design.
 stats:
   - number: 2.5.2
     label: Current version — reminders, backup import, Arabic UI
   - number: 63.2 MB
-    label: Signed Android APK, also published on Huawei AppGallery (2.2.0)
+    label: Signed Android APK; Huawei AppGallery carries 2.2.0, with the 2.5.2 upgrade under review there
   - number: "0"
-    label: Accounts, ads or servers — data stays on the device
-  - number: "26"
+    label: Accounts or ads — measurements stay on the device
+  - number: "95"
     label: Passing tests guarding the health calculations
   - number: 10+
     label: Metrics from a single check, BMI to water target
@@ -69,7 +69,9 @@ architecture_text: >
   unit-tested Dart so every formula is verified independently of the UI. History
   lives in local storage only; Firebase Remote Config drives the version gate
   and Sentry watches for crashes. Releases are signed and shipped through
-  Fastlane and GitHub Actions.
+  Fastlane and GitHub Actions. BodyLab is published on Huawei AppGallery
+  (2.2.0) with the 2.5.2 upgrade under review there; the signed 2.5.2 APK is
+  available now through the landing page.
 architecture_flow:
   - step: Inputs
   - step: Validation
@@ -103,7 +105,7 @@ challenges:
       accents and the gauge.
   - label: Release
     title: A signed, gated release pipeline
-    body: Shipping a signed Android App Bundle with secrets kept out of the repo, a
+    body: Shipping signed Android releases with secrets kept out of the repo, a
       Remote Config version gate for forced updates, and crash reporting from
       day one — the full production setup for a personal app.
 tech_tags:
