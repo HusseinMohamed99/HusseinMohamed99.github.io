@@ -1,6 +1,7 @@
 ---
 name: Baddilha (بدّلها)
 category: Barter Marketplace · Arabic & English
+badge: Freelance Project
 period: Feb – Mar 2023
 short_description: "A barter app for swapping what you have for what you need:
   post an ad with photos, browse categories, and send a swap request offering
@@ -12,7 +13,7 @@ icon: images/baddilha/icon.svg
 order: 10
 accent_color: "#2B3A8F"
 overview: >
-  Baddilha (بدّلها) is a barter marketplace: instead of buying and selling, you
+  Baddilha (بدّلها) was a freelance client project built in February–March 2023: a barter marketplace where, instead of buying and selling, you
   post what you have, browse what others offer, and propose a swap — your item
   for theirs. Ads live in eight categories with twenty-seven subcategories,
   each in Arabic and English, and search and filters narrow the feed down to
