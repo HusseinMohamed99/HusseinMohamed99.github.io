@@ -175,7 +175,7 @@ function renderStaticProjectPage(slug, p) {
   const pageTitle = `${p.name} — Case Study | Hussein Mohamed`;
   const pageDesc = p.short_description || "";
   const canonicalUrl = `${ORIGIN}/projects/${slug}/`;
-  const ogImageUrl = `${ORIGIN}/images/og/${slug}.png`;
+  const ogImageUrl = `${ORIGIN}/images/og/${slug}.${["tripso","x_5_fitness"].includes(slug) ? "svg" : "png"}`;
 
   const jsonLd = {
     "@context": "https://schema.org",

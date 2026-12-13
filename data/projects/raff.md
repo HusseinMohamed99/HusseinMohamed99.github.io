@@ -86,7 +86,7 @@ challenges:
     title: No invented book data
     body: Ratings, prices and page counts only appear when the API actually
       returns them. Where a preview is unavailable, the app says so plainly
-      instead of faking a reader. Store status is stated the same way:
+      instead of faking a reader. Store status is stated the same way —
       Huawei AppGallery is under review, with the signed GitHub release as
       today's official download.
   - label: Quota
