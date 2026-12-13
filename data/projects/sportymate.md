@@ -4,34 +4,35 @@ category: Sports Booking Marketplace · Android & iOS · Arabic/English · Octop
   Software Solutions
 badge: Company Project
 period: Jun 2025 – Aug 2025
-short_description: Two-sided sports booking marketplace built at Octopus
-  Software Solutions, connecting players with trainers and clubs. Players book
-  sessions and pay through Paymob; trainers publish their own schedule, approve
-  requests, verify attendance by QR scan, and track earnings — one Flutter
-  binary serving both roles, bilingual Arabic/English, built on Cubit +
-  HydratedBloc over a Retrofit/Dio layer and shipped by an automated Fastlane
-  pipeline.
+short_description: Two-sided sports booking marketplace built and delivered at
+  Octopus Software Solutions (2025), connecting players with trainers and
+  clubs. Players booked sessions and paid through Paymob; trainers published
+  their own schedule, approved requests, verified attendance by QR scan, and
+  tracked earnings — one Flutter binary serving both roles, bilingual
+  Arabic/English, built on Cubit + HydratedBloc over a Retrofit/Dio layer and
+  shipped by an automated Fastlane pipeline.
 icon: images/sportymate/sporty_icon.png
 order: 13
 accent_color: "#202E94"
 overview: >
-  SportyMate is a two-sided sports booking marketplace for Android and iOS,
-  built for players who want to find and book training and for trainers who want
-  to sell it. Players browse sports categories, clubs and trainers, request a
-  session on a trainer's published schedule, pay for it once the trainer
-  confirms, and check in on the day with a QR scan. Trainers publish their own
-  availability, work through incoming requests, connect their own payment
-  account, and track what they've earned.
+  SportyMate was a two-sided sports booking marketplace for Android and iOS,
+  built and delivered at Octopus Software Solutions in 2025 for players who
+  wanted to find and book training and for trainers who wanted to sell it.
+  Players browsed sports categories, clubs and trainers, requested a session
+  on a trainer's published schedule, paid for it once the trainer confirmed,
+  and checked in on the day with a QR scan. Trainers published their own
+  availability, worked through incoming requests, connected their own payment
+  account, and tracked what they had earned.
 
 
-  Everything is bilingual Arabic/English and RTL-native, and the same binary renders two genuinely different products: the role a user signs up under decides their tabs, their home screen, and which half of the API they talk to. I built and shipped the Flutter client end to end, including the networking layer, the offline-warm caching strategy, and the Android CI/CD pipeline.
+  Everything was bilingual Arabic/English and RTL-native, and the same binary rendered two genuinely different products: the role a user signed up under decided their tabs, their home screen, and which half of the API they talked to. I built and delivered the Flutter client end to end, including the networking layer, the offline-warm caching strategy, and the Android CI/CD pipeline.
 stats:
   - number: 2-in-1
     label: Player and trainer products from a single binary
   - number: AR / EN
     label: ~500 localized strings, RTL-native throughout
   - number: CI/CD
-    label: Every push builds and distributes an APK automatically
+    label: Every push built and distributed an APK automatically
 capabilities:
   - icon: 🔀
     title: Two Products, One Build
@@ -123,20 +124,20 @@ mockups:
     caption: Sporty Mate Home
   - image: images/uploads/all-categories.png
     caption: All Categories
+  - image: images/uploads/all-clubs.png
+    caption: All Clubs
   - image: images/uploads/club-when-selected.png
     caption: Club Details
   - image: images/uploads/request-details.png
     caption: Request Details
   - image: images/uploads/home-coach.png
     caption: Home Coach
-  - image: images/uploads/all-clubs.png
-    caption: All Clubs
   - image: images/uploads/create-session.png
     caption: Create Session
-  - image: images/uploads/request-details-for-coach.png
-    caption: Request Details For Coach
   - image: images/uploads/requests-screen-coach.png
     caption: Requests Screen Coach
+  - image: images/uploads/request-details-for-coach.png
+    caption: Request Details For Coach
   - image: images/uploads/coach-profile.png
     caption: Coach Profile
 challenges:

@@ -114,8 +114,10 @@ banner: images/systempro/systempro-cover-v3.svg
 mockups:
   - image: images/systempro/design-login-light.svg
     caption: Log in — Light (Design)
-  - image: images/systempro/design-home-dark.svg
-    caption: Home — Dark (Design)
+  - image: images/systempro/design-home-light.svg
+    caption: Home — Light (Design)
+  - image: images/systempro/design-search-light.svg
+    caption: Search — Light (Design)
   - image: images/systempro/design-results-light.svg
     caption: Search Results — Light (Design)
   - image: images/systempro/design-details-dark.svg
@@ -124,14 +126,12 @@ mockups:
     caption: Company Profile — Light (Design)
   - image: images/systempro/design-favorites-dark.svg
     caption: Favorites — Dark (Design)
-  - image: images/systempro/design-search-light.svg
-    caption: Search — Light (Design)
   - image: images/systempro/design-profile-dark.svg
     caption: Profile — Dark (Design)
+  - image: images/systempro/design-home-dark.svg
+    caption: Home — Dark (Design)
   - image: images/systempro/design-login-dark.svg
     caption: Log in — Dark (Design)
-  - image: images/systempro/design-home-light.svg
-    caption: Home — Light (Design)
 challenges:
   - label: Pagination
     title: Sorting a cursor-paginated list correctly
