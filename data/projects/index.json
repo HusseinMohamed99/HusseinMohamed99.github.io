@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T04:47:25.164Z",
+  "generated": "2026-12-13T13:50:35.993Z",
   "count": 18,
   "projects": [
     {
@@ -8,7 +8,7 @@
       "category": "Fintech · iOS & Android · Saudi Market",
       "badge": "Company Project",
       "period": "Sep 2025 – Sep 2026",
-      "short_description": "Company project — company project — production fintech app used by real merchants across Saudi Arabia for invoicing, payment processing, and transaction management. Features biometric login, NearPay SDK tap-to-pay, HyperPay card payments, sub-account management, Firebase Remote Config feature flags, and full Arabic/English localization.",
+      "short_description": "Company project — production fintech app used by real merchants across Saudi Arabia for invoicing, payment processing, and transaction management. Features biometric login, NearPay SDK tap-to-pay, HyperPay card payments, sub-account management, Firebase Remote Config feature flags, and full Arabic/English localization.",
       "icon": "images/tuwaiq-pay/tuwaiq_icon.png",
       "order": 1,
       "accent_color": "#1D5CFF",
@@ -471,7 +471,7 @@
       "name": "أخبار دلوقتي",
       "category": "Arabic News · Egypt-First",
       "period": 2022,
-      "short_description": "Arabic news app that starts with Egypt, then the Arab world and the world: story-circle sections, a live breaking ticker, ranked top stories, and every article opening with a two-line summary. Search, save and share — no ads and no account. Version 2.3.0 (61.1 MB) with «اهتماماتي» personal topics feed.",
+      "short_description": "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.0 (61.6 MB), no ads and no account.",
       "icon": "images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png",
       "order": 11,
       "accent_color": "#0B6B4F",
@@ -486,7 +486,7 @@
           "tag": "Dio"
         },
         {
-          "tag": "NewsAPI"
+          "tag": "Official RSS feeds"
         },
         {
           "tag": "cached_network_image"
