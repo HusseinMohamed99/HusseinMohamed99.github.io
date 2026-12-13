@@ -83,7 +83,7 @@ architecture_flow:
   - step: Search and filters narrow the places
   - step: Planner distributes places across days with budget and countdown
   - step: Keepsakes and plans sync per user through Firestore
-banner: images/tripso/tripso-cover-v2.png
+banner: images/tripso/tripso-cover-v3.svg
 mockups:
   - caption: Onboarding
     image: images/tripso/onboarding-dark.webp

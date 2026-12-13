@@ -95,7 +95,7 @@ tech_tags:
   - tag: Dio
   - tag: GitHub Actions
   - tag: Fastlane
-banner: images/tuwaiq-pay/Tuwaiq G ScreenshotsBanner.jpg
+banner: images/tuwaiq-pay/tuwaiq-cover.svg
 architecture_text: >
   The app is split into clear data / domain / presentation layers, with Riverpod
   (codegen + freezed state) managing everything above the repository boundary.
