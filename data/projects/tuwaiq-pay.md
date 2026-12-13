@@ -1,9 +1,9 @@
 ---
 name: Tuwaiq Pay
 category: Fintech · iOS & Android · Saudi Market
-badge: Featured Project
+badge: Company Project
 period: Sep 2025 – Sep 2026
-short_description: Production fintech app used by real merchants across Saudi
+short_description: Company project — production fintech app used by real merchants across Saudi
   Arabia for invoicing, payment processing, and transaction management. Features
   biometric login, NearPay SDK tap-to-pay, HyperPay card payments, sub-account
   management, Firebase Remote Config feature flags, and full Arabic/English
@@ -12,11 +12,9 @@ icon: images/tuwaiq-pay/tuwaiq_icon.png
 order: 1
 accent_color: "#1D5CFF"
 overview: >
-  Tuwaiq Pay is a production fintech app used by real merchants across Saudi
+  Tuwaiq Pay was a company project: a production fintech app used by real merchants across Saudi
   Arabia to manage invoicing, accept in-person and card payments, and track
-  transactions. From September 2025 to September 2026 I owned the mobile stack end to end —
-  from the Clean Architecture foundation to the pipeline that shipped builds
-  to the App Store and Google Play.
+  transactions. From September 2025 to September 2026 I built and shipped the mobile side end to end — from the Clean Architecture foundation to the pipeline that released builds to the App Store and Google Play.
 
 
   The app integrates three payment providers (NearPay NFC tap-to-pay, HyperPay, and Geidea) behind a single interface, so merchants can accept payments however their customers pay, without the app ever feeling like three different apps stitched together.
