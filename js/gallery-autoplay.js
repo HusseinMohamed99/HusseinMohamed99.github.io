@@ -5,7 +5,7 @@
   "use strict";
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-  var SELECTORS = ".gallery, .gal, .strip, .flash-row, .cs-mockup-grid, [data-gallery-autoplay]";
+  var SELECTORS = ".gallery, .gal, .strip, .flash-row, [data-gallery-autoplay]";
   var STEP_MS = 2800, RESUME_MS = 6000;
 
   function imgs(el) { return el.querySelectorAll("img").length; }
