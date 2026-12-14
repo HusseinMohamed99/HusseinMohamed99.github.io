@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-title-en="Privacy Policy — BodyLab" data-title-ar="سياسة الخصوصية — BodyLab">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg"/>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — BodyLab</title>
+<meta name="description" content="Privacy policy for BodyLab, a local-first body metrics app by HSM Software. Available in English, Arabic and Simplified Chinese.">
+<meta name="theme-color" content="#0A6EF5">
+<link rel="canonical" href="https://husseinmohamed99.github.io/privacy/bodylab/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400&family=Geist+Mono:wght@400;500&family=Noto+Naskh+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:#faf8f3; --surface:#f4f2eb; --card:#ffffff;
+    --ink:#0f0e0b; --ink2:#2a2926; --muted:#807f76;
+    --border:#e8e5dc; --border2:#cbc8bc;
+    --hsm-blue:#0A6EF5; --hsm-blue-text:#0B63DD; --hsm-blue-soft:#E7F0FE;
+    --hsm-blue-border:rgba(10,110,245,.28);
+    --hero-ink:#ffffff; --hero-ink2:rgba(255,255,255,.80);
+    --hero-a:#04255C; --hero-b:#0A6EF5; --hero-c:#1E8BFF;
+    --bar:rgba(250,248,243,.82); --bar-border:#e3dfd4;
+    --shadow:0 1px 2px rgba(15,14,11,.04), 0 12px 34px rgba(15,14,11,.07);
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+    --sans:'Cabinet Grotesk',ui-sans-serif,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+    --mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --arabic:'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif;
+  }
+  @media (prefers-color-scheme:dark) {
+    :root:not([data-theme="light"]) {
+      --cream:#101010; --surface:#191917; --card:#1d1c1a;
+      --ink:#f0ede8; --ink2:#d3cfc8; --muted:#94918a;
+      --border:#2c2a26; --border2:#403d36;
+      --hsm-blue:#4D9BFF; --hsm-blue-text:#6FAEFF; --hsm-blue-soft:#0E2348;
+      --hsm-blue-border:rgba(77,155,255,.38);
+      --hero-a:#04142F; --hero-b:#0A4EAE; --hero-c:#1470D8;
+      --bar:rgba(16,16,16,.84); --bar-border:#2c2a26;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 34px rgba(0,0,0,.45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --cream:#101010; --surface:#191917; --card:#1d1c1a;
+    --ink:#f0ede8; --ink2:#d3cfc8; --muted:#94918a;
+    --border:#2c2a26; --border2:#403d36;
+    --hsm-blue:#4D9BFF; --hsm-blue-text:#6FAEFF; --hsm-blue-soft:#0E2348;
+    --hsm-blue-border:rgba(77,155,255,.38);
+    --hero-a:#04142F; --hero-b:#0A4EAE; --hero-c:#1470D8;
+    --bar:rgba(16,16,16,.84); --bar-border:#2c2a26;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 34px rgba(0,0,0,.45);
+  }
+  *,*::before,*::after { box-sizing:border-box }
+  html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:86px }
+  body {
+    margin:0; background:var(--cream); color:var(--ink);
+    font-family:var(--sans); font-size:16.5px; line-height:1.68;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden; overflow-x:clip;
+  }
+  main { max-width:720px; margin:0 auto; padding:0 20px 76px }
+
+  .skip {
+    position:absolute; inset-inline-start:-9999px; top:0; z-index:99;
+    background:var(--hsm-blue); color:#fff; padding:10px 16px;
+    border-radius:0 0 8px 0; font-family:var(--mono); font-size:13px;
+  }
+  .skip:focus { inset-inline-start:0 }
+
+  /* ---------------------------------------------------------------- bar --
+     Sticky, so the language switch is reachable from anywhere in a policy
+     that runs to thirty sections. */
+  .topbar {
+    position:sticky; top:0; z-index:20;
+    display:flex; align-items:center; gap:12px;
+    padding:9px 20px;
+    background:var(--bar); border-bottom:1px solid var(--bar-border);
+    -webkit-backdrop-filter:saturate(180%) blur(14px);
+    backdrop-filter:saturate(180%) blur(14px);
+  }
+  /* The glyph, not the full lockup: the lockup's "HSM SOFTWARE" line is
+     illegible at bar height, so the wordmark is set in type beside it and the
+     full lockup is saved for the footer, where it has room. */
+  .brand { display:inline-flex; align-items:center; gap:9px; flex:none; text-decoration:none }
+  .brand img { display:block; width:auto; height:26px }
+  .brand .wordmark {
+    font-family:var(--sans); font-weight:700; font-size:15px; letter-spacing:-.01em;
+    color:var(--ink); white-space:nowrap;
+  }
+  .brand .wordmark .light { font-weight:400; color:var(--muted) }
+  .brand .on-dark { display:none }
+  @media (prefers-color-scheme:dark) {
+    :root:not([data-theme="light"]) .brand .on-light { display:none }
+    :root:not([data-theme="light"]) .brand .on-dark { display:block }
+  }
+  :root[data-theme="dark"] .brand .on-light { display:none }
+  :root[data-theme="dark"] .brand .on-dark { display:block }
+  .brand:hover img { opacity:.82 }
+
+  .bar-rule { flex:none; width:1px; height:20px; background:var(--border2); opacity:.9 }
+  .bar-app {
+    flex:1 1 auto; min-width:0;
+    font-family:var(--mono); font-size:11.5px; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--muted);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  }
+  [dir="rtl"] .bar-app { font-family:var(--arabic); letter-spacing:0; font-size:13px }
+  @media (max-width:520px) { .bar-rule, .bar-app { display:none } }
+
+  /* --- language switch: a segmented control, not two loose buttons --- */
+  .lang {
+    flex:none; margin-inline-start:auto; display:flex; gap:2px; padding:3px;
+    background:var(--surface); border:1px solid var(--border2); border-radius:999px;
+  }
+  .lang button {
+    display:inline-flex; align-items:center; justify-content:center;
+    min-height:34px;   /* a comfortable tap target, not the 26px the text alone gives */
+    font-family:var(--mono); font-size:12px; font-weight:500; letter-spacing:.06em;
+    padding:4px 15px; border-radius:999px; cursor:pointer; border:1px solid transparent;
+    background:transparent; color:var(--ink2); line-height:1.2;
+    transition:background .16s,color .16s,box-shadow .16s;
+  }
+  .lang button:hover { color:var(--hsm-blue-text) }
+  .lang button[aria-pressed="true"] {
+    background:var(--hsm-blue); color:#fff;
+    box-shadow:0 1px 2px rgba(10,110,245,.35), 0 2px 8px rgba(10,110,245,.28);
+  }
+  .lang button[lang="ar"] { font-family:var(--arabic); font-size:13.5px; letter-spacing:0; padding-block:4px }
+  /* Phone: tighten the bar rather than drop the wordmark — the brand is the
+     point of the header. Only below 360px is there genuinely no room. */
+  @media (max-width:430px) {
+    .topbar { padding-inline:14px; gap:8px }
+    .brand img { height:23px }
+    .brand .wordmark { font-size:14px }
+    .lang { padding:2px }
+    .lang button { padding:4px 12px; font-size:11.5px }
+    .lang button[lang="ar"] { font-size:12.5px }
+  }
+  @media (max-width:359px) { .brand .wordmark { display:none } }
+
+  /* --------------------------------------------------------------- hero --
+     Full-bleed: the margin trick, not 100vw, so a scrollbar cannot push the
+     band wider than the viewport. body has overflow-x:clip as the guard. */
+  header {
+    position:relative; isolation:isolate; overflow:hidden;
+    margin-inline:calc(50% - 50vw); margin-bottom:44px;
+    /* The padding is the exact inverse of the margin, so the hero's text lands
+       on the same baseline column as the body no matter how wide the
+       scrollbar is — no viewport arithmetic to get wrong. */
+    padding:58px calc(50vw - 50%) 52px;
+    background:
+      radial-gradient(120% 140% at 88% -10%, var(--hero-c) 0%, transparent 55%),
+      radial-gradient(90% 120% at 0% 110%, var(--hero-b) 0%, transparent 60%),
+      linear-gradient(140deg, var(--hero-a) 0%, var(--hero-b) 100%);
+    color:var(--hero-ink);
+  }
+  /* A faint dot field over the gradient — texture, not decoration you notice. */
+  header::before {
+    content:""; position:absolute; inset:0; z-index:-1; opacity:.5;
+    background-image:radial-gradient(rgba(255,255,255,.22) 1px, transparent 1px);
+    background-size:22px 22px;
+    -webkit-mask-image:linear-gradient(200deg, #000 0%, transparent 72%);
+    mask-image:linear-gradient(200deg, #000 0%, transparent 72%);
+  }
+  .eyebrow {
+    display:inline-flex; align-items:center; gap:9px;
+    margin:0 0 20px; padding:6px 13px 6px 9px;
+    background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.22);
+    border-radius:999px; backdrop-filter:blur(4px);
+    font-family:var(--mono); font-size:11.5px; letter-spacing:.13em;
+    text-transform:uppercase; color:var(--hero-ink);
+  }
+  .eyebrow .pip {
+    width:7px; height:7px; border-radius:2px; background:#8FC2FF;
+    box-shadow:0 0 0 3px rgba(143,194,255,.22);
+  }
+  [dir="rtl"] .eyebrow { font-family:var(--arabic); letter-spacing:0; font-size:13px; padding:5px 9px 5px 13px }
+  header h1 {
+    font-family:var(--serif); font-weight:700; font-size:clamp(34px,7.5vw,54px);
+    line-height:1.02; letter-spacing:-.022em; margin:0; color:var(--hero-ink);
+    text-wrap:balance;
+  }
+  header .app-line {
+    margin:14px 0 0; font-size:19px; color:var(--hero-ink2); max-width:46ch;
+  }
+  .updated {
+    display:inline-block; margin:26px 0 0; padding:5px 12px;
+    background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2);
+    border-radius:6px;
+    font-family:var(--mono); font-size:12px; letter-spacing:.04em; color:var(--hero-ink2);
+  }
+  [dir="rtl"] .updated { font-family:var(--arabic); letter-spacing:0; font-size:13.5px }
+
+  /* --------------------------------------------------------------- body --
+     h2s are numbered by CSS counter: a legal document should look like one,
+     and a reader quoting "section 12" needs the number to be there. */
+  #policy-en, #policy-ar { counter-reset:sec }
+  h2 {
+    counter-increment:sec;
+    display:flex; align-items:baseline; gap:12px;
+    font-family:var(--serif); font-weight:700; font-size:25px; line-height:1.22;
+    margin:52px 0 14px; scroll-margin-top:86px; text-wrap:balance;
+  }
+  h2::before {
+    content:counter(sec,decimal-leading-zero);
+    flex:none; font-family:var(--mono); font-size:12.5px; font-weight:500;
+    letter-spacing:.06em; color:var(--hsm-blue-text);
+    padding-top:.42em;
+  }
+  /* The Arabic panel numbers its sections in Arabic-Indic digits, matching
+     the numerals inside the translated text itself. */
+  [lang="ar"] h2::before { content:counter(sec,arabic-indic); font-family:var(--arabic); padding-top:.3em }
+  h2:first-of-type { margin-top:0 }
+  h3 { font-family:var(--serif); font-weight:700; font-size:18.5px; margin:30px 0 10px; color:var(--ink2) }
+  p { margin:0 0 15px }
+  ul,ol { margin:0 0 15px; padding-inline-start:24px }
+  li { margin-bottom:9px }
+  li::marker { color:var(--hsm-blue) }
+  a { color:var(--hsm-blue-text); text-underline-offset:3px; text-decoration-thickness:1px }
+  a:hover { text-decoration-thickness:2px }
+  strong { font-weight:600; color:var(--ink) }
+  code {
+    font-family:var(--mono); font-size:.84em; background:var(--surface);
+    border:1px solid var(--border); border-radius:5px; padding:1.5px 6px;
+  }
+  hr { border:0; height:1px; margin:40px 0; background:linear-gradient(90deg,var(--border2),transparent) }
+  .table-wrap {
+    overflow-x:auto; margin:0 0 15px;
+    border:1px solid var(--border); border-radius:10px; background:var(--card);
+  }
+  table { border-collapse:collapse; width:100%; font-size:14.5px }
+  th,td { border-bottom:1px solid var(--border); padding:11px 13px; text-align:start; vertical-align:top }
+  tr:last-child td { border-bottom:0 }
+  th { background:var(--surface); font-weight:600; font-size:12px; font-family:var(--mono);
+       letter-spacing:.07em; text-transform:uppercase; color:var(--muted) }
+  [dir="rtl"] th { font-family:var(--arabic); letter-spacing:0; font-size:14px; text-transform:none }
+
+  .note {
+    position:relative; background:var(--hsm-blue-soft);
+    border:1px solid var(--hsm-blue-border);
+    border-radius:12px; padding:18px 20px; margin:0 0 15px;
+  }
+  .note::before {
+    content:""; position:absolute; inset-block:14px; inset-inline-start:0;
+    width:3px; border-radius:999px; background:var(--hsm-blue);
+  }
+  .note p:last-child { margin-bottom:0 }
+
+  /* The lede: the one paragraph a reader who reads nothing else should read. */
+  .intro {
+    font-family:var(--serif); font-weight:400; font-size:21px; line-height:1.5;
+    color:var(--ink2); margin:0 0 42px; text-wrap:pretty;
+  }
+  [lang="ar"] .intro { font-family:var(--arabic); font-size:19px; line-height:1.9 }
+
+  .contact {
+    margin-top:52px; padding:26px 26px 22px;
+    background:var(--surface); border:1px solid var(--border); border-radius:16px;
+  }
+  .contact h2 { margin-top:0 }
+  .contact p:last-child { margin-bottom:0 }
+
+  .siblings {
+    margin:-16px 0 34px; display:flex; flex-wrap:wrap; gap:10px;
+  }
+  /* An explicit display defeats the hidden attribute — restore it. */
+  .siblings[hidden] { display:none }
+  .siblings a {
+    display:inline-block; text-decoration:none;
+    font-family:var(--mono); font-size:12.5px; letter-spacing:.03em;
+    color:var(--hsm-blue-text); background:var(--card);
+    border:1px solid var(--border2); border-radius:999px; padding:7px 15px;
+    transition:border-color .16s, background .16s;
+  }
+  .siblings a:hover { border-color:var(--hsm-blue); background:var(--hsm-blue-soft) }
+  [dir="rtl"] .siblings a { font-family:var(--arabic); letter-spacing:0; font-size:14px }
+
+  .page-foot {
+    margin-top:64px; padding:26px 0 0; border-top:1px solid var(--border);
+    font-size:14px; color:var(--muted);
+  }
+  .page-foot p { margin:0 0 9px }
+  .page-foot a { color:var(--muted); text-decoration:underline }
+  .page-foot a:hover { color:var(--hsm-blue-text) }
+  .foot-mark { display:block; height:52px; width:auto; margin:0 0 16px; opacity:.72 }
+  .foot-mark.on-dark { display:none }
+  @media (prefers-color-scheme:dark) {
+    :root:not([data-theme="light"]) .foot-mark.on-light { display:none }
+    :root:not([data-theme="light"]) .foot-mark.on-dark { display:block }
+  }
+  :root[data-theme="dark"] .foot-mark.on-light { display:none }
+  :root[data-theme="dark"] .foot-mark.on-dark { display:block }
+
+  /* -------------------------------------------------------------- arabic */
+  [lang="ar"] { font-family:var(--arabic); line-height:2.02 }
+  [lang="ar"] h1,[lang="ar"] h2,[lang="ar"] h3 { font-family:var(--arabic); line-height:1.6 }
+  [lang="ar"] h1 { font-size:clamp(30px,6.5vw,44px); letter-spacing:0 }
+  [lang="ar"] .ltr { unicode-bidi:isolate; direction:ltr; display:inline-block }
+  [lang="ar"] code { unicode-bidi:isolate; direction:ltr }
+
+  :where(a,button):focus-visible { outline:2px solid var(--hsm-blue); outline-offset:3px; border-radius:4px }
+  @media (prefers-reduced-motion:reduce) { *{transition:none!important;animation:none!important;scroll-behavior:auto} }
+  @media print {
+    .topbar,.skip { display:none }
+    header { background:none; color:#000; margin-inline:0; padding-inline:0 }
+    header h1,.eyebrow,.updated { color:#000 }
+    body { overflow:visible }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#policy">Skip to the policy</a>
+  <div class="topbar">
+    <a class="brand" href="../../" aria-label="HSM Software">
+      <img class="on-light" src="../../images/brand/hsm-mark-light.png" alt="" aria-hidden="true" width="381" height="160">
+      <img class="on-dark" src="../../images/brand/hsm-mark-dark.png" alt="" aria-hidden="true" width="417" height="160">
+      <span class="wordmark">HSM<span class="light"> Software</span></span>
+    </a>
+    <span class="bar-rule" aria-hidden="true"></span>
+    <span class="bar-app" id="bar-app" data-en="BodyLab" data-ar="BodyLab">BodyLab</span>
+    <div class="lang" role="group" aria-label="Language / اللغة">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="ar" aria-pressed="false" lang="ar">العربية</button>
+    </div>
+  </div>
+
+<main id="policy">
+  <div id="policy-en" lang="en" dir="ltr">
+    <header>
+      <p class="eyebrow"><span class="pip" aria-hidden="true"></span>BodyLab</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated 14 December 2026 &middot; Applies to BodyLab 2.5.10</p>
+    </header>
+    <h2>The short version</h2>
+    <p>BodyLab has no user accounts, no sign-in, and no server of its own. Your body
+    data — inputs, check history, water intake, weight log and settings — stays
+    <strong>only on your device</strong>. It does not show ads, contains no advertising or
+    analytics trackers, and your data is never sold.</p>
+    <p>Two limited technical services are used: <strong>Firebase Remote Config</strong> to check
+    whether your app version is still supported, and <strong>Sentry</strong> crash reporting with
+    no personal identifiers. Neither receives your body measurements.</p>
+    <hr />
+    <h2>Who we are</h2>
+    <p>BodyLab is a body-metrics app: BMI, BMR, daily calories, macros, ideal weight,
+    body fat, water goal, history and weight logging, in English and Arabic.</p>
+    <p><strong>Contact:</strong> <a href="mailto:hussein.mohamed.software@gmail.com">hussein.mohamed.software@gmail.com</a></p>
+    <h2>No accounts, no backend</h2>
+    <p>BodyLab has no registration, no login, and no BodyLab-operated server. Nothing
+    you enter is associated with an identity, because the app never establishes one.</p>
+    <h2>What is stored on your device</h2>
+    <ul>
+      <li>Your inputs: gender, height, age, weight, activity level, target weight, waist</li>
+      <li>Your last 20 checks (BMI, calories, health score, date)</li>
+      <li>Water intake per day and your weight log</li>
+      <li>Settings: language, units, reminder times, onboarding and privacy-prompt state</li>
+    </ul>
+    <p>All of it is stored locally (SharedPreferences), never uploaded, and not visible
+    to us. You can delete individual history entries or clear all data in the app;
+    uninstalling BodyLab removes all local data permanently. There is no copy
+    anywhere else.</p>
+    <h2>Notifications</h2>
+    <p>Water and weight reminders are <strong>local notifications</strong>, scheduled on your device
+    at the times you choose. They work offline, use inexact scheduling, and send
+    nothing anywhere. Notification permission is optional and revocable in your
+    device settings at any time.</p>
+    <h2>Backup and export files</h2>
+    <p>When you export a backup, history CSV, or share a result/history image card,
+    BodyLab creates a file and hands it to your device's share sheet. <strong>You</strong> choose
+    where it goes. Importing a backup reads only the file you pick. These files
+    contain your data, so treat them like any personal document.</p>
+    <h2>Update checks (Firebase Remote Config)</h2>
+    <p>On startup BodyLab asks Google's Firebase Remote Config whether this version
+    is still supported (<code>latest_version</code>, <code>min_supported_version</code>,
+    <code>force_update_enabled</code>). The request carries no account and none of your data;
+    like any internet request it reveals your IP address, and Firebase assigns the
+    installation a random identifier. Google Analytics is disabled and no analytics
+    SDK ships in the app. If the check fails, the app opens normally and works
+    fully offline.</p>
+    <h2>Crash reporting (Sentry)</h2>
+    <p>If the app crashes, a technical report (error, stack trace, device/OS and app
+    version) is sent to Sentry so it can be fixed. It contains no body measurements,
+    no inputs, and no personal identifiers (<code>sendDefaultPii</code> is disabled).</p>
+    <h2>Advertising and analytics</h2>
+    <p>BodyLab contains <strong>no advertising</strong> and <strong>no analytics or tracking SDKs</strong>. We do
+    not measure your usage, build a profile, or sell or share data with anyone.</p>
+    <h2>Children</h2>
+    <p>BodyLab is not directed at children and does not knowingly collect personal
+    information from anyone, because it does not collect personal information at all.</p>
+    <h2>Your rights</h2>
+    <p>Because BodyLab holds no personal data on any server, your data is already —
+    and only — in your hands: on your device, deletable in the app, and erased by
+    uninstalling.</p>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes materially, the updated version will be published here
+    with a new "last updated" date, at its permanent home:
+    <a href="https://husseinmohamed99.github.io/privacy/bodylab/">https://husseinmohamed99.github.io/privacy/bodylab/</a></p>
+    <h2>Contact</h2>
+    <p>Questions about this policy, or about your data, go to <a href="mailto:hussein.mohamed.software@gmail.com">hussein.mohamed.software@gmail.com</a>.</p>
+    <hr />
+    <div lang="zh-Hans">
+    <h2>隐私政策（简体中文）</h2>
+    <p>BodyLab 没有用户账户、无需登录，也没有自己的服务器。您的身体数据（输入、检查历史、饮水记录、体重记录和设置）仅保存在您的设备本地，不会上传。应用不展示广告，不包含广告或分析追踪工具，也不会出售您的数据。</p>
+    <p>应用仅使用两项有限的技术服务：Firebase Remote Config 用于检查当前版本是否仍受支持（不发送身体数据，Google Analytics 已禁用）；Sentry 用于崩溃报告（不包含身体测量数据或个人标识符）。</p>
+    <p>提醒为本地通知，在您的设备上按您选择的时间触发，离线可用。导出备份、CSV 或分享图片时，应用会生成文件并交给系统分享面板，由您决定去向；导入备份时仅读取您选择的文件。</p>
+    <p>您可以随时在应用内删除单条历史记录或清除全部数据；卸载应用将永久删除所有本地数据。如对本政策有疑问，请联系 <a href="mailto:hussein.mohamed.software@gmail.com">hussein.mohamed.software@gmail.com</a>。</p>
+    </div>
+    <div class="page-foot">
+      <img class="foot-mark on-light" src="../../images/brand/hsm-logo-light.png" alt="HSM Software" width="443" height="240">
+      <img class="foot-mark on-dark" src="../../images/brand/hsm-logo-dark.png" alt="" aria-hidden="true" width="443" height="240">
+      <p><a href="../">All HSM Software privacy policies</a> · <a href="/">Portfolio</a></p>
+    </div>
+  </div>
+
+  <div id="policy-ar" lang="ar" dir="rtl" hidden>
+    <header>
+      <p class="eyebrow"><span class="pip" aria-hidden="true"></span>BodyLab</p>
+      <h1>سياسة الخصوصية</h1>
+      <p class="updated">آخر تحديث ١٤ ديسمبر ٢٠٢٦ &middot; ينطبق على إصدار BodyLab 2.5.10</p>
+    </header>
+    <h2>الخلاصة في سطور</h2>
+    <p>BodyLab مفيهوش حسابات ولا تسجيل دخول ولا سيرفر خاص بيه. بيانات جسمك — مدخلاتك
+    وسجل فحوصاتك وكمية المية وسجل وزنك وإعداداتك — بتفضل <strong>على جهازك بس</strong>.
+    مفيش إعلانات ولا أدوات تتبّع أو تحليلات، وبياناتك مش بتتباع أبدًا.</p>
+    <p>فيه خدمتين تقنيتين محدودتين: <strong>Firebase Remote Config</strong> للتأكد إن إصدارك لسه
+    مدعوم، و<strong>Sentry</strong> لتقارير الأعطال من غير أي بيانات تدل عليك. ولا واحدة فيهم
+    بتستلم قياسات جسمك.</p>
+    <hr />
+    <h2>إحنا مين</h2>
+    <p>BodyLab تطبيق قياسات جسم: مؤشر كتلة الجسم، معدل الحرق، سعرات اليوم، العناصر
+    الغذائية، الوزن المثالي، نسبة الدهون، هدف المية، السجل وتسجيل الوزن، بالعربي والإنجليزي.</p>
+    <p><strong>للتواصل:</strong> <a href="mailto:hussein.mohamed.software@gmail.com">hussein.mohamed.software@gmail.com</a></p>
+    <h2>مفيش حسابات ولا سيرفر</h2>
+    <p>مفيش تسجيل ولا دخول ولا سيرفر خاص بـBodyLab. أي حاجة تدخلها مش مربوطة بهوية،
+    لأن التطبيق أصلًا مش بيعمل هوية.</p>
+    <h2>إيه اللي بيتخزن على جهازك</h2>
+    <ul>
+      <li>مدخلاتك: النوع، الطول، العمر، الوزن، النشاط، الوزن المستهدف، محيط الوسط</li>
+      <li>آخر ٢٠ فحص (مؤشر كتلة الجسم، السعرات، درجة الصحة، التاريخ)</li>
+      <li>كمية المية كل يوم وسجل وزنك</li>
+      <li>إعداداتك: اللغة، الوحدات، مواعيد التذكير، وحالة الشاشات التعريفية والخصوصية</li>
+    </ul>
+    <p>كل ده بيتخزن محليًا على جهازك، مش بيترفع لأي مكان، ومش باين لينا. تقدر تمسح
+    عناصر من السجل أو تمسح كل البيانات من التطبيق، وحذف التطبيق بيمسح كل البيانات
+    المحلية نهائيًا. مفيش نسخة في أي مكان تاني.</p>
+    <h2>الإشعارات</h2>
+    <p>تذكيرات المية والوزن <strong>إشعارات محلية</strong> بتتجدول على جهازك في المواعيد اللي
+    تختارها، وبتشتغل من غير إنترنت ومش بتبعت حاجة لأي مكان. إذن الإشعارات اختياري
+    وتقدر تلغيه من إعدادات جهازك في أي وقت.</p>
+    <h2>ملفات النسخ الاحتياطي والتصدير</h2>
+    <p>لما تصدّر نسخة احتياطية أو ملف سجل أو تشارك بطاقة صورة لنتيجتك أو سجلك،
+    التطبيق بيعمل ملف ويسلمه لقائمة المشاركة في جهازك، و<strong>إنت</strong> اللي بتختار يروح
+    فين. واستيراد النسخة بيقرأ الملف اللي تختاره بس. الملفات دي فيها بياناتك،
+    فعاملها زي أي مستند شخصي.</p>
+    <h2>فحص التحديثات (Firebase Remote Config)</h2>
+    <p>عند الفتح، التطبيق بيسأل خدمة Firebase Remote Config من Google هل الإصدار ده
+    لسه مدعوم. الطلب مفيهوش حساب ولا أي حاجة من بياناتك؛ وكأي طلب إنترنت بيبان
+    عنوان جهازك، وFirebase بيدي التثبيت معرّف عشوائي. تحليلات Google مقفولة ومفيش
+    أدوات تحليلات في التطبيق. ولو الفحص فشل، التطبيق بيفتح عادي وبيشتغل كامل من
+    غير إنترنت.</p>
+    <h2>تقارير الأعطال (Sentry)</h2>
+    <p>لو التطبيق وقع، بيتبعت تقرير فني (الخطأ ومكانه ونوع الجهاز ونظام التشغيل
+    وإصدار التطبيق) لـSentry عشان يتصلّح. مفيهوش قياسات جسم ولا مدخلات ولا أي
+    بيانات تدل عليك.</p>
+    <h2>الإعلانات والتحليلات</h2>
+    <p>BodyLab <strong>مفيهوش إعلانات</strong> و<strong>مفيهوش أدوات تحليلات أو تتبّع</strong>. مش بنقيس
+    استخدامك ولا بنعمل لك ملف شخصي ولا بنبيع بيانات أو نشاركها مع أي حد.</p>
+    <h2>الأطفال</h2>
+    <p>التطبيق مش موجّه للأطفال ومش بيجمع بيانات شخصية من أي حد، لأنه مش بيجمع
+    بيانات شخصية من الأصل.</p>
+    <h2>حقوقك</h2>
+    <p>لأن مفيش بيانات شخصية على أي سيرفر، بياناتك أصلًا — وبس — في إيدك: على جهازك،
+    وتقدر تمسحها من التطبيق، وحذف التطبيق بيمسحها نهائيًا.</p>
+    <h2>تغييرات على السياسة</h2>
+    <p>لو السياسة اتغيّرت تغيير جوهري، النسخة المحدّثة هتُنشر هنا بتاريخ جديد، في
+    بيتها الدائم: <a href="https://husseinmohamed99.github.io/privacy/bodylab/">https://husseinmohamed99.github.io/privacy/bodylab/</a></p>
+    <h2>للتواصل</h2>
+    <p>أي سؤال عن السياسة دي أو عن بياناتك، ابعته على <a href="mailto:hussein.mohamed.software@gmail.com">hussein.mohamed.software@gmail.com</a>.</p>
+    <div class="page-foot">
+      <img class="foot-mark on-light" src="../../images/brand/hsm-logo-light.png" alt="HSM Software" width="443" height="240">
+      <img class="foot-mark on-dark" src="../../images/brand/hsm-logo-dark.png" alt="" aria-hidden="true" width="443" height="240">
+      <p><a href="../">كل سياسات الخصوصية</a> · <a href="/">الموقع الشخصي</a></p>
+    </div>
+  </div>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.lang button');
+  var panels = { en: document.getElementById('policy-en'),
+                 ar: document.getElementById('policy-ar') };
+  if (!panels.en || !panels.ar) { return; }
+
+  var barApp = document.getElementById('bar-app');
+
+  function show(lang) {
+    panels.en.hidden = lang !== 'en';
+    panels.ar.hidden = lang !== 'ar';
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    if (barApp) { barApp.textContent = barApp.dataset[lang] || barApp.textContent; }
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+    });
+    var t = document.documentElement.dataset;
+    if (t.titleEn && t.titleAr) {
+      document.title = lang === 'ar' ? t.titleAr : t.titleEn;
+    }
+    // Carry the choice across any link to a sibling page.
+    document.querySelectorAll('.siblings a, .card-links a').forEach(function (a) {
+      var base = a.getAttribute('href').split('?')[0];
+      a.setAttribute('href', base + '?lang=' + lang);
+    });
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { show(b.dataset.lang); });
+  });
+
+  var requested = new URLSearchParams(location.search).get('lang');
+  if (requested === 'ar' || requested === 'en') {
+    show(requested);
+  } else if ((navigator.language || '').toLowerCase().indexOf('ar') === 0) {
+    show('ar');
+  }
+})();
+</script>
+</main>
+</body>
+</html>
