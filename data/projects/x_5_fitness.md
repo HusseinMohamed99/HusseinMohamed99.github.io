@@ -2,27 +2,27 @@
 name: 5X Fitness
 category: Fitness & Habit Tracking · Flutter · Firebase
 badge: Featured Project
-period: Aug 2026 – Oct 2026
-short_description: A bilingual (Arabic/English) fitness companion on Google Play,
-  built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout
-  logging against a 42-exercise reference library, body progress charted against
-  InBody figures, and a plain-language privacy screen that exports everything
-  the app holds about you.
+period: Aug 2026 – Dec 2026
+short_description: A bilingual (Arabic/English, RTL) fitness companion on Google Play,
+  built on Flutter and Firebase — gym attendance streaks, a daily plank habit, a complete
+  coach with 9 gym and home programs, a 50-exercise reference library (42 with drawings),
+  gym membership tracking, daily weight/water/calories/protein, and on-device
+    InBody/FitSlim OCR. Version 2.0.2 is in review on Google Play and Huawei AppGallery; 1.0.1 is currently live.
 icon: images/5x-fitness/logo.png
 order: 4
 accent_color: "#00d4ff"
 overview: >
   5X Fitness is a fitness habit-tracker I built end to end on Flutter and
-  Firebase, live on Google Play — gym attendance, a daily plank habit, workout logging, and body
-  progress, all bilingual from day one. It's not a workout-video app; it's built
+  Firebase, live on Google Play (version 1.0.1; version 2.0.2 was sent for review on 2026-12-16, with availability expanding to 178 countries, and is also in review on Huawei AppGallery, not yet released) — gym attendance, gym membership tracking, a daily plank habit, a complete coach with 9 gym and home programs, workout logging against a 50-exercise library (42 with drawings), daily weight, water, calories and protein, on-device InBody/FitSlim OCR, backup file and Google Drive backup, a share card, and body
+  progress, all bilingual (Arabic/English, RTL) from day one. It's not a workout-video app; it's built
   around the boring, high-leverage habits that actually compound: did you show
   up, did you log the set, is the plank target still climbing.
 
 
   The app runs on three fully isolated Firebase projects (dev/staging/prod), each with its own application id and its own App Check enforcement — production gets Play Integrity / App Attest even if a release build is accidentally compiled in debug mode, so a stray debug token can never reach it.
 stats:
-  - number: "42"
-    label: Exercises in the bundled reference library, 32 with instructional artwork
+  - number: "50"
+    label: Exercises in the bundled reference library, 42 with drawings
   - number: AR / EN
     label: Bilingual from the ground up, RTL-checked on every screen
   - number: "3"
@@ -30,29 +30,29 @@ stats:
 capabilities:
   - icon: 🏋️
     title: Gym attendance
-    description: Check-ins against a weekly target, with streaks and history — the
+    description: Check-ins against a weekly target, with streaks, history, and gym membership tracking — the
       habit the rest of the app is built to reinforce.
   - icon: ⏱️
     title: Daily plank habit
     description: A timed daily plank whose target climbs on its own as you keep
       showing up, until you set one yourself.
   - icon: 📋
-    title: Workout logging
-    description: Exercises, sets, and weights in kg or lb, picked from the bundled
+    title: Complete coach and workout logging
+    description: A complete coach with 9 gym and home programs, plus exercises, sets, and weights in kg or lb, picked from the bundled
       library or typed freehand.
   - icon: 📚
     title: Exercise library
-    description: 42 movements across Push/Pull/Legs/Upper/Lower, each with bilingual
-      instructions and suggested sets/reps/rest, and 32 with a reference drawing
+    description: 50 movements across Push/Pull/Legs/Upper/Lower, each with bilingual
+      instructions and suggested sets/reps/rest, and 42 with a reference drawing
       that crossfades between the start and end of the lift.
   - icon: 📈
     title: Body progress
-    description: Measurements and InBody figures charted over time, feeding
+    description: Daily weight, water, calories and protein, plus measurements and on-device InBody/FitSlim OCR figures charted over time, feeding
       recommendations read directly off your own record.
   - icon: 🔐
     title: Privacy-first by design
     description: A plain-language privacy screen that also exports everything the
-      app holds about you as a file you can share out — not just a policy link.
+      app holds about you as a file you can share out — not just a policy link. Backup file and Google Drive backup, plus a share card.
 architecture_text: "5X Fitness is structured with Clean Architecture using Riverpod
   for declarative, reactive state management and GoRouter for deep-linkable
   navigation. The persistence layer integrates Firebase Authentication with Cloud
