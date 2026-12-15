@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T20:06:44.913Z",
+  "generated": "2026-12-15T05:06:56.649Z",
   "count": 18,
   "projects": [
     {
@@ -235,7 +235,7 @@
       "name": "Fakahani (فاكهاني)",
       "category": "Fruit E-Commerce · Cash on Delivery",
       "period": "Dec 2024",
-      "short_description": "A fruit shop in your pocket, redesigned: smart and voice search, daily deals, buy-again, weekly subscription, loyalty tiers, courier tracking and a full admin dashboard — Arabic and English, light-only, cash on delivery, no card needed. Version 2.2.0 with transparent fruit cutouts, a published privacy page, a signed Android release and Google/Facebook sign-in.",
+      "short_description": "A fruit shop in your pocket, redesigned: smart and voice search, daily deals, buy-again, weekly subscription, loyalty tiers, courier tracking and a full admin dashboard — Arabic and English, light-only, cash on delivery, no card needed. Version 2.2.2 with transparent fruit cutouts, a published privacy page, a signed Android release and Google/Facebook sign-in.",
       "icon": "images/fakahani/icon.svg",
       "order": 5,
       "accent_color": "#A21CAF",
@@ -263,7 +263,7 @@
         "github": "https://github.com/HusseinMohamed99/Fakahani",
         "live_url": "https://husseinmohamed99.github.io/Fakahani/"
       },
-      "lastmod": "2026-12-14"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "raff",
