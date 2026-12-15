@@ -41,7 +41,8 @@ footer{text-align:center;color:var(--blue);padding:20px;border-top:3px double va
 <ul>
 <li>الحساب اختياري. لو سجلت بالبريد الإلكتروني وكلمة السر، تُحفظ بيانات حسابك (البريد واسم العرض) في Firebase من Google.</li>
 <li>أماكنك المحفوظة في المفضلة وخطط رحلاتك المخصصة تُحفظ في قاعدة بيانات Firestore مرتبطة بحسابك، عشان ترجعلها من أي جهاز، ومحدش غيرك يقدر يوصلها.</li>
-<li>جواز سفرك الرقمي وذكرياتك وتقييماتك الشخصية وملاحظاتك تُحفظ محليًا على جهازك فقط.</li>
+<li>جواز سفرك الرقمي وذكرياتك وتقييماتك الشخصية وملاحظاتك تُحفظ على جهازك ما لم تختر نسخها احتياطيًا.</li>
+<li>النسخ الاحتياطي اختياري. عند اختيار Google Drive، يطلب Tripso إذن مجلد بيانات التطبيق فقط (drive.appdata) ويحفظ نسخة JSON خاصة داخل حسابك؛ لا يقرأ ملفات Drive الأخرى. يمكنك أيضًا تصدير ملف نسخة احتياطية والتحكم فيه بنفسك.</li>
 </ul>
 <h2>الموقع</h2>
 <p>الموقع يُستخدم فقط داخل ميزة الجولة الإرشادية، عند طلبك وبإذنك، لحساب أقرب نقطة معروفة واتجاهها على جهازك نفسه. لا نتتبع موقعك في الخلفية ولا نخزنه ولا نشاركه.</p>
@@ -70,7 +71,8 @@ footer{text-align:center;color:var(--blue);padding:20px;border-top:3px double va
 <ul>
 <li>An account is optional. If you register with email and password, your account data (email and display name) is stored in Google Firebase.</li>
 <li>Your wishlist places and custom trip plans are stored in the Firestore database tied to your account, so you can return to them from any device; only you can access them.</li>
-<li>Your digital passport, memories, personal ratings and notes are stored locally on your device only.</li>
+<li>Your digital passport, memories, personal ratings and notes are stored on your device unless you choose to back them up.</li>
+<li>Backup is optional. If you choose Google Drive, Tripso requests only the app-data folder scope (drive.appdata) and stores a private JSON backup in your account; it does not read your other Drive files. You can also export a backup file and control it yourself.</li>
 </ul>
 <h2>Location</h2>
 <p>Location is used only inside the guided-tour feature, at your request and with your permission, to compute the nearest known point and its direction on your device. We do not track your location in the background, store it, or share it.</p>
