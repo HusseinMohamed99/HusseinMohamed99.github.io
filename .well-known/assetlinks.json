@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hsmsoftware.tripso",
+      "sha256_cert_fingerprints": [
+        "4D:B8:6D:36:20:8E:9B:B4:5B:DF:3D:B8:15:74:8B:E0:08:A5:F3:9E:F3:DA:BF:A7:E4:1A:08:BA:64:39:51:A5"
+      ]
+    }
+  }
+]
