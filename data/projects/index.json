@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T05:06:56.649Z",
+  "generated": "2026-12-15T23:48:58.999Z",
   "count": 18,
   "projects": [
     {
@@ -187,8 +187,8 @@
       "name": "5X Fitness",
       "category": "Fitness & Habit Tracking · Flutter · Firebase",
       "badge": "Featured Project",
-      "period": "Aug 2026 – Oct 2026",
-      "short_description": "A bilingual (Arabic/English) fitness companion on Google Play, built on Flutter and Firebase — gym attendance streaks, a daily plank habit, workout logging against a 42-exercise reference library, body progress charted against InBody figures, and a plain-language privacy screen that exports everything the app holds about you.",
+      "period": "Aug 2026 – Dec 2026",
+      "short_description": "A bilingual (Arabic/English, RTL) fitness companion on Google Play, built on Flutter and Firebase — gym attendance streaks, a daily plank habit, a complete coach with 9 gym and home programs, a 50-exercise reference library (42 with drawings), gym membership tracking, daily weight/water/calories/protein, and on-device InBody/FitSlim OCR. Version 2.0.2 is in review on Google Play and Huawei AppGallery; 1.0.1 is currently live.",
       "icon": "images/5x-fitness/logo.png",
       "order": 4,
       "accent_color": "#00d4ff",
@@ -228,7 +228,7 @@
         "live_url": "https://husseinmohamed99.github.io/apps/5x-fitness/",
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness"
       },
-      "lastmod": "2026-12-13"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "fakahani",
