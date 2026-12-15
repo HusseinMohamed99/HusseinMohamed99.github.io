@@ -4,17 +4,17 @@ category: Fruit E-Commerce · Cash on Delivery
 period: Dec 2024
 short_description: "A fruit shop in your pocket, redesigned: smart and voice
   search, daily deals, buy-again, weekly subscription, loyalty tiers, courier tracking and a full admin dashboard — Arabic and English, light-only, cash on delivery, no
-  card needed. Version 2.2.0 with transparent fruit cutouts, a published privacy page, a signed Android release and Google/Facebook sign-in."
+  card needed. Version 2.2.2 with transparent fruit cutouts, a published privacy page, a signed Android release and Google/Facebook sign-in."
 icon: images/fakahani/icon.svg
 order: 5
 accent_color: "#A21CAF"
 overview: >
   Fakahani (فاكهاني) brings fresh fruit from the market to your door. Version
-  2.2.0 builds on the full creative redesign: smart and voice search, daily deals,
+  2.2.2 builds on the full creative redesign: smart and voice search, daily deals,
   buy-again, a weekly subscription basket, loyalty tiers with referral,
   recipes, a shared family cart and live courier tracking, in Arabic or
   English with real language switching and a light-only theme. Sign-in works
-  with email, Google, or Facebook. Version 2.2.0 gives every fruit photo a transparent cutout so products sit cleanly on the design, and links the published privacy policy from inside the app and the landing page. Earlier 2.1.1 fixed onboarding overlap,
+  with email, Google, or Facebook. Version 2.2.2 gives every fruit photo a transparent cutout so products sit cleanly on the design, and links the published privacy policy from inside the app and the landing page. Earlier 2.1.1 fixed onboarding overlap,
   home polish, the time-of-day greeting, a forgot-password crash, and phone
   number validation.
 
@@ -24,9 +24,9 @@ overview: >
   store from a strong in-app admin dashboard — banners, delivery zones and a
   gift mode included — so the catalog stays real and current.
 stats:
-  - number: 2.2.0
+  - number: 2.2.2
     label: Current version with a signed Android release
-  - number: 76.4 MB
+  - number: 75.5 MB
     label: Signed Android APK on GitHub Releases
   - number: ar/en
     label: Full bilingual UI, light-only theme
@@ -108,7 +108,7 @@ challenges:
     body: Huawei AppGallery submission is under review and there is no public
       store listing yet, so the page says so plainly — «لا توجد تقييمات بعد»
       instead of invented stars, cash on delivery instead of a card form, and
-      the signed v2.2.0 APK (76.4 MB) ships through GitHub Releases until a
+      the signed v2.2.2 APK (75.5 MB) ships through GitHub Releases until a
       store listing is real.
 tech_tags:
   - tag: Flutter
