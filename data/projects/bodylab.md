@@ -127,7 +127,6 @@ tech_tags:
   - tag: Fastlane
   - tag: GitHub Actions
 links:
-  github: https://github.com/HusseinMohamed99/BodyLab
   live_url: https://husseinmohamed99.github.io/BodyLab/
   app_gallery: https://appgallery.huawei.com/app/C120189597
 ---
