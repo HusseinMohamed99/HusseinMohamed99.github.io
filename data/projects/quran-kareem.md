@@ -147,4 +147,5 @@ tech_tags:
 links:
   github: https://github.com/HusseinMohamed99/Quran_Kareem
   live_url: https://husseinmohamed99.github.io/Quran_Kareem/
+  app_gallery: https://appgallery.huawei.com/app/C120189679
 ---
