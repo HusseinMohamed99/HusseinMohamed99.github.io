@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T19:09:39.931Z",
+  "generated": "2026-12-17T19:10:40.462Z",
   "count": 18,
   "projects": [
     {
@@ -390,9 +390,10 @@
       ],
       "links": {
         "github": "https://github.com/HusseinMohamed99/BodyLab",
-        "live_url": "https://husseinmohamed99.github.io/BodyLab/"
+        "live_url": "https://husseinmohamed99.github.io/BodyLab/",
+        "app_gallery": "https://appgallery.huawei.com/app/C120189597"
       },
-      "lastmod": "2026-12-13"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "vaulta",
