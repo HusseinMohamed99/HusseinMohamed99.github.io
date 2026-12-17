@@ -83,21 +83,21 @@ architecture_flow:
 banner: images/bodylab/bodylab-cover-v2.png
 mockups:
   - caption: Onboarding (emulator)
-    image: ../BodyLab/screenshots/05-onboarding.png
+    image: https://husseinmohamed99.github.io/apps/bodylab/screenshots/05-onboarding.png
   - caption: Check (emulator)
-    image: ../BodyLab/screenshots/01-check.png
+    image: https://husseinmohamed99.github.io/apps/bodylab/screenshots/01-check.png
   - caption: Check in Arabic (emulator)
-    image: ../BodyLab/screenshots/06-check-ar.png
+    image: https://husseinmohamed99.github.io/apps/bodylab/screenshots/06-check-ar.png
   - caption: Result (emulator)
-    image: ../BodyLab/screenshots/02-result.png
+    image: https://husseinmohamed99.github.io/apps/bodylab/screenshots/02-result.png
   - caption: Result numbers (emulator)
-    image: ../BodyLab/screenshots/03-result-numbers.png
+    image: https://husseinmohamed99.github.io/apps/bodylab/screenshots/03-result-numbers.png
   - caption: Water tracker (emulator)
-    image: ../BodyLab/screenshots/07-water.png
+    image: https://husseinmohamed99.github.io/apps/bodylab/screenshots/07-water.png
   - caption: History (emulator)
-    image: ../BodyLab/screenshots/04-history.png
+    image: https://husseinmohamed99.github.io/apps/bodylab/screenshots/04-history.png
   - caption: Settings (emulator)
-    image: ../BodyLab/screenshots/08-settings.png
+    image: https://husseinmohamed99.github.io/apps/bodylab/screenshots/08-settings.png
 challenges:
   - label: Health Math
     title: Numbers people act on have to be right
@@ -127,6 +127,6 @@ tech_tags:
   - tag: Fastlane
   - tag: GitHub Actions
 links:
-  live_url: https://husseinmohamed99.github.io/BodyLab/
+  live_url: https://husseinmohamed99.github.io/apps/bodylab/
   app_gallery: https://appgallery.huawei.com/app/C120189597
 ---
