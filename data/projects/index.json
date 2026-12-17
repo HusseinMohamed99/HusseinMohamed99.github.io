@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T19:10:40.462Z",
+  "generated": "2026-12-17T19:26:57.284Z",
   "count": 18,
   "projects": [
     {
@@ -389,7 +389,6 @@
         }
       ],
       "links": {
-        "github": "https://github.com/HusseinMohamed99/BodyLab",
         "live_url": "https://husseinmohamed99.github.io/BodyLab/",
         "app_gallery": "https://appgallery.huawei.com/app/C120189597"
       },
@@ -581,7 +580,6 @@
         }
       ],
       "links": {
-        "github": "https://github.com/HusseinMohamed99/Quran_Kareem",
         "live_url": "https://husseinmohamed99.github.io/Quran_Kareem/",
         "app_gallery": "https://appgallery.huawei.com/app/C120189679"
       },
