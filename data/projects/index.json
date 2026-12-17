@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:48:58.999Z",
+  "generated": "2026-12-17T19:09:39.931Z",
   "count": 18,
   "projects": [
     {
@@ -581,9 +581,10 @@
       ],
       "links": {
         "github": "https://github.com/HusseinMohamed99/Quran_Kareem",
-        "live_url": "https://husseinmohamed99.github.io/Quran_Kareem/"
+        "live_url": "https://husseinmohamed99.github.io/Quran_Kareem/",
+        "app_gallery": "https://appgallery.huawei.com/app/C120189679"
       },
-      "lastmod": "2026-12-13"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "sportymate",
