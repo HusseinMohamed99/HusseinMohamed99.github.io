@@ -2,7 +2,7 @@
 name: أخبار دلوقتي
 category: Arabic News · Egypt-First
 period: 2022
-short_description: "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.10, no ads and no account."
+short_description: "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.11, no ads and no account."
 icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
 order: 11
 accent_color: "#0B6B4F"
@@ -34,14 +34,14 @@ overview: >
   version 2.5.7 also feeds sports from Sky News Arabia's sports feed and
   removes old news so sections stay current; and version 2.5.8 makes news
   images clearer and fuller, so photos fill their frames properly; and
-  version 2.5.9 moved onto the upgraded build toolchain; and version 2.5.10 links the published privacy policy from inside the app and from the landing page.
+  version 2.5.9 moved onto the upgraded build toolchain; version 2.5.10 links the published privacy policy from inside the app and from the landing page; and version 2.5.11 adds sharing as a designed image card in the app identity plus a real backup file with import, covered by 147 tests.
   Huawei AppGallery
   review of 2.5.1 is still in progress; there is no store link yet.
 
 
 stats:
-  - number: 2.5.10
-    label: Current version — Android APK 61.4 MB, direct download from GitHub Releases v2.5.10 (debug-key signing, disclosed)
+  - number: 2.5.11
+    label: Current version — Android APK, direct download from GitHub Releases v2.5.11 (debug-key signing, disclosed)
   - number: "5"
     label: Direct official sources — 2 Egyptian, 3 Arab-world
   - number: 2-line
@@ -124,7 +124,7 @@ capabilities:
     description: Full RTL Arabic interface with light and dark themes designed for
       long reading sessions.
 architecture_text: >
-  Built with Flutter and BLoC. Version 2.5.10 reads direct official RSS feeds —
+  Built with Flutter and BLoC. Version 2.5.11 reads direct official RSS feeds —
   المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and
   BBC Arabic for the Arab world — then ranks, de-duplicates and cross-checks
   stories across sources to drive the confirmation badges and confirmed-only
