@@ -110,7 +110,6 @@ tech_tags:
   - tag: Cloud Functions
   - tag: gen-l10n
 links:
-  github: https://github.com/HusseinMohamed99/Qisma
   google_play: https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly
   live_url: https://husseinmohamed99.github.io/apps/qisma/
 ---

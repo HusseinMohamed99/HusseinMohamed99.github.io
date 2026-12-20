@@ -145,6 +145,6 @@ tech_tags:
   - tag: mp3quran API
   - tag: alquran.cloud API
 links:
-  live_url: https://husseinmohamed99.github.io/Quran_Kareem/
+  live_url: https://husseinmohamed99.github.io/quran-kareem/
   app_gallery: https://appgallery.huawei.com/app/C120189679
 ---
