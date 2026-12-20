@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T20:58:41.912Z",
+  "generated": "2026-12-20T17:22:01.702Z",
   "count": 18,
   "projects": [
     {
@@ -345,11 +345,10 @@
         }
       ],
       "links": {
-        "github": "https://github.com/HusseinMohamed99/Qisma",
         "google_play": "https://play.google.com/store/apps/details?id=com.hsmsoftware.splitly",
         "live_url": "https://husseinmohamed99.github.io/apps/qisma/"
       },
-      "lastmod": "2026-12-17"
+      "lastmod": "2026-12-20"
     },
     {
       "slug": "bodylab",
@@ -581,10 +580,10 @@
         }
       ],
       "links": {
-        "live_url": "https://husseinmohamed99.github.io/Quran_Kareem/",
+        "live_url": "https://husseinmohamed99.github.io/quran-kareem/",
         "app_gallery": "https://appgallery.huawei.com/app/C120189679"
       },
-      "lastmod": "2026-12-17"
+      "lastmod": "2026-12-20"
     },
     {
       "slug": "sportymate",
