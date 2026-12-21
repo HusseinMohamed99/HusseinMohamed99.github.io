@@ -3,7 +3,7 @@ name: Vaulta (فولتا)
 category: Personal Finance · Offline-First · Bilingual Arabic/English
 period: Sep 2026 – Present
 short_description: Version 2.0.0 of a money and receipt manager that works on the phone
-  without an account — an encrypted database with PIN/biometric lock, accounts
+  without an account — an encrypted database with PIN, separate fingerprint/Face ID and optional two-step lock, accounts
   and transactions, a receipt vault with on-device Arabic/English scanning you
   review before saving, warranty claims, bills, subscriptions, budgets, goals,
   debts and reports, in Arabic and English.
@@ -19,10 +19,10 @@ overview: >-
   app mirrors between Arabic RTL and English LTR.
 
 
-  Version 2.0.0 encrypts the whole database (AES-256) with the key held in secure storage, and adds an app lock (PIN or biometrics), a step-by-step warranty-claim assistant with reminders 30, 7 and 1 day before expiry, a subscription audit that flags duplicate or forgotten subscriptions, and price memory that shows how an item's price moved across your old receipts.
+  Version 2.0.0 encrypts the whole database (AES-256) with the key held in secure storage, and adds an app lock (PIN, separate fingerprint and Face ID opt-ins, optional two-step verification), a step-by-step warranty-claim assistant with reminders 30, 7 and 1 day before expiry, a subscription audit that flags duplicate or forgotten subscriptions, and price memory that shows how an item's price moved across your old receipts.
 
 
-  The app works without an account: there is no server behind it, cloud sync is switched off, and backups and exports are files you save and restore yourself. Vaulta is built offline-first, so your money data never leaves your phone.
+  The app works without an account: there is no server behind it, cloud sync is switched off, and backups are password-encrypted files you save and restore yourself, with optional backup to your own Google Drive. Vaulta is built offline-first, and no Vaulta server ever sees your money data. Version 2.0.0 is built and verified and is not on any store yet.
 stats:
   - number: "0"
     label: Floating-point numbers in money math — every amount is checked integer
@@ -36,7 +36,7 @@ capabilities:
   - icon: 🔐
     title: Encrypted database & app lock
     description: The full database is encrypted with AES-256 and its key lives in
-      secure storage; the app itself locks behind a PIN or your fingerprint.
+      secure storage; the app itself locks behind a PIN, separate fingerprint and Face ID opt-ins, and optional two-step verification.
   - icon: 🧾
     title: Receipt vault
     description: Receipts with merchant, date, total and reference, plus photos from
@@ -70,8 +70,7 @@ capabilities:
       invoices.
   - icon: 💾
     title: Backup and export, no account
-    description: Save a full backup file or CSV exports wherever you choose, and
-      restore a backup yourself. Android cloud backup and device transfer are
+    description: Save a password-encrypted backup file or CSV exports wherever you choose, restore it yourself, or optionally back up to your own Google Drive. Android cloud backup and device transfer are
       switched off for the app's data.
 architecture_text: >
   Vaulta is feature-first: each feature is split into domain, data, application
