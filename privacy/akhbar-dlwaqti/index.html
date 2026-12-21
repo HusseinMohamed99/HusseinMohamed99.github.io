@@ -52,6 +52,9 @@
   ul{margin:6px 0;padding-inline-start:22px}
   li{margin:4px 0}
   a{color:var(--teal);font-weight:700}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
+  th,td{border:1px solid var(--border);padding:8px 10px;text-align:start;vertical-align:top}
+  th{background:var(--teal-soft);color:var(--teal);font-weight:800}
   .back{display:inline-block;margin-top:26px;color:var(--muted);font-size:14.5px}
   footer{max-width:720px;margin:0 auto;padding:0 20px 44px;color:var(--muted);font-size:14px;text-align:center}
   [hidden]{display:none!important}
@@ -78,11 +81,18 @@
   <!-- ======================= العربية ======================= -->
   <section id="policy-ar" lang="ar" dir="rtl">
     <h1>سياسة الخصوصية — أخبار <span class="accent">دلوقتي</span></h1>
-    <p class="updated">آخر تحديث: 14 ديسمبر 2026</p>
+    <p class="updated">آخر تحديث: 21 ديسمبر 2026</p>
 
     <div class="card summary">
       <h2>الخلاصة بكل وضوح <span class="dot">⚡</span></h2>
       <p>تطبيق «أخبار دلوقتي» مش بيطلب حساب، ومش بيجمع أي بيانات شخصية عنك، ومفيهوش إعلانات ولا أدوات تتبع إعلانية، ومش بيبيع أي بيانات. كل حاجة تخصك — المحفوظات، سجل القراءة، البحث، اهتماماتك، المصادر والكلمات المكتومة، والإعدادات — بتتحفظ على جهازك بس ومش بتتبعت لأي خادم.</p>
+    </div>
+
+
+    <div class="card">
+      <h2>موافقتك على استخدام بياناتك</h2>
+      <p>باستخدامك تطبيق «أخبار دلوقتي» فأنت توافق على معالجة البيانات بالطريقة الموضحة في السياسة دي فقط: حفظ بياناتك على جهازك، وطلب الأخبار والبيانات الحية من المصادر والخدمات المذكورة تحت. مفيش أي معالجة تانية ومفيش بيانات شخصية بتتجمع عنك.</p>
+      <p>الإشعارات اختيارية تمامًا: التطبيق مش هيبعت أي إشعار إلا لو وافقت على إذن الإشعارات من نظام التشغيل، وتقدر تسحب الموافقة دي في أي وقت (شوف «سحب الموافقة» تحت). لو مش موافق على السياسة دي، ما تستخدمش التطبيق وامسحه من جهازك.</p>
     </div>
 
     <div class="card">
@@ -109,6 +119,38 @@
       <p>التطبيق مهيأ لاستخدام Firebase Remote Config لضبط إعدادات عامة (زي أقل إصدار مدعوم ووضع الصيانة)، ولإرسال تقارير أعطال مجهولة عبر Sentry لو حصل عطل، من غير أي بيانات شخصية. لو الخدمات دي مش مفعّلة في نسختك، مش بيتبعت أي حاجة.</p>
     </div>
 
+
+    <div class="card">
+      <h2>الأذونات اللي بيطلبها التطبيق وليه</h2>
+      <table>
+        <tr><th>الإذن</th><th>الغرض</th></tr>
+        <tr><td>الإنترنت</td><td>جلب الأخبار من مصادرها الرسمية والبيانات الحية (الطقس والدولار والدهب والمباريات).</td></tr>
+        <tr><td>حالة الشبكة</td><td>معرفة هل الجهاز متصل بالإنترنت عشان التطبيق يعرض النسخة المحفوظة عند انقطاع الاتصال.</td></tr>
+        <tr><td>الإشعارات (اختياري)</td><td>تنبيهات محلية على جهازك زي «صباحك في دقيقة»، ولا تعمل إلا بموافقتك من إعدادات النظام.</td></tr>
+      </table>
+      <p>التطبيق مش بيطلب إذن الموقع ولا جهات الاتصال ولا الكاميرا ولا الميكروفون ولا التخزين، ومش بيصل لأي منها.</p>
+    </div>
+
+    <div class="card">
+      <h2>جمع البيانات الشخصية وحفظها واستخدامها ومشاركتها</h2>
+      <ul>
+        <li><b>الجمع:</b> مش بنجمع أي بيانات شخصية. مفيش حساب ومفيش اسم ولا بريد ولا رقم هاتف ولا موقع.</li>
+        <li><b>الحفظ:</b> بياناتك (المحفوظات وسجل القراءة والبحث والاهتمامات والمصادر والكلمات المكتومة وترتيب الأقسام والإعدادات ونسخة الأخبار المؤقتة) بتتحفظ على جهازك بس، ومش بتتحفظ على أي خادم تابع لنا.</li>
+        <li><b>الاستخدام:</b> البيانات المحفوظة على جهازك بتستخدم بس لتشغيل مزايا التطبيق قدامك (عرض محفوظاتك واهتماماتك وإعداداتك والعمل دون اتصال).</li>
+        <li><b>المشاركة:</b> مش بنشارك ولا بنبيع أي بيانات لأي طرف. الطلبات الصادرة للمصادر والخدمات المذكورة (خلاصات الأخبار الرسمية وNewsAPI وOpen-Meteo وNaharda وTheSportsDB) بتشوف عنوان اتصالك وقت الطلب زي أي موقع، من غير أي بيانات شخصية أو معرفات. وFirebase Remote Config بيجلب إعدادات عامة، وSentry ممكن يستقبل تقرير عطل مجهول لو مفعّل في نسختك.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>سحب الموافقة وحذف بياناتك</h2>
+      <ul>
+        <li>اسحب إذن الإشعارات في أي وقت من إعدادات النظام (إعدادات الجهاز ← التطبيقات ← أخبار دلوقتي ← الإشعارات) وهتقف التنبيهات فورًا.</li>
+        <li>امسح بيانات التطبيق من إعدادات النظام، أو امسح التطبيق نفسه، فتتمسح كل البيانات المحفوظة على جهازك نهائيًا لأنها مش موجودة في أي مكان تاني.</li>
+        <li>تقدر كمان تمسح المحفوظات وسجل القراءة والبحث من جوه إعدادات التطبيق في أي وقت.</li>
+        <li>لأي طلب أو سؤال عن الخصوصية أو سحب الموافقة، تواصل معانا من <a href="https://github.com/HusseinMohamed99/Akhbar-Dlwaqti/issues">صفحة المشروع على GitHub</a>.</li>
+      </ul>
+    </div>
+
     <div class="card">
       <h2>الأطفال</h2>
       <p>التطبيق تطبيق أخبار عام، مش موجه للأطفال، ومش بيجمع بيانات من أي حد أصلًا.</p>
@@ -130,11 +172,18 @@
   <!-- ======================= English ======================= -->
   <section id="policy-en" lang="en" dir="ltr" hidden>
     <h1>Privacy Policy — Akhbar <span class="accent">Dlwaqti</span></h1>
-    <p class="updated">Last updated: December 14, 2026</p>
+    <p class="updated">Last updated: December 21, 2026</p>
 
     <div class="card summary">
       <h2>The short version <span class="dot">⚡</span></h2>
       <p>Akhbar Dlwaqti has no accounts, collects no personal data about you, shows no ads, uses no advertising trackers, and sells no data. Everything that is yours — bookmarks, reading history, searches, interests, muted sources and keywords, and settings — is stored only on your device and is never sent to any server.</p>
+    </div>
+
+
+    <div class="card">
+      <h2>Your consent</h2>
+      <p>By using Akhbar Dlwaqti you consent to the data processing described in this policy only: storing your data on your device, and requesting news and live data from the sources and services listed below. There is no other processing, and no personal data is collected about you.</p>
+      <p>Notifications are entirely optional: the app sends no notification unless you grant the notifications permission in your operating system, and you may withdraw that consent at any time (see “Withdrawing consent” below). If you do not agree with this policy, please do not use the app and delete it from your device.</p>
     </div>
 
     <div class="card">
@@ -159,6 +208,38 @@
     <div class="card">
       <h2>Crash reports and remote settings</h2>
       <p>The app is set up to use Firebase Remote Config for general settings (such as the minimum supported version and maintenance mode) and to send anonymous crash reports through Sentry if a crash occurs, with no personal data. If these services are not enabled in your build, nothing is sent.</p>
+    </div>
+
+
+    <div class="card">
+      <h2>Permissions the app requests and why</h2>
+      <table>
+        <tr><th>Permission</th><th>Purpose</th></tr>
+        <tr><td>Internet</td><td>Fetching news from its official sources and live data (weather, USD, gold, matches).</td></tr>
+        <tr><td>Network state</td><td>Knowing whether the device is online so the app can show the saved copy when disconnected.</td></tr>
+        <tr><td>Notifications (optional)</td><td>Local on-device alerts such as the morning digest; works only with your consent in system settings.</td></tr>
+      </table>
+      <p>The app does not request or access location, contacts, camera, microphone, or storage permissions.</p>
+    </div>
+
+    <div class="card">
+      <h2>Collection, storage, use, and sharing of personal data</h2>
+      <ul>
+        <li><b>Collection:</b> We collect no personal data. There is no account, and no name, email, phone number, or location.</li>
+        <li><b>Storage:</b> Your data (bookmarks, reading history, searches, interests, muted sources and keywords, section order, settings, and the temporary news copy) is stored only on your device, never on any server of ours.</li>
+        <li><b>Use:</b> On-device data is used only to run the app's features for you (showing your bookmarks, interests, and settings, and working offline).</li>
+        <li><b>Sharing:</b> We share and sell no data to anyone. Outbound requests to the listed sources and services (official news feeds, NewsAPI, Open-Meteo, Naharda, TheSportsDB) see your connection address at request time, like any website, with no personal data or identifiers. Firebase Remote Config fetches general settings, and Sentry may receive an anonymous crash report if enabled in your build.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Withdrawing consent and deleting your data</h2>
+      <ul>
+        <li>Revoke the notifications permission at any time in system settings (Device Settings → Apps → Akhbar Dlwaqti → Notifications) and alerts stop immediately.</li>
+        <li>Clear the app's data in system settings, or delete the app itself, and all on-device data is permanently erased because it exists nowhere else.</li>
+        <li>You can also erase bookmarks, reading history, and searches from inside the app's Settings at any time.</li>
+        <li>For any privacy or consent-withdrawal request or question, contact us via the <a href="https://github.com/HusseinMohamed99/Akhbar-Dlwaqti/issues">project page on GitHub</a>.</li>
+      </ul>
     </div>
 
     <div class="card">
