@@ -271,7 +271,7 @@
       "name": "Raff (رفّ)",
       "category": "Free Books · Arabic & English",
       "period": "Nov 2023",
-      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.8.3 (signed APK, 88.2 MB) is fully dark-only, with curated Arabic shelves and Arabic-first results, a rebuilt grouped Settings screen, reader highlights and notes, real Firestore reviews, challenges, badges and stats, Goodreads import, a home-screen widget, a daily quote and text-to-speech — plus optional account sync, offline downloads of legally free books and ISBN scanning.",
+      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.10.2, available on Huawei AppGallery, is fully dark-only, with curated Arabic shelves and Arabic-first results, a rebuilt grouped Settings screen, reader highlights and notes, real Firestore reviews, challenges, badges and stats, Goodreads import, a home-screen widget, a daily quote and text-to-speech — plus optional account sync, offline downloads of legally free books and ISBN scanning.",
       "icon": "images/raff/icon.svg",
       "order": 6,
       "accent_color": "#100B20",
@@ -305,8 +305,8 @@
         }
       ],
       "links": {
-        "github": "https://github.com/HusseinMohamed99/Raff",
-        "live_url": "https://husseinmohamed99.github.io/Raff/"
+        "app_gallery": "https://appgallery.huawei.com/app/C120253575",
+        "live_url": "https://husseinmohamed99.github.io/apps/raff/"
       },
       "lastmod": "2026-12-13"
     },
