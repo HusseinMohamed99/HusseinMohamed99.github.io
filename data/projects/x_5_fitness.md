@@ -7,13 +7,13 @@ short_description: A bilingual (Arabic/English, RTL) fitness companion on Google
   built on Flutter and Firebase — gym attendance streaks, a daily plank habit, a complete
   coach with 9 gym and home programs, a 50-exercise reference library (42 with drawings),
   gym membership tracking, daily weight/water/calories/protein, and on-device
-    InBody/FitSlim OCR. Version 2.0.2 is in review on Google Play and Huawei AppGallery; 1.0.1 is currently live.
+    InBody/FitSlim OCR. Version 2.0.2 is live on Huawei AppGallery; on Google Play 1.0.1 is live and 2.0.3 is in review.
 icon: images/5x-fitness/logo.png
 order: 4
 accent_color: "#00d4ff"
 overview: >
   5X Fitness is a fitness habit-tracker I built end to end on Flutter and
-  Firebase, live on Google Play (version 1.0.1; version 2.0.2 was sent for review on 2026-12-16, with availability expanding to 178 countries, and is also in review on Huawei AppGallery, not yet released) — gym attendance, gym membership tracking, a daily plank habit, a complete coach with 9 gym and home programs, workout logging against a 50-exercise library (42 with drawings), daily weight, water, calories and protein, on-device InBody/FitSlim OCR, backup file and Google Drive backup, a share card, and body
+  Firebase, live on Huawei AppGallery (version 2.0.2) and Google Play (version 1.0.1, with version 2.0.3 in review and availability expanding to 178 countries) — gym attendance, gym membership tracking, a daily plank habit, a complete coach with 9 gym and home programs, workout logging against a 50-exercise library (42 with drawings), daily weight, water, calories and protein, on-device InBody/FitSlim OCR, backup file and Google Drive backup, a share card, and body
   progress, all bilingual (Arabic/English, RTL) from day one. It's not a workout-video app; it's built
   around the boring, high-leverage habits that actually compound: did you show
   up, did you log the set, is the plank target still climbing.
@@ -122,4 +122,5 @@ tech_tags:
 links:
   live_url: https://husseinmohamed99.github.io/apps/5x-fitness/
   google_play: https://play.google.com/store/apps/details?id=com.hsmsoftware.fivexfitness
+  app_gallery: https://appgallery.huawei.com/app/C120300427
 ---
