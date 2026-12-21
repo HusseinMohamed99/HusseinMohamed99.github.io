@@ -24,8 +24,8 @@ overview: >
   can search the archive, mute sources or keywords, reorder sections, share
   stories as a designed image card in the app identity, and back up their
   settings to a real file. The current release is covered by 147 tests.
-  A Huawei AppGallery resubmission is in progress after addressing review
-  feedback; there is no store link yet.
+  Version 2.5.11 was submitted to Huawei AppGallery on 21 Dec 2026 after
+  addressing review feedback and is now in review; there is no store link yet.
 
 
 stats:
@@ -121,7 +121,7 @@ architecture_text: >
   are cached, Firebase Remote Config drives the version gate and Sentry watches
   for crashes. Releases ship through Fastlane and GitHub Actions; the current
   direct-download APK is signed with a debug key, disclosed on the landing page,
-  and a Huawei AppGallery resubmission is in progress after addressing review feedback.
+  and version 2.5.11 is in Huawei AppGallery review after addressing review feedback.
 architecture_flow:
   - step: Official RSS sources
   - step: Dio client
