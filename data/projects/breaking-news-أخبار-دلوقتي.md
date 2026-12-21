@@ -1,7 +1,7 @@
 ---
 name: أخبار دلوقتي
 category: Arabic News · Egypt-First
-period: 2022
+period: 2022 · relaunched 2026
 short_description: "Arabic news app built on direct official sources — المصري اليوم and اليوم السابع for Egypt, Sky News Arabia, Al Jazeera Net and BBC Arabic for the Arab world — with cross-source confirmation badges, breaking news only when confirmed, a live weather/USD/gold/matches strip and «صباحك في دقيقة». Version 2.5.11, no ads and no account."
 icon: images/breaking-news-أخبار-دلوقتي/breaking-news-icon.png
 order: 11
@@ -14,29 +14,18 @@ overview: >
   happened before you commit to reading it.
 
 
-  Version 2.5.10 builds on the move onto direct official sources — المصري اليوم and
+  Version 2.5.11 is built on direct official sources — المصري اليوم and
   اليوم السابع for Egypt, and Sky News Arabia, Al Jazeera Net and BBC Arabic
   for the Arab world. Every story carries a confirmation badge («أكدته N مصادر»
   or «مصدر واحد — لسه مش مؤكد»), breaking news is flagged only when confirmed
   by more than one source, and «اتأكد بنفسك» lets readers verify a story
   themselves. A live strip shows weather, the USD rate, gold prices and
   matches, «صباحك في دقيقة» summarises the morning in a minute, and readers
-  can search the archive, mute sources or keywords, reorder sections, and open
-  the «مصادرنا» page and published privacy policy. Version 2.5.2 fixed the live strip update time, added a health and sports
-  relevance filter, and improved section icon contrast; version 2.5.3 named the source on the gold price card in the live strip, so readers can
-  see where the price comes from; version 2.5.4 tightened the section
-  filters so disaster and accident news no longer appears under health or
-  sports; and version 2.5.5 feeds the health and sports sections directly
-  from اليوم السابع's dedicated صحة وطب and أخبار الرياضة feeds, so those
-  sections come from their own official source instead of keyword filtering.
-  Version 2.5.6 keeps those health and sports sections fresh, so their
-  dedicated feeds stay current instead of going stale between visits, and
-  version 2.5.7 also feeds sports from Sky News Arabia's sports feed and
-  removes old news so sections stay current; and version 2.5.8 makes news
-  images clearer and fuller, so photos fill their frames properly; and
-  version 2.5.9 moved onto the upgraded build toolchain; version 2.5.10 links the published privacy policy from inside the app and from the landing page; and version 2.5.11 adds sharing as a designed image card in the app identity plus a real backup file with import, covered by 147 tests.
-  Huawei AppGallery
-  review of 2.5.1 is still in progress; there is no store link yet.
+  can search the archive, mute sources or keywords, reorder sections, share
+  stories as a designed image card in the app identity, and back up their
+  settings to a real file. The current release is covered by 147 tests.
+  A Huawei AppGallery resubmission is in progress after addressing review
+  feedback; there is no store link yet.
 
 
 stats:
@@ -132,7 +121,7 @@ architecture_text: >
   are cached, Firebase Remote Config drives the version gate and Sentry watches
   for crashes. Releases ship through Fastlane and GitHub Actions; the current
   direct-download APK is signed with a debug key, disclosed on the landing page,
-  and Huawei AppGallery review of 2.5.1 is still in progress.
+  and a Huawei AppGallery resubmission is in progress after addressing review feedback.
 architecture_flow:
   - step: Official RSS sources
   - step: Dio client
