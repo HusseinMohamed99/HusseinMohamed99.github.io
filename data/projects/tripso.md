@@ -3,35 +3,29 @@ name: TRIPSO
 category: Travel Planning · Full Redesign
 badge: Graduation Project
 period: Nov 2022 – Jul 2023
-short_description: "My university graduation project, later rebuilt and expanded: explore 72
-  cities and 549 real places with real ratings, plan trips day by day or follow
+short_description: "My university graduation project, later rebuilt and expanded: explore 77
+  cities and 560 real places with real ratings, plan trips day by day or follow
   one of 59 ready plans, and keep a wishlist — built on Flutter and Firebase
   with real data throughout, no invented ratings."
 icon: images/tripso/tripso-icon.png
 order: 3
 accent_color: "#2F5D8A"
 overview: "TRIPSO began as my university graduation project (Nov 2022 – Jul 2023)
-  and was later rebuilt and expanded into a full travel companion: explore 72
-  cities and 549 real places with real ratings, open a city to see its sights,
+  and was later rebuilt and expanded into a full travel companion: explore 77
+  cities and 560 real places with real ratings, open a city to see its sights,
   plan trips day by day or follow one of 59 ready plans, search across
   everything, and keep a wishlist for later. The data is real throughout — no
-  invented ratings or prices. The downloadable Android build is v2.1.0,
-  distributed directly via GitHub Releases and signed with a debug key rather
-  than a release keystore — stated plainly on the landing page. A further
-  expansion (Arabic/English bilingual UI with full RTL, local notifications,
-  global search with share and offline support, a guided tour, on-device photo
-  identification, plan ideas, and a digital passport) is merged in the
-  repository and ships with the next signed release."
+  invented ratings or prices. TRIPSO is available on Huawei AppGallery (v2.5.2 released), with an Arabic/English bilingual UI with full RTL, local notifications, global search with share and offline support, a guided tour, on-device photo identification, plan ideas, and a digital passport."
 stats:
-  - number: "72"
+  - number: "77"
     label: Cities to explore
-  - number: "549"
+  - number: "560"
     label: Real places with real ratings
   - number: "59"
     label: Ready-made trip plans
 capabilities:
   - icon: 🏛️
-    title: 72 cities, 549 real places
+    title: 77 cities, 560 real places
     description: Browse cities and their sights with real photos, ratings, opening
       hours and ticket info — every number from real data, never placeholders.
   - icon: 🎲
@@ -68,8 +62,7 @@ capabilities:
     description: Explore everything as a guest; sign in only to keep plans,
       Keepsakes and your profile. Light and dark themes included.
 architecture_text: >
-  Built with Flutter and Firebase: Cubit state management for the main flows, a
-  separate Provider track for live weather, Firestore-backed cities, places and
+  Built with Flutter and Firebase: Riverpod state management across the main flows and live weather, Firestore-backed cities, places and
   plans, and cached place imagery with graceful fallbacks when a photo is
   unavailable. Firebase Remote Config drives the version gate, Sentry watches
   for crashes, and releases ship through Fastlane and GitHub Actions. The data
@@ -78,7 +71,7 @@ architecture_text: >
   never silently dropped.
 architecture_flow:
   - step: Guest or signed-in session restored
-  - step: Home loads 72 cities with cached imagery
+  - step: Home loads 77 cities with cached imagery
   - step: City opens with sights, hours, tickets and live weather
   - step: Search and filters narrow the places
   - step: Planner distributes places across days with budget and countdown
@@ -124,19 +117,18 @@ challenges:
       dialog for Android vs iOS. That ~200-line layer is still what the shipped
       app uses for every loading indicator and dialog today.
   - label: Data Quality
-    title: 72 cities and 549 places, with nothing invented and nothing silently
+    title: 77 cities and 560 places, with nothing invented and nothing silently
       dropped
     body: The catalogue was audited place by place. Entries whose photos were
       definitively dead (404, gone, not an image) were excluded and re-verified;
       rate-limited checks and places missing a category, rating or hours were
       kept, because inconclusive is not the same as broken. The result the app
-      shows — 72 cities, 549 places — is exactly what survived that audit, with
+      shows — 77 cities, 560 places — is exactly what survived that audit, with
       cached imagery and compass fallbacks so a slow photo never leaves a grey
       hole in the journal.
 tech_tags:
   - tag: Flutter
-  - tag: flutter_bloc / Cubit
-  - tag: Provider (ChangeNotifier)
+  - tag: Riverpod
   - tag: Firebase Auth
   - tag: Cloud Firestore
   - tag: Firebase Storage
@@ -152,6 +144,6 @@ tech_tags:
   - tag: Sentry
   - tag: shimmer
 links:
-  live_url: https://husseinmohamed99.github.io/TRIPSO/
+  live_url: https://husseinmohamed99.github.io/apps/tripso/
   app_gallery: https://appgallery.huawei.com/app/C120297719
 ---
