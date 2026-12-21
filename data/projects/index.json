@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T14:20:08.829Z",
+  "generated": "2026-12-21T14:24:48.771Z",
   "count": 18,
   "projects": [
     {
@@ -271,7 +271,7 @@
       "name": "Raff (رفّ)",
       "category": "Free Books · Arabic & English",
       "period": "Nov 2023",
-      "short_description": "A free-books app built on the Google Books API: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.8.3 (signed APK, 88.2 MB) is fully dark-only, with curated Arabic shelves and Arabic-first results, a rebuilt grouped Settings screen, reader highlights and notes, real Firestore reviews, challenges, badges and stats, Goodreads import, a home-screen widget, a daily quote and text-to-speech — plus optional account sync, offline downloads of legally free books and ISBN scanning.",
+      "short_description": "A free-books app merging Google Books, Open Library and Project Gutenberg: browse categories on wooden shelves, search with filters, read previews inside the app, and keep your own shelf with notes, personal ratings and reading progress. Reading goal, streak, book of the day, offline cache and a daily reminder — in Arabic (RTL) and English. Version 2.10.2 is live on Huawei AppGallery: fully dark-only, curated Arabic shelves with Arabic-first results, hi-res covers enriched by Open Library, public-domain classics readable and downloadable in full from Project Gutenberg, reader highlights and notes, real Firestore reviews, challenges, badges and stats, Goodreads import, a home-screen widget, a daily quote and text-to-speech — plus optional account sync, offline downloads of legally free books and ISBN scanning.",
       "icon": "images/raff/icon.svg",
       "order": 6,
       "accent_color": "#100B20",
@@ -284,6 +284,15 @@
         },
         {
           "tag": "Google Books API"
+        },
+        {
+          "tag": "Open Library"
+        },
+        {
+          "tag": "Project Gutenberg"
+        },
+        {
+          "tag": "Firebase Auth & Firestore"
         },
         {
           "tag": "Firebase Remote Config"
@@ -305,10 +314,10 @@
         }
       ],
       "links": {
-        "github": "https://github.com/HusseinMohamed99/Raff",
-        "live_url": "https://husseinmohamed99.github.io/Raff/"
+        "live_url": "https://husseinmohamed99.github.io/apps/raff/",
+        "app_gallery": "https://appgallery.huawei.com/app/C120253575"
       },
-      "lastmod": "2026-12-13"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "expense_splitter",
