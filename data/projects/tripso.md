@@ -152,6 +152,6 @@ tech_tags:
   - tag: Sentry
   - tag: shimmer
 links:
-  github: https://github.com/HusseinMohamed99/Tripso
   live_url: https://husseinmohamed99.github.io/TRIPSO/
+  app_gallery: https://appgallery.huawei.com/app/C120297719
 ---
