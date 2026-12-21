@@ -7,8 +7,8 @@ short_description: "A barter app for swapping what you have for what you need:
   post an ad with photos, browse categories, and send a swap request offering
   one of your own items. Real swap requests, three-way swaps, chat and ratings,
   smart Arabic search, favorites, notifications with an unread counter, and
-  full Arabic (RTL) and English support. Version 2.2.0 (65.8 MB signed APK)
-  with ad deep links."
+  full Arabic (RTL) and English support. Version 2.3.0 (69.2 MB signed APK)
+  with a marketplace-style home, social sign-in, backup and ad deep links."
 icon: images/baddilha/icon.svg
 order: 10
 accent_color: "#2B3A8F"
@@ -28,19 +28,23 @@ overview: >
   the swap is confirmed done.
 
 
-  Version 2.2.0 adds smart Arabic search that understands spelling variants
-  ("ايفون 15" finds "آيفون ١٥"), a 30-day ad lifetime with one-tap renewal,
-  recently-viewed ads, saved searches with match alerts, reports and blocking,
-  and full account deletion — in Arabic RTL or English, light or dark.
+  Version 2.3.0 renews the home into a familiar marketplace: white header,
+  camera search, offer strip, banner carousel, category photo tiles,
+  recommended and mega-match sections with swap badges. It also adds Google
+  social sign-in, real backup as an exportable file (with background Google
+  Drive backup after owner setup), four-step onboarding, and sharing ads as
+  an identity card image plus a deep link — on top of smart Arabic search, a
+  30-day ad lifetime with renewal, reports, blocking and full account
+  deletion, in Arabic RTL or English, light or dark.
 stats:
-  - number: 2.2.0
-    label: Current version — 65.8 MB signed Android APK
+  - number: 2.3.0
+    label: Current version — 69.2 MB signed Android APK
   - number: "8"
     label: Categories with 27 subcategories, Arabic and English
   - number: ar/en
     label: Full bilingual UI with real RTL switching
-  - number: "0"
-    label: Public reads — Firestore rules are owner-only
+  - number: Private
+    label: Profiles, favorites & notifications — ads visible to signed-in users for browsing
 capabilities:
   - icon: 🔁
     title: Real swap requests
@@ -78,22 +82,36 @@ capabilities:
       disappear for you, and delete your account and data permanently from
       your profile.
   - icon: 🔒
-    title: Owner-only data rules
-    description: Firestore security rules keep ads, profiles, favorites and
-      notifications readable only by their owners — no public reads.
+    title: Honest data rules
+    description: Ads are visible to signed-in users for browsing, while
+      profiles, favorites and notifications stay private to their owner under
+      Firestore security rules — no public, signed-out reads.
+  - icon: 🛍️
+    title: Marketplace home
+    description: A familiar marketplace layout — white header, camera search,
+      offer strip, banner carousel, category photo tiles, recommended ads and
+      mega matches with swap-wanted and quick-swap badges.
+  - icon: 👤
+    title: Social sign-in & backup
+    description: Google social sign-in alongside email and password, real
+      backup exported as a file with preview-before-import, background Google
+      Drive backup after owner setup, and four-step onboarding.
 architecture_text: >
   Built with Flutter and Cubit state management, organized as core and
-  features. Firebase provides email authentication and Firestore for ads,
-  profiles, favorites, notifications and swap requests, guarded by published
-  owner-only security rules. Ad photos upload through Cloudinary, and releases
-  ship through Fastlane and GitHub Actions with CI green before every merge.
+  features. Firebase provides email and Google authentication and Firestore
+  for ads, profiles, favorites, notifications and swap requests — ads are
+  browsable by signed-in users, profiles, favorites and notifications stay
+  private to their owner. Firebase Remote Config drives force-update and
+  maintenance gates, Sentry reports crashes, ad photos upload through
+  Cloudinary, and releases ship through Fastlane and GitHub Actions with CI
+  green before every merge.
 banner: images/baddilha/cover.svg
 challenges:
   - label: Rebuild
     title: A 2023 app rebuilt from scratch
     body: The original project dated from 2023 with an old Firebase project
       whose data was publicly readable. Rather than patch it, the app was
-      rebuilt on a fresh Firebase project with owner-only rules, a new package
+      rebuilt on a fresh Firebase project with signed-in-only ad browsing and owner-private profiles, a new package
       id, and a new identity — navy, blue and violet with custom flat icons.
   - label: Swap logic
     title: Two-sided state that cannot desync
@@ -107,6 +125,8 @@ tech_tags:
   - tag: Firebase Auth
   - tag: Cloud Firestore
   - tag: Cloudinary
+  - tag: Sentry
+  - tag: Firebase Remote Config
   - tag: Fastlane
   - tag: GitHub Actions
 links:
