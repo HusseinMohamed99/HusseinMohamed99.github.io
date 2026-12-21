@@ -5,7 +5,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title id="page-title">Vaulta (فولتا) — Case Study | Hussein Mohamed</title>
-<meta name="description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN/biometric lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
+<meta name="description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN, separate fingerprint/Face ID and optional two-step lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
 <link rel="canonical" href="https://husseinmohamed99.github.io/projects/vaulta/"/>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg"/>
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png"/>
@@ -13,7 +13,7 @@
 
 <meta property="og:type" content="article"/>
 <meta property="og:title" content="Vaulta (فولتا) — Case Study | Hussein Mohamed"/>
-<meta property="og:description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN/biometric lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
+<meta property="og:description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN, separate fingerprint/Face ID and optional two-step lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
 <meta property="og:url" content="https://husseinmohamed99.github.io/projects/vaulta/"/>
 <meta property="og:image" content="https://husseinmohamed99.github.io/images/og/vaulta.png"/>
 <meta property="og:image:width" content="1200"/>
@@ -22,7 +22,7 @@
 
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Vaulta (فولتا) — Case Study | Hussein Mohamed"/>
-<meta name="twitter:description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN/biometric lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
+<meta name="twitter:description" content="Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN, separate fingerprint/Face ID and optional two-step lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English."/>
 <meta name="twitter:image" content="https://husseinmohamed99.github.io/images/og/vaulta.png"/>
 
 <script type="application/ld+json">
@@ -30,7 +30,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Vaulta (فولتا)",
-  "description": "Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN/biometric lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
+  "description": "Version 2.0.0 of a money and receipt manager that works on the phone without an account — an encrypted database with PIN, separate fingerprint/Face ID and optional two-step lock, accounts and transactions, a receipt vault with on-device Arabic/English scanning you review before saving, warranty claims, bills, subscriptions, budgets, goals, debts and reports, in Arabic and English.",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "iOS, Android",
   "author": {
@@ -270,7 +270,7 @@
     <div class="cs-overview">
       <div>
         <div class="cs-h2">Overview</div>
-        <p>Vaulta (فولتا) is a bilingual personal-finance app that keeps money and receipts together on the phone. Accounts and transactions, budgets, savings goals, debts and subscriptions sit beside a receipt vault with on-device Arabic and English scanning, itemized splits, and warranty and bill tracking with reminders. Reports cover spending, net worth and cash flow, and the whole app mirrors between Arabic RTL and English LTR.<br><br>Version 2.0.0 encrypts the whole database (AES-256) with the key held in secure storage, and adds an app lock (PIN or biometrics), a step-by-step warranty-claim assistant with reminders 30, 7 and 1 day before expiry, a subscription audit that flags duplicate or forgotten subscriptions, and price memory that shows how an item's price moved across your old receipts.<br><br>The app works without an account: there is no server behind it, cloud sync is switched off, and backups and exports are files you save and restore yourself. Vaulta is built offline-first, so your money data never leaves your phone.</p>
+        <p>Vaulta (فولتا) is a bilingual personal-finance app that keeps money and receipts together on the phone. Accounts and transactions, budgets, savings goals, debts and subscriptions sit beside a receipt vault with on-device Arabic and English scanning, itemized splits, and warranty and bill tracking with reminders. Reports cover spending, net worth and cash flow, and the whole app mirrors between Arabic RTL and English LTR.<br><br>Version 2.0.0 encrypts the whole database (AES-256) with the key held in secure storage, and adds an app lock (PIN, separate fingerprint and Face ID opt-ins, optional two-step verification), a step-by-step warranty-claim assistant with reminders 30, 7 and 1 day before expiry, a subscription audit that flags duplicate or forgotten subscriptions, and price memory that shows how an item's price moved across your old receipts.<br><br>The app works without an account: there is no server behind it, cloud sync is switched off, and backups are password-encrypted files you save and restore yourself, with optional backup to your own Google Drive. Vaulta is built offline-first, and no Vaulta server ever sees your money data. Version 2.0.0 is built and verified and is not on any store yet.</p>
       </div>
       <div class="cs-stats">
     <div class="cs-stat"><span class="cs-stat-n">0</span><span class="cs-stat-l">Floating-point numbers in money math — every amount is checked integer minor units</span></div>
@@ -287,7 +287,7 @@
     <div class="sec-tag">Core Capabilities</div>
     <h2 class="cs-h2" style="font-size:1.75rem;margin-bottom:2rem">What the app does</h2>
     <div class="cs-cap-grid">
-    <div class="cs-cap"><div class="cs-cap-ico">🔐</div><div class="cs-cap-tx"><b>Encrypted database &amp; app lock</b><p>The full database is encrypted with AES-256 and its key lives in secure storage; the app itself locks behind a PIN or your fingerprint.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">🔐</div><div class="cs-cap-tx"><b>Encrypted database &amp; app lock</b><p>The full database is encrypted with AES-256 and its key lives in secure storage; the app itself locks behind a PIN, separate fingerprint and Face ID opt-ins, and optional two-step verification.</p></div></div>
   
     <div class="cs-cap"><div class="cs-cap-ico">🧾</div><div class="cs-cap-tx"><b>Receipt vault</b><p>Receipts with merchant, date, total and reference, plus photos from the camera or gallery, image files or PDFs kept in private storage, each one linkable to the transaction it paid for.</p></div></div>
   
@@ -301,7 +301,7 @@
   
     <div class="cs-cap"><div class="cs-cap-ico">📈</div><div class="cs-cap-tx"><b>Price memory</b><p>Every receipt feeds a price history, so you can see whether an item got more expensive, cheaper, or stayed the same across your old invoices.</p></div></div>
   
-    <div class="cs-cap"><div class="cs-cap-ico">💾</div><div class="cs-cap-tx"><b>Backup and export, no account</b><p>Save a full backup file or CSV exports wherever you choose, and restore a backup yourself. Android cloud backup and device transfer are switched off for the app&#39;s data.</p></div></div>
+    <div class="cs-cap"><div class="cs-cap-ico">💾</div><div class="cs-cap-tx"><b>Backup and export, no account</b><p>Save a password-encrypted backup file or CSV exports wherever you choose, restore it yourself, or optionally back up to your own Google Drive. Android cloud backup and device transfer are switched off for the app&#39;s data.</p></div></div>
   </div>
   </section>
 
