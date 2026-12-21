@@ -444,7 +444,7 @@
       "category": "Barter Marketplace · Arabic & English",
       "badge": "Freelance Project",
       "period": "Feb – Mar 2023",
-      "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests, three-way swaps, chat and ratings, smart Arabic search, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.2.0 (65.8 MB signed APK) with ad deep links.",
+      "short_description": "A barter app for swapping what you have for what you need: post an ad with photos, browse categories, and send a swap request offering one of your own items. Real swap requests, three-way swaps, chat and ratings, smart Arabic search, favorites, notifications with an unread counter, and full Arabic (RTL) and English support. Version 2.3.0 (69.2 MB signed APK) with a marketplace-style home, social sign-in, backup and ad deep links.",
       "icon": "images/baddilha/icon.svg",
       "order": 10,
       "accent_color": "#2B3A8F",
@@ -465,6 +465,12 @@
           "tag": "Cloudinary"
         },
         {
+          "tag": "Sentry"
+        },
+        {
+          "tag": "Firebase Remote Config"
+        },
+        {
           "tag": "Fastlane"
         },
         {
@@ -475,7 +481,7 @@
         "github": "https://github.com/HusseinMohamed99/Baddilha",
         "live_url": "https://husseinmohamed99.github.io/Baddilha/"
       },
-      "lastmod": "2026-12-13"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "breaking-news-أخبار-دلوقتي",
