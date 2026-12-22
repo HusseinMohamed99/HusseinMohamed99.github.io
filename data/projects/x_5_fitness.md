@@ -7,13 +7,13 @@ short_description: A bilingual (Arabic/English, RTL) fitness companion on Google
   built on Flutter and Firebase — gym attendance streaks, a daily plank habit, a complete
   coach with 9 gym and home programs, a 50-exercise reference library (42 with drawings),
   gym membership tracking, daily weight/water/calories/protein, and on-device
-    InBody/FitSlim OCR. Version 2.0.3 is live on Huawei AppGallery; on Google Play 1.0.1 is live and 2.0.3 is in review.
+    InBody/FitSlim OCR. Version 2.0.3 is live on Google Play (178 countries) and Huawei AppGallery.
 icon: images/5x-fitness/logo.png
 order: 4
 accent_color: "#00d4ff"
 overview: >
   5X Fitness is a fitness habit-tracker I built end to end on Flutter and
-  Firebase, live on Huawei AppGallery (version 2.0.3) and Google Play (version 1.0.1, with version 2.0.3 in review and availability expanding to 178 countries) — gym attendance, gym membership tracking, a daily plank habit, a complete coach with 9 gym and home programs, workout logging against a 50-exercise library (42 with drawings), daily weight, water, calories and protein, on-device InBody/FitSlim OCR, backup file and Google Drive backup, a share card, and body
+  Firebase, live on Google Play (version 2.0.3, 178 countries) and Huawei AppGallery (version 2.0.3) — gym attendance, gym membership tracking, a daily plank habit, a complete coach with 9 gym and home programs, workout logging against a 50-exercise library (42 with drawings), daily weight, water, calories and protein, on-device InBody/FitSlim OCR, backup file and Google Drive backup, a share card, and body
   progress, all bilingual (Arabic/English, RTL) from day one. It's not a workout-video app; it's built
   around the boring, high-leverage habits that actually compound: did you show
   up, did you log the set, is the plank target still climbing.
